@@ -71,7 +71,7 @@ No version number, tag or release has been assigned yet.
 - README: exam format is 50 questions in 60 minutes; counts updated. (MISC-003)
 - Anki import guide: card counts per domain and the note on logistics cards corrected. (MISC-005)
 - MANIFEST and study corpus README updated to the 56 sections held. (SRC-006)
-- Syllabus mapping: corrected 22 statements and rule pinpoints that the source text does not support (for example late renewal "through April 30", minors' records, second-degree improper sexual contact as a felony, Rule 510-5-.01 and 510-5-.08 pinpoints).
+- Syllabus mapping: corrected more than 20 statements and rule pinpoints that the source text does not support (for example late renewal "through April 30", minors' records, second-degree improper sexual contact as a felony, Rule 510-5-.01 and 510-5-.08 pinpoints).
 - Removed `corpus_combined/STATUTES_OC_GA.md` and `RULES_510_FULL.md`, byte-identical copies of the files in `study_corpus/` that nothing reads. (MISC-007, partly)
 
 ### Tests
