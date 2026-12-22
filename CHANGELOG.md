@@ -61,7 +61,7 @@ The 1,336-item pool had grown by writing one question for every fact in the held
 - Drill mode and `gamb-exam study --tier` can select core rules, supporting rules or all details.
 - Independent answer-key check without the key: fresh readers answered all 825 pre-merge items from the source alone and matched the key on all 815 that have a held source; 41 items had wording corrected in the explanation or card.
 - Wrong options were rewritten on 704 items, because most answers could be picked without knowing the law (the keyed option was the longest on 54–79% of items; wrong options used absolutes or were implausible). Keys, stems and explanations were not changed. A further reader then judged every option of every item against the source.
-- Not added, because the text is not held: the Board fee schedule (the Secretary of State's fee search is behind a bot check). Sentencing provisions of Title 17 (§§ 17-10-6.1, 17-10-6.2, 17-10-7) are deliberately out of scope: they govern sentencing procedure, not the practice of psychology.
+- Deliberately out of scope: the Board fee schedule. The rules refer to it (for example Rule 510-1-.05, "Refer to separate Fee Schedule") but state no amounts; the Secretary of State publishes it separately and the Board may change it. What the rules themselves say about fees is covered. Also out of scope: sentencing provisions of Title 17 (§§ 17-10-6.1, 17-10-6.2, 17-10-7), which govern sentencing procedure, not the practice of psychology.
 
 ### After consolidation
 

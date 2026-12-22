@@ -35,6 +35,7 @@ There is **zero duplication**: every piece of material exists in exactly a singl
 | Excluded Material | Original Location | Reason for Exclusion |
 |---|---|---|
 | **PSI Administrative Logistics** | PSI bulletin (not held; see `sources/psi/README.md`) | Exam fees, test-center directions, registration forms, check-in rules, and ID requirements will **not** appear as questions on the exam. |
+| **Board Fee Schedule** | Published separately by the Secretary of State (not held) | The rules refer to it (e.g. Rule 510-1-.05) but state no dollar amounts, and the Board may change them. What the rules say about fees is covered. |
 | **Non-Statutory Case Law** | — | Court decisions are not held. The examination is drawn from the statutes and Board rules, so case law is left to clinical practice commentary and the oral exam. |
 | **Reserved Statute Placeholder** | `OCGA § 43-39-11` | Reserved in the Code; no statutory text. (`§ 43-1-26` is no longer reserved: it was enacted effective July 1, 2026 and is held.) |
 
