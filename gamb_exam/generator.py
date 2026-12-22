@@ -25,15 +25,17 @@ DOMAIN_QUOTAS: dict[str, int] = {
 # PSI bulletin). They are not part of the official content outline, so they stay in
 # study mode and the flashcards but are never drawn into a simulated exam.
 #
-# "study-only-compact" marks the housekeeping provisions of the Psychology
+# The subtopic "study-only-compact" marks the housekeeping provisions of the Psychology
 # Interjurisdictional Compact (O.C.G.A. § 43-39-22): the Commission's governance,
 # finances, rulemaking, oversight, dispute resolution, enforcement against states,
 # effective date, withdrawal, amendment, construction and severability, the
 # Coordinated Database, the recitals and purposes, and definitions that the
-# practice articles do not turn on. To make those items exam-eligible again,
-# remove "study-only-compact" from this set and run `gamb-exam build-assets`;
-# nothing else needs to change.
-NON_EXAM_SUBTOPICS: frozenset[str] = frozenset({"exam-logistics", "study-only-compact"})
+# practice articles do not turn on. The tag is OFF by default: those items are
+# exam-eligible, because the Board's outline does not exclude them. To keep them
+# out of simulated exams, practice forms and the mock exam, add
+# "study-only-compact" to this set and run `gamb-exam build-assets`; nothing
+# else needs to change.
+NON_EXAM_SUBTOPICS: frozenset[str] = frozenset({"exam-logistics"})
 
 
 def is_exam_eligible(question: dict[str, Any]) -> bool:

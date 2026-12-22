@@ -234,8 +234,8 @@ def test_exam_never_draws_study_only_items(tmp_path: Path):
         ).fetchone()[0]
     finally:
         conn.close()
-    assert compact >= 1, "pool should contain study-only compact housekeeping items"
-    assert {"exam-logistics", "study-only-compact"} <= NON_EXAM_SUBTOPICS
+    assert compact >= 1, "pool should carry the compact housekeeping tag"
+    assert "exam-logistics" in NON_EXAM_SUBTOPICS
     for seed in range(40):
         questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
         assert all(q["subtopic"] not in NON_EXAM_SUBTOPICS for q in questions)
@@ -244,7 +244,7 @@ def test_exam_never_draws_study_only_items(tmp_path: Path):
 def test_study_only_compact_items_are_housekeeping_only():
     """Only § 43-39-22 items carry the compact study-only tag, and the practice articles stay eligible."""
     import json
-    from gamb_exam.generator import DOMAIN_QUOTAS, is_exam_eligible
+    from gamb_exam.generator import DOMAIN_QUOTAS, NON_EXAM_SUBTOPICS, is_exam_eligible
 
     pool_path = Path(__file__).resolve().parent.parent / "gamb_exam" / "question_pool.json"
     pool = json.loads(pool_path.read_text(encoding="utf-8"))
@@ -252,7 +252,7 @@ def test_study_only_compact_items_are_housekeeping_only():
     assert tagged
     for q in tagged:
         assert "43-39-22" in q["source_citation"], q["id"]
-        assert not is_exam_eligible(q)
+        assert is_exam_eligible(q) == ("study-only-compact" not in NON_EXAM_SUBTOPICS)
         # Articles III-VIII (licensure, telepsychology, temporary practice, adverse actions) stay eligible
         assert not any(
             f"Art. {art}(" in q["source_citation"] for art in ("III", "IV", "V", "VI", "VII", "VIII")
@@ -261,6 +261,21 @@ def test_study_only_compact_items_are_housekeeping_only():
     for domain, quota in DOMAIN_QUOTAS.items():
         eligible = sum(1 for q in pool if q["domain"] == domain and is_exam_eligible(q))
         assert eligible >= 3 * quota, (domain, eligible)
+
+
+def test_compact_tag_can_be_switched_on(tmp_path: Path, monkeypatch):
+    """With the compact tag added to NON_EXAM_SUBTOPICS, tagged items are never drawn and quotas hold."""
+    import gamb_exam.generator as generator
+
+    monkeypatch.setattr(
+        generator, "NON_EXAM_SUBTOPICS", frozenset({"exam-logistics", "study-only-compact"})
+    )
+    tmp_db = tmp_path / "compact.db"
+    seed_database(db_path=tmp_db)
+    for seed in range(40):
+        questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
+        assert len(questions) == sum(generator.DOMAIN_QUOTAS.values())
+        assert all(q["subtopic"] not in ("exam-logistics", "study-only-compact") for q in questions)
 
 
 def test_existing_database_is_updated_when_pool_changes(tmp_path: Path):

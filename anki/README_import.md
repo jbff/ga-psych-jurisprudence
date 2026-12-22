@@ -13,7 +13,7 @@
 3. Ensure fields map to `front`, `back`, and `tags`; choose an existing deck named **GA Jurisprudence GAMB** (or create it).
 4. Deck contains **1336 cards**, one per question in the pool, drawn from the Georgia jurisprudence corpus held in `sources/` (56 O.C.G.A. sections and the 10 Department 510 rule chapters) and from the PSI bulletin, which is referenced but not held.
 5. Ten cards tagged `exam-logistics` cover exam-day facts from the PSI bulletin (number of questions, time, passing score, fee, identification). They are study-only and are never drawn into simulated exams; suspend that tag if you do not want them. All other cards test statute or rule content.
-   A further 148 cards tagged `study-only-compact` cover housekeeping provisions of the Psychology Interjurisdictional Compact (the Commission's governance, finances, rulemaking, oversight, enforcement against states, withdrawal, amendment and construction). They are also study-only and never drawn into simulated exams or practice forms; suspend that tag to skip them.
+   A further 148 cards tagged `study-only-compact` cover housekeeping provisions of the Psychology Interjurisdictional Compact (the Commission's governance, finances, rulemaking, oversight, enforcement against states, withdrawal, amendment and construction). The tag is off by default, so these items can also appear in simulated exams and practice forms; suspend that tag to skip the cards. To keep them out of exams, add `"study-only-compact"` to `NON_EXAM_SUBTOPICS` in `gamb_exam/generator.py` and run `gamb-exam build-assets`.
 6. Tagged by the official 6 exam outline domains:
    - `licensure` (828 cards)
    - `competence` (206 cards)
