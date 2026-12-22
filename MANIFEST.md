@@ -69,19 +69,15 @@ Statute text was copied on 2026-12-22 from FindLaw's public copy of the Code ("C
 |---|---|---|
 | Board Rules Dept 510 (COMPLETE, official PDF) | sources/rules_510/department_510_full.pdf | 98 pp, current through rules filed 2026-09-17 | 
 | Rules text sidecar | sources/rules_510/department_510_full.txt | for AI ingestion (Chapters 510-1 through 510-10) |
-| Doverspike prep guide (Jan 2026) | sources/doverspike_how_to_prepare_for_the_georgia_jurisprudence_examination.pdf | commentary — NOT law |
-| Doverspike text | sources/doverspike_guide.txt | secondary prep guide |
-| PSI Candidate Bulletin (©2023) | sources/psi/psi_bulletin_1755 | exam format/fees/checkids |
-| PSI text | sources/psi/psi_bulletin_1755.txt | administrative exam bulletin |
+| PSI Candidate Information Bulletin #1755 (pointer) | sources/psi/README.md | URL, edition and the exam-format facts in the project's own words; the bulletin is not redistributed |
+
+Removed 2026-12-22: the PSI bulletin (PDF and text) and a third-party prep guide, which are other parties' copyrighted documents.
 
 Corpus complete: all sections on the Board's reference list are held except where noted above (reserved § 43-39-11; repealed § 24-9-21; July 1, 2027 versions of §§ 43-1-19 and 43-1-27 pending).
 
 ## Combined and Filtered Corpora
 
-1. **`corpus_combined/`** — Non-statutory material consolidated into Markdown:
-   - `EXAM_ADMINISTRATION_PSI.md` (PSI bulletin)
-   - `DOVERSPIKE_PREP_GUIDE.md` (Doverspike guide)
-   - The statute and rule files formerly duplicated here now exist only in `study_corpus/`.
+1. **`corpus_combined/`** — removed. It held copies of material now kept only in `study_corpus/` and third-party documents that are no longer redistributed.
 
 2. **`study_corpus/`** — The testable source material for the exam:
    - Contains NO PSI administrative policies ($85 fee, directions, check-in clothing).

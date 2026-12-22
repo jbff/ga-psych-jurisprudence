@@ -34,9 +34,8 @@ There is **zero duplication**: every piece of material exists in exactly a singl
 
 | Excluded Material | Original Location | Reason for Exclusion |
 |---|---|---|
-| **PSI Administrative Logistics** | `sources/psi/` | Exam fees ($85), testing center driving directions (Duluth, Marietta, Macon), registration forms, check-in dress codes (no hoodies/sweaters), scratch paper rules, and ID requirements will **not** appear as questions on the exam. |
-| **Doverspike Study Advice** | `sources/doverspike_guide.txt` (pp. 1–7) | General study guidance (PQRST study method, anxiety reframing, sleep hygiene, distributed learning) is study advice, not law. |
-| **Non-Statutory Case Law** | `sources/doverspike_guide.txt` (pp. 11–13) | Dr. Doverspike explicitly notes: *"The Georgia Jurisprudence Examination does not sample from decisions of the Georgia Court of Appeals."* These court cases are relevant to clinical practice commentary or the oral exam, not the closed-book MCQ jurisprudence test. |
+| **PSI Administrative Logistics** | PSI bulletin (not held; see `sources/psi/README.md`) | Exam fees, test-center directions, registration forms, check-in rules, and ID requirements will **not** appear as questions on the exam. |
+| **Non-Statutory Case Law** | — | Court decisions are not held. The examination is drawn from the statutes and Board rules, so case law is left to clinical practice commentary and the oral exam. |
 | **Reserved Statute Placeholder** | `OCGA § 43-39-11` | Reserved in the Code; no statutory text. (`§ 43-1-26` is no longer reserved: it was enacted effective July 1, 2026 and is held.) |
 
 ---

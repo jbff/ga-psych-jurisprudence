@@ -18,7 +18,7 @@ from gamb_exam.seed import DEFAULT_TSV_PATH, QUESTION_POOL_JSON
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES = "sources/rules_510/department_510_full.txt"
-PSI = "sources/psi/psi_bulletin_1755.txt"
+PSI = "sources/psi/README.md"  # pointer file; the bulletin itself is not redistributed
 SAT = "sources/ocga_satellites/"
 CH39 = "sources/ocga_43-39/"
 

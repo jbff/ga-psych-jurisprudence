@@ -255,7 +255,7 @@ The study corpus in `study_corpus/` and modular source repository in `sources/` 
 - **`study_corpus/RULES_510_FULL.md`**: Official reference text of the Rules and Regulations of the State of Georgia, Department 510 (State Board of Examiners of Psychologists), Chapters 510-1 through 510-10, including Chapter 510-4 (APA Ethics Code) and Chapter 510-5 (Supplemental Code of Conduct).
 - **`study_corpus/EXAM_SYLLABUS_AND_TOPIC_MAPPING.md`**: Detailed mapping linking each of the 6 exam domains to statutory and administrative rule sections.
 - **`data/fact_inventory.json`**: Structured inventory of **529 tested facts**, one for each distinct point tested by the question pool. Each fact carries its citation, the source file it was checked against, its domain, and the question and card that test it.
-- **`sources/`**: Modular directory preserving individual statute files (`sources/ocga_43-39/`, `sources/ocga_satellites/`), Department 510 official rules, and PSI Candidate Bulletin #1755.
+- **`sources/`**: Modular directory preserving individual statute files (`sources/ocga_43-39/`, `sources/ocga_satellites/`), Department 510 official rules, and a pointer to PSI Candidate Information Bulletin #1755 (`sources/psi/README.md`; the bulletin itself is not redistributed here).
 - **`MANIFEST.md`**: Full audit manifest, line/word counts, and verification status for all primary source files.
 
 ---

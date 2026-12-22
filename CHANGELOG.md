@@ -72,6 +72,7 @@ No version number, tag or release has been assigned yet.
 - Anki import guide: card counts per domain and the note on logistics cards corrected. (MISC-005)
 - MANIFEST and study corpus README updated to the 56 sections held. (SRC-006)
 - Syllabus mapping: corrected more than 20 statements and rule pinpoints that the source text does not support (for example late renewal "through April 30", minors' records, second-degree improper sexual contact as a felony, Rule 510-5-.01 and 510-5-.08 pinpoints).
+- Removed the PSI Candidate Information Bulletin (PDF and text) and a third-party prep guide, which are other parties' copyrighted documents. `sources/psi/README.md` now gives the official URL, the edition used, and the exam-format facts in the project's own words. `corpus_combined/` is gone. (MISC-004)
 - Removed `corpus_combined/STATUTES_OC_GA.md` and `RULES_510_FULL.md`, byte-identical copies of the files in `study_corpus/` that nothing reads. (MISC-007, partly)
 
 ### Tests

@@ -9619,7 +9619,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, how many questions are on the GAMB exam, and what does it say about experimental questions?",
       "answer": "50 questions; in addition, five to ten unscored 'experimental' questions may be administered, and the time taken to answer them does not count against examination time",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       463
@@ -9640,7 +9640,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, what is the time limit for the GAMB jurisprudence exam?",
       "answer": "60 minutes (1 hour)",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       464
@@ -9661,7 +9661,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, what is the minimum passing score on the GAMB exam?",
       "answer": "38 correct out of 50 scored items (76%)",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       465
@@ -9682,7 +9682,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, does the 15-minute tutorial count against the 60-minute exam time?",
       "answer": "No; candidates receive up to 15 minutes of tutorial time, which does not count against the 60 minutes of testing time",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       466
@@ -9703,7 +9703,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, what is the examination fee for the GAMB jurisprudence exam?",
       "answer": "$85 per registration",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       467
@@ -9724,7 +9724,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, how many business days does PSI take to process a fax registration?",
       "answer": "4 business days",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       468
@@ -9745,7 +9745,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, how long does PSI hold unclaimed personal items before disposal?",
       "answer": "Items unclaimed after 30 days will be disposed of or donated at PSI's discretion",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       469
@@ -9766,7 +9766,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI content outline, which domain has the largest question quota on the exam?",
       "answer": "Professional Relationships (14 scored questions)",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       470
@@ -9787,7 +9787,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, what ID requirements must candidates meet at the testing center?",
       "answer": "Two forms of identification: one primary government-issued photo ID with signature, and one secondary ID with pre-printed legal name",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       471
@@ -9808,7 +9808,7 @@
     "key_parameters": {
       "tested_point": "According to the PSI Bulletin, is the Georgia Psychology Jurisprudence Examination open or closed book?",
       "answer": "No; the examination is strictly closed book, and candidates may not bring books, notes, or reference aids into the examination room",
-      "source_file": "sources/psi/psi_bulletin_1755.txt"
+      "source_file": "sources/psi/README.md"
     },
     "associated_question_ids": [
       472
