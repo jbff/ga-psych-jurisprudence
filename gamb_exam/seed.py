@@ -7,6 +7,7 @@ legally plausible distractors and code citations, and seeds data/gamb_exam.db.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import random
 import re
@@ -20,6 +21,7 @@ from gamb_exam.db import (
     get_connection,
     init_db,
     insert_questions,
+    set_pool_fingerprint,
 )
 
 OFFICIAL_DOMAINS: set[str] = {
@@ -39,6 +41,13 @@ QUESTION_POOL_VERSION = "2.0"
 QUESTION_POOL_DATE = "11/06/2026"
 
 
+def current_pool_fingerprint() -> str | None:
+    """Return a SHA-256 fingerprint of the shipped question pool, or None if absent."""
+    if not QUESTION_POOL_JSON.exists():
+        return None
+    return hashlib.sha256(QUESTION_POOL_JSON.read_bytes()).hexdigest()
+
+
 def get_pool_metadata() -> dict[str, Any]:
     """Return question pool metadata including version and release date."""
     if QUESTION_POOL_METADATA_JSON.exists():
@@ -47,7 +56,7 @@ def get_pool_metadata() -> dict[str, Any]:
     return {
         "version": QUESTION_POOL_VERSION,
         "date": QUESTION_POOL_DATE,
-        "total_questions": 472,
+        "total_questions": 835,
         "description": "Georgia Psychology Jurisprudence Examination curated question bank",
     }
 
@@ -653,7 +662,87 @@ def seed_database(
         conn.close()
 
     # 3. Insert fresh questions
-    return insert_questions(questions, db_path=target_db)
+    inserted = insert_questions(questions, db_path=target_db)
+
+    # 4. Remember which pool this database holds, so later pool updates are detected
+    fingerprint = current_pool_fingerprint()
+    if tsv_path is None and fingerprint is not None:
+        set_pool_fingerprint(fingerprint, db_path=target_db)
+    return inserted
+
+
+def sync_question_pool(db_path: Path | str | None = None) -> int:
+    """Bring an already-seeded database up to date with the shipped question pool.
+
+    Questions are matched by id: existing rows are updated in place and new ids
+    are inserted, so session history that refers to question ids is kept. Rows
+    whose id is no longer in the pool are removed only when no recorded answer
+    refers to them.
+
+    Returns the number of questions in the pool.
+    """
+    target_db = DEFAULT_DB_PATH if db_path is None else Path(db_path)
+    init_db(target_db)
+    questions = build_question_records()
+    pool_ids = {q["id"] for q in questions}
+
+    conn = get_connection(target_db)
+    try:
+        with conn:
+            cursor = conn.cursor()
+            cursor.executemany(
+                """
+                INSERT INTO questions (
+                    id, domain, subtopic, source_citation, question_text,
+                    option_a, option_b, option_c, option_d,
+                    correct_option, explanation
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(id) DO UPDATE SET
+                    domain = excluded.domain,
+                    subtopic = excluded.subtopic,
+                    source_citation = excluded.source_citation,
+                    question_text = excluded.question_text,
+                    option_a = excluded.option_a,
+                    option_b = excluded.option_b,
+                    option_c = excluded.option_c,
+                    option_d = excluded.option_d,
+                    correct_option = excluded.correct_option,
+                    explanation = excluded.explanation
+                """,
+                [
+                    (
+                        q["id"],
+                        q["domain"],
+                        q.get("subtopic"),
+                        q["source_citation"],
+                        q["question_text"],
+                        q["option_a"],
+                        q["option_b"],
+                        q["option_c"],
+                        q["option_d"],
+                        q["correct_option"],
+                        q["explanation"],
+                    )
+                    for q in questions
+                ],
+            )
+            existing_ids = [row[0] for row in cursor.execute("SELECT id FROM questions")]
+            for stale_id in existing_ids:
+                if stale_id in pool_ids:
+                    continue
+                referenced = cursor.execute(
+                    "SELECT 1 FROM session_answers WHERE question_id = ? LIMIT 1",
+                    (stale_id,),
+                ).fetchone()
+                if referenced is None:
+                    cursor.execute("DELETE FROM questions WHERE id = ?", (stale_id,))
+    finally:
+        conn.close()
+
+    fingerprint = current_pool_fingerprint()
+    if fingerprint is not None:
+        set_pool_fingerprint(fingerprint, db_path=target_db)
+    return len(questions)
 
 
 if __name__ == "__main__":

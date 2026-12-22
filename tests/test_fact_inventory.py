@@ -367,3 +367,70 @@ def test_validate_and_verify_malformed_facts(question_pool: list[dict], anki_lin
 
 
 
+
+
+def test_citation_keys_are_section_level():
+    """citation_keys reduces a citation to the provisions it names."""
+    from gamb_exam.fact_registry import citation_keys
+
+    assert citation_keys("O.C.G.A. § 43-1-19(a)(7)") == ["43-1-19"]
+    assert citation_keys("OCGA 43-1-27; OCGA 16-13-111") == ["43-1-27", "16-13-111"]
+    assert citation_keys("APA 4.05(b) / Rule 510-4-.02") == ["APA 4.05"]
+    assert citation_keys("Rule 510-2-.05(5)(b)2") == ["Rule 510-2-.05"]
+    assert citation_keys("O.C.G.A. § 16-6-5.1(c), (g)") == ["16-6-5.1"]
+    assert citation_keys("PSI Candidate Information Bulletin #1755 (2023), p. 4") == ["PSI"]
+
+
+def test_every_question_linked_to_fact_of_same_provision(
+    facts: list[dict], question_pool: list[dict]
+):
+    """Coverage means more than non-empty lists: every question is linked from a
+    fact that cites the same provision, and names that fact in its own fact_ids."""
+    from gamb_exam.fact_registry import citation_keys
+
+    by_id = {q["id"]: q for q in question_pool}
+    linked: set[int] = set()
+    for fact in facts:
+        fact_keys = set(citation_keys(fact["citation"]))
+        assert fact_keys, f"{fact['fact_id']} has no recognizable provision"
+        assert fact["associated_question_ids"] == fact["associated_anki_card_ids"]
+        for qid in fact["associated_question_ids"]:
+            question = by_id[qid]
+            assert fact_keys & set(citation_keys(question["source_citation"])), (
+                f"{fact['fact_id']} links Q{qid}, which cites {question['source_citation']}"
+            )
+            assert fact["fact_id"] in question["fact_ids"]
+            linked.add(qid)
+    assert linked == set(by_id), f"Unlinked questions: {sorted(set(by_id) - linked)[:20]}"
+
+
+def test_validate_fact_inventory_catches_cross_provision_link(
+    facts: list[dict], question_pool: list[dict], anki_lines: list[str]
+):
+    """A fact linked to a question that cites another provision is reported."""
+    import copy
+
+    from gamb_exam.fact_registry import citation_keys
+
+    tampered = copy.deepcopy(facts)
+    victim = tampered[0]
+    victim_keys = set(citation_keys(victim["citation"]))
+    other = next(
+        q for q in question_pool if not (victim_keys & set(citation_keys(q["source_citation"])))
+    )
+    victim["associated_question_ids"].append(other["id"])
+    victim["associated_anki_card_ids"].append(other["id"])
+    errors = validate_fact_inventory(tampered, question_pool=question_pool, anki_lines=anki_lines)
+    assert any("different provision" in err and victim["fact_id"] in err for err in errors)
+
+
+def test_verified_facts_name_a_held_source_file(facts: list[dict]):
+    """A fact is only 'verified' if the source text it was checked against is held."""
+    root = FACT_INVENTORY_JSON.parent.parent
+    for fact in facts:
+        if fact["audit_status"] != "verified":
+            continue
+        source_file = fact["key_parameters"].get("source_file")
+        assert source_file and (root / source_file).exists(), (
+            f"{fact['fact_id']} is verified but its source file {source_file!r} is not held"
+        )

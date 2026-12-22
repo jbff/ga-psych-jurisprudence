@@ -16,5 +16,6 @@ release_assets/
 *.swp
 data/*
 !data/fact_inventory.json
+!data/consolidation_id_map.json
 *.db
 *.sqlite*

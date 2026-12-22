@@ -21,7 +21,7 @@ A structured, independently developed jurisprudence examination study kit, print
 
 ## 📦 Study Products & Downloads (No Installation Required)
 
-The study aids provided in this repository are packaged in ready-to-use, zero-dependency consumer formats to support candidate preparation. You do **not** need programming knowledge, Python, or command-line tools to start studying immediately. All study products are compiled from **Question Pool Version 2.0 (Release Date: 11/06/2026)** and structured around our **205-item Atomic Fact Inventory** (`data/fact_inventory.json`).
+The study aids provided in this repository are packaged in ready-to-use, zero-dependency consumer formats to support candidate preparation. You do **not** need programming knowledge, Python, or command-line tools to start studying immediately. All study products are compiled from **Question Pool Version 2.0 (Release Date: 11/06/2026)** and structured around our **1,423-fact inventory** (`data/fact_inventory.json`).
 
 > 💡 **Pre-Packaged Downloads Available**: You can download individual PDFs, the offline web quizzer, Anki flashcards, or the all-in-one ZIP archive (`GAMB_Study_Package_v2.0_All_Files.zip`) directly from the **[GitHub v2.0 Release](https://github.com/jbff/ga-psych-jurisprudence/releases/tag/v2.0)**.
 
@@ -31,11 +31,11 @@ The study aids provided in this repository are packaged in ready-to-use, zero-de
 | :--- | :---: | :--- | :--- |
 | **Numbers & Deadlines Cram Sheet** | `PDF` | Chronological fast-lookup tables compiling statutory hours, days, months, years, and supervision ratios identified in the study corpus. | [Download Numbers Cheat Sheet PDF](pdfs/GAMB_Numbers_And_Deadlines_Cheat_Sheet.pdf) |
 | **Statutory Cheat Sheet** | `PDF` | Thematic deep-dive cross-referencing O.C.G.A. Titles 16, 19, 30, 37, 43, 50 and Board Rules Chapter 510. | [Download Statutory Cheat Sheet PDF](pdfs/GAMB_Statutory_Cheat_Sheet.pdf) |
-| **472-Question Compendium** | `PDF` | Self-study question compendium organized by domain (Part I: Questions without answers; Part II: Back-of-book annotated key & citations). | [Download Compendium PDF](pdfs/GAMB_Question_Compendium.pdf) |
+| **835-Question Compendium** | `PDF` | Self-study question compendium organized by domain (Part I: Questions without answers; Part II: Back-of-book annotated key & citations). | [Download Compendium PDF](pdfs/GAMB_Question_Compendium.pdf) |
 | **Practice Exam Form A** | `PDF` | 50-question mock exam booklet with instructions, bubble sheet, and annotated answer key in back. | [Download Form A PDF](pdfs/GAMB_Practice_Exam_Form_A.pdf) |
 | **Practice Exam Form B** | `PDF` | 50-question mock exam booklet with instructions, bubble sheet, and annotated answer key in back. | [Download Form B PDF](pdfs/GAMB_Practice_Exam_Form_B.pdf) |
 | **Practice Exam Form C** | `PDF` | 50-question mock exam booklet with instructions, bubble sheet, and annotated answer key in back. | [Download Form C PDF](pdfs/GAMB_Practice_Exam_Form_C.pdf) |
-| **Anki Flashcard Deck** | `TSV` | 472 atomic flashcards for Anki, AnkiDroid, and AnkiMobile. | [anki/gamb_deck.tsv](anki/gamb_deck.tsv) |
+| **Anki Flashcard Deck** | `TSV` | 835 flashcards for Anki, AnkiDroid, and AnkiMobile. | [anki/gamb_deck.tsv](anki/gamb_deck.tsv) |
 
 *(Note: Raw Markdown versions of all study guides and exam forms are also available in [`docs/study_materials/`](docs/study_materials/).)*
 
@@ -57,11 +57,11 @@ Typeset with professional CSS Paged Media standards for crisp printing or digita
   - Compiles key statutory timeframes identified in the rules and code into four tables: **The Clock (Hours)** for emergency commitments and mandatory reporting; **The Calendar (Days)** for application deadlines, temporary practice limits, conviction notices, and late renewal grace periods; **Months & Years** for training completion windows, license durations, and record retention; and **Supervision & Standards** for supervision ratios, CE caps, and passing cutoffs.
 - **[Statutory Cheat Sheet PDF](pdfs/GAMB_Statutory_Cheat_Sheet.pdf)** (and [Markdown](docs/study_materials/cheat_sheet.md)):
   - Thematic quick-reference summary cross-referencing Georgia Code and Board rules across 4 core domains: *Licensure, Supervision & Continuing Education*; *Mandatory Reporting & Emergency Involuntary Commitment*; *Confidentiality, Evidentiary Privilege & Prohibited Relationships*; and *Recordkeeping, Practice Limits & Disciplinary Penalties*.
-- **[472-Question Compendium PDF](pdfs/GAMB_Question_Compendium.pdf)** (Question Compendium):
-  - **Part I (Question Bank)**: All 472 curated questions organized by domain with multiple-choice stems. Questions contain **no spoilers or answers** on the page.
+- **[835-Question Compendium PDF](pdfs/GAMB_Question_Compendium.pdf)** (Question Compendium):
+  - **Part I (Question Bank)**: All 835 curated questions organized by domain with multiple-choice stems. Questions contain **no spoilers or answers** on the page.
   - **Part II (Annotated Answer Key)**: Located in the back of the book, providing the correct option, primary statutory citation, and detailed legal rationale for every question.
 - **Practice Exam Booklets ([Form A](pdfs/GAMB_Practice_Exam_Form_A.pdf), [Form B](pdfs/GAMB_Practice_Exam_Form_B.pdf), [Form C](pdfs/GAMB_Practice_Exam_Form_C.pdf))**:
-  - Three distinct, non-overlapping 50-question mock exams generated with stratified blueprint quotas (14/13/9/6/5/3).
+  - Three 50-question mock exams that share no question with one another (150 distinct questions), generated with stratified blueprint quotas (14/13/9/6/5/3).
   - Each booklet includes:
     1. Official cover sheet with test administration instructions and 76% passing threshold.
     2. 50 exam questions without answers.
@@ -72,7 +72,7 @@ Typeset with professional CSS Paged Media standards for crisp printing or digita
 
 ### 🗂️ 2. Spaced-Repetition Anki Flashcards (`anki/gamb_deck.tsv`)
 
-A curated deck of 472 atomic flashcards formatted for [Anki](https://apps.ankiweb.net/), [AnkiDroid](https://play.google.com/store/apps/details?id=com.ichi2.anki), and [AnkiMobile](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387).
+A curated deck of 835 flashcards formatted for [Anki](https://apps.ankiweb.net/), [AnkiDroid](https://play.google.com/store/apps/details?id=com.ichi2.anki), and [AnkiMobile](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387).
 
 - **How to Import into Desktop Anki:**
   1. Open Anki (2.1+), select **File > Import...**
@@ -90,7 +90,7 @@ A curated deck of 472 atomic flashcards formatted for [Anki](https://apps.ankiwe
 
 ### 🌐 3. Interactive Web Quizzer (`web/index.html`)
 
-A standalone, self-contained single-file web application with all 472 questions, distractors, legal rationales, and statutory citations embedded directly in the file. It runs completely offline with zero installation or external network requests.
+A standalone, self-contained single-file web application with all 835 questions, distractors, legal rationales, and statutory citations embedded directly in the file. It runs completely offline with zero installation or external network requests.
 
 - **How to Open Locally:**
   - Double-click [`web/index.html`](web/index.html) in your computer's file manager (Finder, Windows Explorer).
@@ -146,10 +146,10 @@ uv run gamb-exam build-assets
 The Georgia Jurisprudence Examination (GAMB) tests knowledge of Georgia statutory law (O.C.G.A.) and official Rules and Regulations of the State of Georgia (Department 510) governing the practice of psychology.
 
 - **Exam Delivery**: Computer-based testing administered at PSI testing centers (or approved remote proctoring)
-- **Format**: **60 multiple-choice questions** presented in 60 minutes (4 options each: A, B, C, D)
-  - **50 Scored Items**: Sampled strictly according to the official 6-domain Board blueprint below
-  - **Up to 10 Unscored Pretest Items**: As documented in PSI Candidate Information Bulletin #1755, the testing vendor includes unscored experimental questions to evaluate items for future forms; these do not count toward your score
-- **Time Limit**: 60 minutes (averaging 60 seconds per item across all 60 questions)
+- **Format**: **50 multiple-choice questions** in 60 minutes (4 options each: A, B, C, D), distributed across the official 6-domain outline below
+  - **Experimental Items**: PSI Candidate Information Bulletin #1755 states that, in addition to the 50 questions, five to ten unscored "experimental" questions may be administered; they are not counted in the score, and the time taken to answer them does not count against examination time
+- **Passing Score**: 38 out of 50
+- **Time Limit**: 60 minutes for the 50 scored questions
 - **Condition**: Closed book, computer-based testing via PSI
 - **Passing Cutoff**: **38 / 50 scored items (76.0%)**
 
@@ -186,7 +186,7 @@ uv run gamb-exam test
 ### Complete CLI Subcommands Reference
 
 - **`uv run gamb-exam test`**  
-  Launches a 60-minute timed 50-question mock exam. Stratified sampling applies Board domain blueprint proportions (14/13/9/6/5/3) with randomized distractor order. Draws from a curated 472-question bank where distractors are drafted to reflect plausible Georgia legal standards and statutory numbers. Features live countdown timer, flag tracking, navigation jump grid, and post-exam score diagnostics with domain-level breakdown and review mode.
+  Launches a 60-minute timed 50-question mock exam. Stratified sampling applies Board domain blueprint proportions (14/13/9/6/5/3) with randomized distractor order. Inside each domain the exam takes one item per outline topic in turn and favours core rules: every item has a tier (1 core, 2 supporting, 3 micro-detail) weighted 6/3/1, with at most five tier 3 items, one Psychology Interjurisdictional Compact item and three items from any one section, rule or standard per exam. Study mode and the flashcards cover every item (`gamb-exam study --tier details` drills the micro-details). Draws from a curated 835-question bank where distractors are drafted to reflect plausible Georgia legal standards and statutory numbers. Features live countdown timer, flag tracking, navigation jump grid, and post-exam score diagnostics with domain-level breakdown and review mode.
 
 - **`uv run gamb-exam study [--domain <domain>] [--count <N>]`**  
   Untimed study drill mode. Questions reveal immediate feedback, full statutory explanations, and legal citations upon answering.
@@ -235,9 +235,9 @@ uv run gamb-exam test
 
 The study corpus in `study_corpus/` and modular source repository in `sources/` provide reference copies of key Georgia statutes, administrative rules, and incorporated authorities relevant to the examination syllabus:
 
-- **`study_corpus/STATUTES_OC_GA.md`**: Reference text of **48 Georgia Code sections** compiled for examination study—including the 44 sections from the Board's published reference list alongside 4 key 1-hop incorporated satellite statutes added in Version 2.0:
-  - **Title 43 Ch. 39**: Georgia Psychology Practice Act (O.C.G.A. §§ 43-39-1 through 43-39-20).
-  - **Title 43 Ch. 1**: General Provisions for Professional Licensing Boards (§§ 43-1-19 through 43-1-25, and § 43-1-27 felony notification).
+- **`study_corpus/STATUTES_OC_GA.md`**: Reference text of **56 Georgia Code sections** compiled for examination study (text copied from FindLaw's public copy of the Code, "Current as of March 28, 2024", retrieved 2026-12-22, and from the General Assembly's 2025 Supplement for §§ 43-1-17 and 43-1-26; compared word for word on 2026-12-22 with the official Code on the General Assembly's LexisNexis public-access site, current through the 2026 sessions, and corrected where it differed). It covers the sections on the Board's published reference list and incorporated statutes:
+  - **Title 43 Ch. 39**: Georgia Psychology Practice Act (O.C.G.A. §§ 43-39-1 through 43-39-20; § 43-39-11 is reserved) and the Psychology Interjurisdictional Compact (§§ 43-39-21, 43-39-22).
+  - **Title 43 Ch. 1**: General Provisions for Professional Licensing Boards (§ 43-1-17 removal of board members; §§ 43-1-19 through 43-1-27, including § 43-1-26 limit on board rulemaking and § 43-1-27 felony notification). §§ 43-1-19 and 43-1-27 have amended versions taking effect July 1, 2027 that are not yet held.
   - **Title 19 Ch. 7**: Mandatory Child Abuse Reporting (§ 19-7-5, with 2025 recodification notes).
   - **Title 16 Ch. 6**: Sexual Offenses incorporated into child abuse reporting and psychotherapist misconduct:
     - **§ 16-6-3**: Statutory rape (elements, victim < 16, and close-in-age Romeo & Juliet misdemeanor exceptions).
@@ -245,31 +245,31 @@ The study corpus in `study_corpus/` and modular source repository in `sources/` 
     - **§ 16-6-5**: Enticing a child for indecent purposes (luring/asportation elements and close-in-age misdemeanor exceptions).
     - **§ 16-6-5.1**: Sexual assault by persons with supervisory authority / psychotherapists.
   - **Title 24 Evidence**: Privileged communications:
-    - **§ 24-5-501**: Privileged communications under the post-2013 Evidence Code, anchoring psychologist-patient privilege to attorney-client standards and creating multidisciplinary psychotherapy team privilege.
-    - **§ 24-9-21**: Predecessor privilege statute referenced in historical board materials.
-  - **Title 30 Ch. 5**: Protection of Disabled Adults and Elder Persons (§ 30-5-4 reporting mandate).
+    - **§ 24-5-501**: Privileged communications under the post-2013 Evidence Code, including psychologist-patient privilege and the exclusion of communications among listed mental health professionals treating the same patient.
+    - **§ 24-9-21**: Repealed predecessor of § 24-5-501, still named on the Board's reference list; kept for reference with a repeal notice.
+  - **Title 30 Ch. 5**: Protection of Disabled Adults and Elder Persons (§ 30-5-3 definitions, § 30-5-4 reporting mandate, § 30-5-8 penalties).
   - **Title 31 Ch. 7**: Health Service Provider Psychologists and hospital staff privileges (§§ 31-7-160 through 31-7-165).
-  - **Title 37 Ch. 3**: Examination, Treatment, and Involuntary Patients (§ 37-3-41 Form 1013 emergency admission authority).
+  - **Title 37 Ch. 3**: Examination, Treatment, and Involuntary Patients (§ 37-3-1 definitions, § 37-3-41 emergency examination certificates and court orders, § 37-3-42 emergency custody by peace officers).
   - **Title 16 Ch. 13**: Controlled Substances license sanctions (§§ 16-13-110 through 16-13-114).
   - **Title 50 Ch. 13 & 18**: Georgia Administrative Procedure Act and Open Records Act provisions referenced in board hearings and child abuse record confidentiality.
 - **`study_corpus/RULES_510_FULL.md`**: Official reference text of the Rules and Regulations of the State of Georgia, Department 510 (State Board of Examiners of Psychologists), Chapters 510-1 through 510-10, including Chapter 510-4 (APA Ethics Code) and Chapter 510-5 (Supplemental Code of Conduct).
 - **`study_corpus/EXAM_SYLLABUS_AND_TOPIC_MAPPING.md`**: Detailed mapping linking each of the 6 exam domains to statutory and administrative rule sections.
-- **`data/fact_inventory.json`**: Structured inventory of **205 atomic legal and regulatory facts** identified from primary sources during our curriculum review, each mapped with statutory citations, machine domain slugs, question IDs, and Anki card tags.
-- **`sources/`**: Modular directory preserving individual statute files (`sources/ocga_43-39/`, `sources/ocga_satellites/`), Department 510 official rules, and PSI Candidate Bulletin #1755.
+- **`data/fact_inventory.json`**: Structured inventory of **1,423 tested facts**, one for each distinct point stated by the question pool; a combined question carries several facts. Each fact carries its citation, the source file it was checked against, its domain, and the question and card that test it.
+- **`sources/`**: Modular directory preserving individual statute files (`sources/ocga_43-39/`, `sources/ocga_satellites/`), Department 510 official rules, and a pointer to PSI Candidate Information Bulletin #1755 (`sources/psi/README.md`; the bulletin itself is not redistributed here).
 - **`MANIFEST.md`**: Full audit manifest, line/word counts, and verification status for all primary source files.
 
 ---
 
 ## Curated Question Bank & Design Standards
 
-The full 472-question examination pool (`gamb_exam/question_pool.json`) has undergone structured editorial review and is officially versioned:
+The full 835-question pool (`gamb_exam/question_pool.json`) has undergone structured editorial review and is officially versioned:
 - **Versioned Pool Standard**: Labeled **Version 2.0 (Release Date: 11/06/2026)** with schema metadata in `gamb_exam/question_pool_metadata.json`. All generated PDF documents, markdown booklets, and the web application display this version in running headers and cover pages.
 - **Targeted Atomic Fact Alignment**: Each question in the pool is designed to align directly with an identified atomic fact in `data/fact_inventory.json` with bidirectional traceability across questions and flashcards.
 - **Distractor Review & Balanced Alternatives**: Polar questions have been reviewed and structured to avoid obvious giveaway distractors (avoiding 3-Yes/1-No or 1-Yes/3-No imbalances; utilizing balanced 2-Yes/2-No formulations with distinct legal rationales or declarative non-polar choices).
 - **Context-Responsive Options**: Distractors are drafted to address the question prompt directly using plausible Georgia statutory numbers, procedures, or standards, avoiding arbitrary or non-contextual fallback choices.
 - **Syntax and Distractor Balance**: Avoids bare "Yes" or "No" answers; options are written with parallel explanatory clauses, uniform syntactic tone, and comparable lengths.
 - **Grounded Legal Rationale**: Each question is keyed to a specific statutory citation or administrative rule under O.C.G.A., Georgia Board Rules (Chapter 510), or the APA Ethics Code, with an intended single best answer supported by legal rationale.
-- **Balanced Key Distribution**: Answer keys are roughly evenly distributed across all 472 items (~25% each across A, B, C, and D) to prevent position bias.
+- **Balanced Key Distribution**: Answer keys are roughly evenly distributed across all 835 items (~25% each across A, B, C, and D) to prevent position bias.
 - **Stateless Database Generation**: The SQLite database (`data/gamb_exam.db`) is generated on-demand at runtime from `gamb_exam/question_pool.json` and kept strictly outside git tracking.
 
 ---
@@ -285,9 +285,10 @@ The full 472-question examination pool (`gamb_exam/question_pool.json`) has unde
 # Run pytest with uv
 uv run pytest
 ```
-All **103 unit, pool, CLI, TUI, fact inventory, and asset build tests** verify:
-- Fact inventory integrity, verifying that all 205 inventory items map to questions and flashcards in the repository with valid statutory citations and schema conformity (`test_fact_inventory.py`).
-- SQLite question pool integrity, unique IDs 1–472, schema conformity, distractor uniqueness, and polar giveaway prevention (`test_question_pool.py`, `test_seed.py`, `test_db.py`).
+All **136 unit, pool, CLI, TUI, fact inventory, source regression, and asset build tests** verify:
+- Fact inventory integrity: every fact links only to questions and cards that cite the same provision, every question is linked, and every verified fact names a source file that is held (`test_fact_inventory.py`).
+- Source regressions: answers corrected in the December 2026 review are tied to wording in the source files (`test_source_regressions.py`).
+- SQLite question pool integrity, unique IDs 1–835, schema conformity, distractor uniqueness, and polar giveaway prevention (`test_question_pool.py`, `test_seed.py`, `test_db.py`).
 - Stratified 50-question mock exam sampler and Markdown export formatting (`test_generator.py`).
 - TUI state machines, navigation, flag toggling, answer scoring, timer operations, and review mode (`test_tui.py`).
 - CLI argument parsing, help output, and subcommands (`test_cli.py`).

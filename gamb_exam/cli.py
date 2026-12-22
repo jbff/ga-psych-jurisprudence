@@ -58,12 +58,19 @@ def handle_test(args: argparse.Namespace) -> int:
 def handle_study(args: argparse.Namespace) -> int:
     """Handle the 'study' subcommand to run an untimed drill with instant feedback."""
     ensure_db_initialized(args.db)
+    tier = getattr(args, "tier", None)
     questions = get_study_questions(
         domain=args.domain,
-        limit=args.count,
+        limit=None if tier else args.count,
         prioritize_unseen=not args.no_unseen,
         db_path=args.db,
     )
+    if tier:
+        # "details" drills the micro-detail items that simulated exams rarely draw.
+        wanted = {"core": 1, "supporting": 2, "details": 3}[tier]
+        from gamb_exam.generator import item_tier
+
+        questions = [q for q in questions if item_tier(q) == wanted][: args.count]
 
     if not questions:
         console.print("[yellow]No questions found for study drill.[/yellow]")
@@ -379,6 +386,16 @@ def create_parser() -> argparse.ArgumentParser:
         ],
         default=None,
         help="Filter study drill questions to a specific jurisprudence domain",
+    )
+    study_parser.add_argument(
+        "--tier",
+        choices=["core", "supporting", "details"],
+        default=None,
+        help=(
+            "Drill one tier only: core rules, supporting numbers and conditions, or the "
+            "micro-details (governance, procedure, definitions) that simulated exams rarely draw. "
+            "Default: every item"
+        ),
     )
     study_parser.add_argument(
         "--count",

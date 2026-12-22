@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import math
 import random
+import re
 from pathlib import Path
 from typing import Any
 
@@ -19,6 +21,204 @@ DOMAIN_QUOTAS: dict[str, int] = {
     "privacy": 5,
     "recordkeeping": 3,
 }
+
+# Subtopic tags that mark study-only items: kept in study mode and the
+# flashcards but never drawn into a simulated exam. None at present (the
+# exam-logistics items about the test itself were removed from the pool).
+NON_EXAM_SUBTOPICS: frozenset[str] = frozenset()
+
+# --- Exam sampling rule -------------------------------------------------------
+# Every pool item carries a tier and an outline topic (see question_pool.json):
+#   tier 1  core rule a practising Georgia psychologist must know
+#   tier 2  supporting number, deadline, condition or exception
+#   tier 3  micro-detail (governance, procedure, housekeeping, bare definitions)
+# A simulated exam keeps the domain quotas exact and, inside each domain, takes
+# one item per outline topic in turn so the exam spreads across topics. Within a
+# topic the item is drawn with these weights, so core rules dominate:
+TIER_WEIGHTS: dict[int, int] = {1: 6, 2: 3, 3: 1}
+# Tier 3 items allowed per domain in one exam:
+TIER3_ALLOWANCE: dict[str, int] = {
+    "prof-relationships": 1,
+    "licensure": 1,
+    "competence": 1,
+    "assessment": 1,
+    "privacy": 1,
+    "recordkeeping": 1,
+}
+# ... and in the whole exam:
+MAX_TIER3_PER_EXAM: int = 5
+# Items on the Psychology Interjurisdictional Compact (O.C.G.A. § 43-39-22)
+# allowed in one exam:
+MAX_COMPACT_PER_EXAM: int = 1
+COMPACT_CITATION_MARK: str = "43-39-22"
+# Items from one Code section, Board rule or APA standard allowed in one exam (for example Rule 510-2-.05 or O.C.G.A. § 37-3-1):
+MAX_PER_SOURCE: int = 3
+# Study mode and the flash cards are not affected: they cover every item.
+
+_SOURCE_RE = re.compile(r"\d+-\d+-\.\d+|\d+-\d+-\d+(?:\.\d+)?|\b\d{1,2}\.\d{2}\b")
+_POOL_JSON = Path(__file__).resolve().parent / "question_pool.json"
+_META_CACHE: dict[str, Any] = {"mtime": None, "meta": {}}
+
+
+def load_item_meta() -> dict[int, tuple[int, str]]:
+    """Return {question id: (tier, outline topic)} from question_pool.json."""
+    try:
+        mtime = _POOL_JSON.stat().st_mtime
+    except OSError:
+        return {}
+    if _META_CACHE["mtime"] != mtime:
+        import json
+
+        with _POOL_JSON.open("r", encoding="utf-8") as f:
+            pool = json.load(f)
+        _META_CACHE["meta"] = {
+            q["id"]: (int(q.get("tier", 1)), str(q.get("topic") or "Other")) for q in pool
+        }
+        _META_CACHE["mtime"] = mtime
+    return _META_CACHE["meta"]
+
+
+def is_exam_eligible(question: dict[str, Any]) -> bool:
+    """Return True if the question may be drawn into a simulated exam."""
+    return (question.get("subtopic") or "") not in NON_EXAM_SUBTOPICS
+
+
+def is_compact_item(question: dict[str, Any]) -> bool:
+    """Return True if the question is on the Psychology Interjurisdictional Compact."""
+    return COMPACT_CITATION_MARK in (question.get("source_citation") or "")
+
+
+def item_source(question: dict[str, Any]) -> str:
+    """Code section, Board rule or APA standard the item cites, without paragraph."""
+    cite = question.get("source_citation") or ""
+    m = _SOURCE_RE.search(cite)
+    return m.group(0) if m else cite
+
+
+def item_tier(question: dict[str, Any]) -> int:
+    tier = question.get("tier")
+    if tier is None:
+        tier = load_item_meta().get(question.get("id"), (1, ""))[0]
+    return int(tier)
+
+
+def item_topic(question: dict[str, Any]) -> str:
+    topic = question.get("topic")
+    if not topic:
+        topic = load_item_meta().get(question.get("id"), (1, ""))[1]
+    return str(topic or question.get("subtopic") or "Other")
+
+
+def select_domain_items(
+    candidates: list[dict[str, Any]],
+    domain: str,
+    quota: int,
+    rng: random.Random,
+    state: dict[str, Any] | None = None,
+    prioritize_unseen: bool = False,
+) -> list[dict[str, Any]]:
+    """Pick `quota` items for one domain under the exam sampling rule.
+
+    `candidates` are the exam-eligible items of the domain. `state` is shared by
+    the domains of one exam: compact items drawn ("compact"), tier 3 items drawn
+    ("tier3") and items drawn per source ("sources").
+    """
+    if state is None:
+        state = {}
+    state.setdefault("compact", 0)
+    state.setdefault("tier3", 0)
+    source_count: dict[str, int] = state.setdefault("sources", {})  # type: ignore[assignment]
+    if len(candidates) < quota:
+        raise ValueError(
+            f"Insufficient questions in domain '{domain}': requested {quota}, found {len(candidates)}"
+        )
+    candidates = sorted(candidates, key=lambda x: x.get("id", 0))
+    # Look tier, topic and source up once per item.
+    tiers = {id(q): item_tier(q) for q in candidates}
+    topics = {id(q): item_topic(q) for q in candidates}
+    sources = {id(q): item_source(q) for q in candidates}
+    allowance = TIER3_ALLOWANCE.get(domain, 0)
+    picked: list[dict[str, Any]] = []
+    picked_ids: set[Any] = set()
+    tier3 = 0
+    # relax 0: all caps; 1: tier-3 allowance lifted; 2: compact cap lifted too;
+    # 3: per-source cap lifted. Relaxation only happens when a (small) pool
+    # cannot fill the quota otherwise.
+    relax = 0
+    def allowed(q: dict[str, Any]) -> bool:
+        if q.get("id") in picked_ids:
+            return False
+        if relax < 1 and tiers[id(q)] >= 3 and (
+            tier3 >= allowance or state["tier3"] >= MAX_TIER3_PER_EXAM
+        ):
+            return False
+        if relax < 2 and is_compact_item(q) and state["compact"] >= MAX_COMPACT_PER_EXAM:
+            return False
+        if relax < 3 and source_count.get(sources[id(q)], 0) >= MAX_PER_SOURCE:
+            return False
+        return True
+
+    def answered(q: dict[str, Any]) -> int:
+        return q.get("times_answered", 0) or 0
+
+    round_used: set[str] = set()
+    while len(picked) < quota:
+        usable = [q for q in candidates if allowed(q)]
+        if not usable:
+            relax += 1
+            if relax > 3:
+                raise ValueError(f"Insufficient questions in domain '{domain}'")
+            continue
+        if prioritize_unseen:
+            least = min(answered(q) for q in usable)
+            usable = [q for q in usable if answered(q) == least]
+        open_topics = sorted({topics[id(q)] for q in usable} - round_used)
+        if not open_topics:
+            # every topic that can still offer an item has had its turn
+            round_used.clear()
+            continue
+        # Topics that can only offer tier 3 items wait until the others have had a turn.
+        mixed = sorted({topics[id(q)] for q in usable if tiers[id(q)] < 3} - round_used)
+        topic = rng.choice(mixed or open_topics)
+        round_used.add(topic)
+        options = [q for q in usable if topics[id(q)] == topic]
+        weights = [TIER_WEIGHTS.get(tiers[id(q)], 1) for q in options]
+        choice = rng.choices(options, weights=weights, k=1)[0]
+        picked.append(choice)
+        picked_ids.add(choice.get("id"))
+        source_count[sources[id(choice)]] = source_count.get(sources[id(choice)], 0) + 1
+        if tiers[id(choice)] >= 3:
+            tier3 += 1
+            state["tier3"] += 1
+        if is_compact_item(choice):
+            state["compact"] += 1
+    return picked
+
+
+def select_exam_items(
+    items: list[dict[str, Any]],
+    rng: random.Random,
+    exclude_ids: set[Any] | None = None,
+    prioritize_unseen: bool = False,
+) -> list[dict[str, Any]]:
+    """Pick a full exam (domain quotas exact) from pool items under the sampling rule."""
+    state: dict[str, Any] = {}
+    selected: list[dict[str, Any]] = []
+    for domain, quota in DOMAIN_QUOTAS.items():
+        eligible = [q for q in items if q.get("domain") == domain and is_exam_eligible(q)]
+        candidates = [q for q in eligible if not exclude_ids or q.get("id") not in exclude_ids]
+        if len(candidates) < quota:
+            candidates = eligible
+        selected.extend(
+            select_domain_items(candidates, domain, quota, rng, state, prioritize_unseen)
+        )
+    return selected
+
+
+def domain_target(quota: int) -> int:
+    """Smallest whole number of correct answers that is at least 70% of the quota."""
+    return math.ceil(quota * 0.70 - 1e-9)
+
 
 TOTAL_QUESTIONS: int = 50
 PASSING_SCORE: int = 38
@@ -143,33 +343,27 @@ def generate_exam_questions(
 
     try:
         cursor = conn.cursor()
+        excluded = sorted(NON_EXAM_SUBTOPICS)
+        placeholders = ", ".join("?" for _ in excluded)
+        state: dict[str, Any] = {}
         for domain, quota in DOMAIN_QUOTAS.items():
-            if prioritize_unseen:
-                query = """
-                    SELECT q.*, COUNT(sa.id) AS times_answered
-                    FROM questions q
-                    LEFT JOIN session_answers sa ON q.id = sa.question_id
-                    WHERE q.domain = ?
-                    GROUP BY q.id
-                    ORDER BY times_answered ASC, RANDOM()
-                    LIMIT ?
-                """
-            else:
-                query = """
-                    SELECT q.*
-                    FROM questions q
-                    WHERE q.domain = ?
-                    ORDER BY RANDOM()
-                    LIMIT ?
-                """
-            cursor.execute(query, (domain, quota))
-            rows = cursor.fetchall()
-            if len(rows) < quota:
-                raise ValueError(
-                    f"Insufficient questions in domain '{domain}': requested {quota}, found {len(rows)}"
-                )
-            for row in rows:
-                sampled_questions.append(dict(row))
+            query = f"""
+                SELECT q.*, COUNT(sa.id) AS times_answered
+                FROM questions q
+                LEFT JOIN session_answers sa ON q.id = sa.question_id
+                WHERE q.domain = ?
+                  AND COALESCE(q.subtopic, '') NOT IN ({placeholders})
+                GROUP BY q.id
+                ORDER BY q.id
+            """
+            cursor.execute(query, (domain, *excluded))
+            candidates = [dict(row) for row in cursor.fetchall()]
+            picked = select_domain_items(
+                candidates, domain, quota, _rng, state, prioritize_unseen
+            )
+            for row in picked:
+                row.pop("times_answered", None)
+                sampled_questions.append(row)
     finally:
         conn.close()
 
@@ -278,9 +472,9 @@ def export_mock_markdown(
 
     for domain_code, quota in DOMAIN_QUOTAS.items():
         disp_name = DOMAIN_DISPLAY_NAMES.get(domain_code, domain_code)
-        target_correct = round(quota * 0.70)
+        target_correct = domain_target(quota)
         k_lines.append(
-            f"| {disp_name} (`{domain_code}`) | {quota} | / {quota} | {target_correct}/{quota} (70%) | [ ] Pass  [ ] Review |"
+            f"| {disp_name} (`{domain_code}`) | {quota} | / {quota} | {target_correct}/{quota} | [ ] Pass  [ ] Review |"
         )
 
     k_lines.extend(

@@ -200,3 +200,181 @@ def test_generate_exam_count_validation():
     with pytest.raises(ValueError, match="Georgia jurisprudence exam simulation requires count=50"):
         generate_exam(25, db_path=DEFAULT_DB_PATH)
 
+
+
+def test_domain_targets_round_up_to_at_least_70_percent():
+    """Per-domain targets are never below 70% and together clear the pass mark."""
+    from gamb_exam.generator import domain_target
+
+    targets = {domain: domain_target(quota) for domain, quota in DOMAIN_QUOTAS.items()}
+    for domain, quota in DOMAIN_QUOTAS.items():
+        assert targets[domain] / quota >= 0.70, f"{domain} target is below 70%"
+        assert (targets[domain] - 1) / quota < 0.70, f"{domain} target is higher than needed"
+    assert sum(targets.values()) >= PASSING_SCORE
+
+
+def test_pool_has_no_exam_logistics_items(tmp_path: Path):
+    """Items about the test itself (PSI bulletin logistics) are not study content."""
+    from gamb_exam.generator import NON_EXAM_SUBTOPICS
+
+    pool = _pool()
+    assert all(q["subtopic"] != "exam-logistics" for q in pool)
+    assert all("PSI" not in q["source_citation"] for q in pool)
+    tmp_db = tmp_path / "logistics.db"
+    seed_database(db_path=tmp_db)
+    for seed in range(10):
+        questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
+        assert all(q["subtopic"] not in NON_EXAM_SUBTOPICS for q in questions)
+
+
+def _pool() -> list[dict]:
+    import json
+
+    pool_path = Path(__file__).resolve().parent.parent / "gamb_exam" / "question_pool.json"
+    return json.loads(pool_path.read_text(encoding="utf-8"))
+
+
+def test_every_item_has_tier_and_outline_topic():
+    """Each pool item carries a tier (1-3) and an outline topic; no old study-only compact tag."""
+    pool = _pool()
+    for q in pool:
+        assert q.get("tier") in (1, 2, 3), q["id"]
+        assert isinstance(q.get("topic"), str) and q["topic"].strip(), q["id"]
+        assert q["subtopic"] != "study-only-compact", q["id"]
+    # Every domain can fill three disjoint forms from tier 1 and tier 2 items alone
+    for domain, quota in DOMAIN_QUOTAS.items():
+        strong = sum(
+            1 for q in pool if q["domain"] == domain and q["tier"] < 3 and q["subtopic"] != "exam-logistics"
+        )
+        assert strong >= 3 * quota, (domain, strong)
+
+
+def test_exam_sampling_caps_and_tier_weights(tmp_path: Path):
+    """Quotas exact; at most one compact item, five tier 3 items and three items per source;
+    core items are drawn far more often than their share of the pool."""
+    from gamb_exam.generator import (
+        MAX_COMPACT_PER_EXAM,
+        MAX_PER_SOURCE,
+        MAX_TIER3_PER_EXAM,
+        TIER3_ALLOWANCE,
+        is_compact_item,
+        is_exam_eligible,
+        item_source,
+    )
+
+    by_id = {q["id"]: q for q in _pool()}
+    tmp_db = tmp_path / "caps.db"
+    seed_database(db_path=tmp_db)
+    tier_counts = {1: 0, 2: 0, 3: 0}
+    runs = 300
+    for seed in range(runs):
+        questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
+        items = [by_id[q["id"]] for q in questions]
+        assert len({q["id"] for q in items}) == 50
+        for domain, quota in DOMAIN_QUOTAS.items():
+            in_domain = [q for q in items if q["domain"] == domain]
+            assert len(in_domain) == quota
+            assert sum(q["tier"] == 3 for q in in_domain) <= TIER3_ALLOWANCE[domain]
+        assert sum(is_compact_item(q) for q in items) <= MAX_COMPACT_PER_EXAM
+        assert sum(q["tier"] == 3 for q in items) <= MAX_TIER3_PER_EXAM
+        sources: dict[str, int] = {}
+        for q in items:
+            sources[item_source(q)] = sources.get(item_source(q), 0) + 1
+            tier_counts[q["tier"]] += 1
+        assert max(sources.values()) <= MAX_PER_SOURCE
+    eligible = [q for q in by_id.values() if is_exam_eligible(q)]
+    pool_share_t1 = sum(q["tier"] == 1 for q in eligible) / len(eligible)
+    pool_share_t3 = sum(q["tier"] == 3 for q in eligible) / len(eligible)
+    drawn = runs * 50
+    assert tier_counts[1] / drawn >= 0.5 > pool_share_t1
+    assert tier_counts[3] / drawn <= 0.10 < pool_share_t3
+
+
+def test_select_domain_items_relaxes_caps_only_when_pool_is_too_small():
+    """A pool of tier 3 compact items still fills the quota (caps relax) instead of failing."""
+    from gamb_exam.generator import select_domain_items
+
+    tiny = [
+        {
+            "id": i,
+            "domain": "licensure",
+            "subtopic": "43-39",
+            "source_citation": "O.C.G.A. § 43-39-22, Art. X",
+            "tier": 3,
+            "topic": "PSYPACT Practice",
+        }
+        for i in range(1, 6)
+    ]
+    picked = select_domain_items(tiny, "licensure", 4, random.Random(0), {})
+    assert len({q["id"] for q in picked}) == 4
+
+
+def test_consolidation_id_map_covers_every_old_item():
+    """Every id of the 1,336-item pool maps to an item of this pool (no fact dropped silently)."""
+    import json
+
+    root = Path(__file__).resolve().parent.parent
+    data = json.loads((root / "data" / "consolidation_id_map.json").read_text(encoding="utf-8"))
+    ids = {q["id"] for q in _pool()}
+    assert set(data["map"]) == {str(i) for i in range(1, 1337)}
+    removed = set(data.get("removed", {}))
+    assert {v for k, v in data["map"].items() if k not in removed} <= ids
+    assert all(data["map"][k] is None for k in removed)
+    for old, info in data["retired"].items():
+        assert data["map"][old] == info["covered_by"]
+
+
+def test_existing_database_is_updated_when_pool_changes(tmp_path: Path):
+    """A database seeded from an older pool is brought up to date, keeping history."""
+    from gamb_exam.db import ensure_db_initialized, get_pool_fingerprint, set_pool_fingerprint
+    from gamb_exam.seed import current_pool_fingerprint
+
+    tmp_db = tmp_path / "stale.db"
+    seed_database(db_path=tmp_db)
+    assert get_pool_fingerprint(tmp_db) == current_pool_fingerprint()
+    assert ensure_db_initialized(tmp_db) is False
+
+    # Simulate a database left over from an older pool: one stale question text,
+    # one recorded answer, and an old fingerprint.
+    conn = get_connection(tmp_db)
+    try:
+        with conn:
+            conn.execute("UPDATE questions SET question_text = 'STALE' WHERE id = 1")
+    finally:
+        conn.close()
+    session_id = create_session(mode="test", db_path=tmp_db)
+    save_session_answer(session_id, 1, "A", True, db_path=tmp_db)
+    set_pool_fingerprint("older-pool", db_path=tmp_db)
+
+    assert ensure_db_initialized(tmp_db) is True
+    assert get_question_by_id(1, db_path=tmp_db)["question_text"] != "STALE"
+    assert get_pool_fingerprint(tmp_db) == current_pool_fingerprint()
+    conn = get_connection(tmp_db)
+    try:
+        assert conn.execute("SELECT count(*) FROM session_answers").fetchone()[0] == 1
+    finally:
+        conn.close()
+
+
+def test_custom_database_without_fingerprint_is_left_alone(tmp_db_path: Path):
+    """A hand-built database (no fingerprint, not the default path) is never overwritten."""
+    from gamb_exam.db import ensure_db_initialized, init_db, insert_question
+
+    init_db(tmp_db_path)
+    insert_question(
+        {
+            "domain": "licensure",
+            "subtopic": "custom",
+            "source_citation": "Custom",
+            "question_text": "Custom question?",
+            "option_a": "a",
+            "option_b": "b",
+            "option_c": "c",
+            "option_d": "d",
+            "correct_option": "A",
+            "explanation": "custom",
+        },
+        db_path=tmp_db_path,
+    )
+    assert ensure_db_initialized(tmp_db_path) is False
+    assert get_question_by_id(1, db_path=tmp_db_path)["question_text"] == "Custom question?"
