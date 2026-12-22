@@ -108,3 +108,30 @@ def test_card_n_matches_question_n(pool):
         assert question["domain"] in row[2].split(), f"Card {qid} lacks domain tag {question['domain']}"
         for fid in question["fact_ids"]:
             assert f"fact:{fid}" in row[2].split(), f"Card {qid} lacks tag fact:{fid}"
+
+
+# Wording confirmed against the official Code (LexisNexis public access,
+# current through the 2026 sessions) on 2026-12-22. Each tuple is
+# (file, text that must be present, text that must be absent).
+OFFICIAL_TEXT_CHECKS = [
+    (SAT + "19-7-5.md", "United States Space Force", None),
+    (SAT + "24-5-501.md", "(10) Communications made in the context of victim centered practices", None),
+    (SAT + "37-3-41.md", "As used in this Code section, the term", "For purposes of this Code section, the term"),
+    (SAT + "37-3-42.md", "As used in this subsection, the term", "For purposes of this subsection, the term"),
+    (CH39 + "43-39-22.md", "2. Has a mechanism in place for receiving and investigating complaints about licensed individuals; 4. Requires an Identity History Summary", None),
+]
+
+
+@pytest.mark.parametrize("source_file,present,absent", OFFICIAL_TEXT_CHECKS)
+def test_statute_file_matches_official_wording(source_file, present, absent):
+    text = (ROOT / source_file).read_text(encoding="utf-8")
+    assert present in text
+    if absent:
+        assert absent not in text
+
+
+@pytest.mark.parametrize("section", ["43-1-19", "43-1-27"])
+def test_future_statute_versions_are_marked_not_in_force(section):
+    future = ROOT / SAT / f"{section}_effective_2027-07-01.md"
+    assert "NOT YET IN FORCE" in future.read_text(encoding="utf-8")
+    assert "until July 1, 2027" in (ROOT / SAT / f"{section}.md").read_text(encoding="utf-8")

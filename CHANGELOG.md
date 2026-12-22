@@ -14,10 +14,11 @@ No version number, tag or release has been assigned yet.
 - Replaced the paraphrased files for §§ 16-6-3, 16-6-4 and 16-6-5 with the statute text. (SRC-004)
 - Marked § 24-9-21 as repealed (recodified as § 24-5-501); no question or card cites it any more. (SRC-005)
 - Added § 43-1-26 (limit on board rulemaking, effective July 1, 2026), which earlier notes called "reserved". (SRC-006)
-- Noted on §§ 43-1-19 and 43-1-27 that amended versions take effect July 1, 2027 and are not yet held. (SRC-007, open)
+- Added the versions of §§ 43-1-19 and 43-1-27 that take effect on July 1, 2027 as separate files marked "not yet in force"; the current versions stay the basis for every question and card. (SRC-007)
 - Cleaned every statute file to bare text with its source URL and retrieval date. (SRC-008)
 - Added sections that questions or rules rely on: §§ 30-5-3, 30-5-8, 37-3-1, 37-3-42, 43-1-17. (SRC-009)
-- Statute text is FindLaw's public copy ("Current as of March 28, 2024"), retrieved 2026-12-22; §§ 43-1-17 and 43-1-26 come from the 2025 Supplement. It has not been checked against the official LexisNexis edition.
+- Statute text is FindLaw's public copy ("Current as of March 28, 2024"), retrieved 2026-12-22; §§ 43-1-17 and 43-1-26 come from the 2025 Supplement. On 2026-12-22 all sections were compared word for word with the official Code on the General Assembly's LexisNexis public-access site (current through the 2026 sessions): 51 files were identical and five were corrected to the official wording.
+- Corrections from that comparison: § 43-39-22 (PSYPACT Article III, subsection F has no item 3 in the Georgia text); § 19-7-5 (United States Space Force added to the armed-forces definition); § 24-5-501 (new paragraph (a)(10), victim centered practices and victim-offender dialogues, effective July 1, 2025); §§ 37-3-41 and 37-3-42 ("As used in" replaces "For purposes of", effective July 1, 2026). No question, card or cheat-sheet row depended on the changed wording.
 
 ### Questions and flashcards
 

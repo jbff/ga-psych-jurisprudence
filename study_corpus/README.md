@@ -9,7 +9,7 @@ There is **zero duplication**: every piece of material exists in exactly a singl
 ## Directory Contents (Single Canonical Copy of Each Source)
 
 - **`STATUTES_OC_GA.md`**  
-  The single, consolidated, unabridged statutory corpus comprising 56 Official Code of Georgia sections, assembled from the per-section files in `../sources/` (text copied from FindLaw's public copy of the Code on 2026-12-22, and from the 2025 Supplement for §§ 43-1-17 and 43-1-26; not checked against the official LexisNexis text):
+  The single, consolidated, unabridged statutory corpus comprising 56 Official Code of Georgia sections, assembled from the per-section files in `../sources/` (text copied from FindLaw's public copy of the Code on 2026-12-22, and from the 2025 Supplement for §§ 43-1-17 and 43-1-26; compared word for word on 2026-12-22 with the official Code on the General Assembly's LexisNexis public-access site and corrected where it differed; the July 1, 2027 versions of §§ 43-1-19 and 43-1-27 are included and marked as not yet in force):
   - OCGA §§ 43-39-1 through 43-39-20 (Psychology Practice Act; § 43-39-11 is reserved) and §§ 43-39-21, 43-39-22 (Psychology Interjurisdictional Compact)
   - OCGA §§ 16-6-3, 16-6-4, 16-6-5 (Statutory rape, child molestation, enticing a child; incorporated by reference into child abuse reporting)
   - OCGA § 16-6-5.1 (Psychotherapist sexual misconduct / position of trust)

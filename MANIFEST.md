@@ -4,64 +4,66 @@
 
 | Corpus item | File | Words (file) | Source / status |
 |---|---|---|---|
-| OCGA 43-39-1 | sources/ocga_43-39/43-39-1.md | 443 | FindLaw text |
-| OCGA 43-39-2 | sources/ocga_43-39/43-39-2.md | 103 | FindLaw text |
-| OCGA 43-39-3 | sources/ocga_43-39/43-39-3.md | 187 | FindLaw text |
-| OCGA 43-39-4 | sources/ocga_43-39/43-39-4.md | 94 | FindLaw text |
-| OCGA 43-39-5 | sources/ocga_43-39/43-39-5.md | 205 | FindLaw text |
-| OCGA 43-39-6 | sources/ocga_43-39/43-39-6.md | 277 | FindLaw text |
-| OCGA 43-39-7 | sources/ocga_43-39/43-39-7.md | 864 | FindLaw text |
-| OCGA 43-39-8 | sources/ocga_43-39/43-39-8.md | 414 | FindLaw text |
-| OCGA 43-39-9 | sources/ocga_43-39/43-39-9.md | 63 | FindLaw text |
-| OCGA 43-39-10 | sources/ocga_43-39/43-39-10.md | 100 | FindLaw text |
-| OCGA 43-39-11 | sources/ocga_43-39/43-39-11.md | 145 | reserved section; no text |
-| OCGA 43-39-12 | sources/ocga_43-39/43-39-12.md | 52 | FindLaw text |
-| OCGA 43-39-13 | sources/ocga_43-39/43-39-13.md | 669 | FindLaw text |
-| OCGA 43-39-14 | sources/ocga_43-39/43-39-14.md | 303 | FindLaw text |
-| OCGA 43-39-15 | sources/ocga_43-39/43-39-15.md | 130 | FindLaw text |
-| OCGA 43-39-16 | sources/ocga_43-39/43-39-16.md | 84 | FindLaw text |
-| OCGA 43-39-17 | sources/ocga_43-39/43-39-17.md | 117 | FindLaw text |
-| OCGA 43-39-18 | sources/ocga_43-39/43-39-18.md | 197 | FindLaw text |
-| OCGA 43-39-19 | sources/ocga_43-39/43-39-19.md | 82 | FindLaw text |
-| OCGA 43-39-20 | sources/ocga_43-39/43-39-20.md | 169 | FindLaw text |
-| OCGA 43-39-21 | sources/ocga_43-39/43-39-21.md | 60 | FindLaw text |
-| OCGA 43-39-22 | sources/ocga_43-39/43-39-22.md | 8510 | FindLaw text |
-| OCGA 16-6-3 | sources/ocga_satellites/16-6-3.md | 341 | FindLaw text |
-| OCGA 16-6-4 | sources/ocga_satellites/16-6-4.md | 850 | FindLaw text |
-| OCGA 16-6-5 | sources/ocga_satellites/16-6-5.md | 327 | FindLaw text |
-| OCGA 16-6-5.1 | sources/ocga_satellites/16-6-5_1.md | 1988 | FindLaw text |
-| OCGA 16-13-110 | sources/ocga_satellites/16-13-110.md | 294 | FindLaw text |
-| OCGA 16-13-111 | sources/ocga_satellites/16-13-111.md | 391 | FindLaw text |
-| OCGA 16-13-112 | sources/ocga_satellites/16-13-112.md | 67 | FindLaw text |
-| OCGA 16-13-113 | sources/ocga_satellites/16-13-113.md | 88 | FindLaw text |
-| OCGA 16-13-114 | sources/ocga_satellites/16-13-114.md | 96 | FindLaw text |
-| OCGA 19-7-5 | sources/ocga_satellites/19-7-5.md | 3370 | FindLaw text |
-| OCGA 24-5-501 | sources/ocga_satellites/24-5-501.md | 229 | FindLaw text |
-| OCGA 24-9-21 | sources/ocga_satellites/24-9-21.md | 354 | REPEALED (recodified as § 24-5-501); kept for reference only |
-| OCGA 30-5-3 | sources/ocga_satellites/30-5-3.md | 862 | FindLaw text |
-| OCGA 30-5-4 | sources/ocga_satellites/30-5-4.md | 1214 | FindLaw text |
-| OCGA 30-5-8 | sources/ocga_satellites/30-5-8.md | 115 | FindLaw text |
-| OCGA 31-7-160 | sources/ocga_satellites/31-7-160.md | 166 | FindLaw text |
-| OCGA 31-7-161 | sources/ocga_satellites/31-7-161.md | 263 | FindLaw text |
-| OCGA 31-7-162 | sources/ocga_satellites/31-7-162.md | 184 | FindLaw text |
-| OCGA 31-7-163 | sources/ocga_satellites/31-7-163.md | 70 | FindLaw text |
-| OCGA 31-7-164 | sources/ocga_satellites/31-7-164.md | 115 | FindLaw text |
-| OCGA 31-7-165 | sources/ocga_satellites/31-7-165.md | 76 | FindLaw text |
-| OCGA 37-3-1 | sources/ocga_satellites/37-3-1.md | 1776 | FindLaw text |
-| OCGA 37-3-41 | sources/ocga_satellites/37-3-41.md | 820 | FindLaw text |
-| OCGA 37-3-42 | sources/ocga_satellites/37-3-42.md | 405 | FindLaw text |
-| OCGA 43-1-17 | sources/ocga_satellites/43-1-17.md | 85 | from the 2025 Supplement (version effective July 1, 2026) |
-| OCGA 43-1-19 | sources/ocga_satellites/43-1-19.md | 3539 | current text; amended version effective July 1, 2027 not yet held |
-| OCGA 43-1-20 | sources/ocga_satellites/43-1-20.md | 131 | FindLaw text |
-| OCGA 43-1-21 | sources/ocga_satellites/43-1-21.md | 169 | FindLaw text |
-| OCGA 43-1-22 | sources/ocga_satellites/43-1-22.md | 57 | FindLaw text |
-| OCGA 43-1-23 | sources/ocga_satellites/43-1-23.md | 88 | FindLaw text |
-| OCGA 43-1-24 | sources/ocga_satellites/43-1-24.md | 188 | FindLaw text |
-| OCGA 43-1-25 | sources/ocga_satellites/43-1-25.md | 115 | FindLaw text |
-| OCGA 43-1-26 | sources/ocga_satellites/43-1-26.md | 112 | from the 2025 Supplement (effective July 1, 2026) |
-| OCGA 43-1-27 | sources/ocga_satellites/43-1-27.md | 172 | current text; amended version effective July 1, 2027 not yet held |
+| OCGA 43-39-1 | sources/ocga_43-39/43-39-1.md | 466 | matches the official text |
+| OCGA 43-39-2 | sources/ocga_43-39/43-39-2.md | 126 | matches the official text |
+| OCGA 43-39-3 | sources/ocga_43-39/43-39-3.md | 210 | matches the official text |
+| OCGA 43-39-4 | sources/ocga_43-39/43-39-4.md | 117 | matches the official text |
+| OCGA 43-39-5 | sources/ocga_43-39/43-39-5.md | 228 | matches the official text |
+| OCGA 43-39-6 | sources/ocga_43-39/43-39-6.md | 300 | matches the official text |
+| OCGA 43-39-7 | sources/ocga_43-39/43-39-7.md | 887 | matches the official text |
+| OCGA 43-39-8 | sources/ocga_43-39/43-39-8.md | 437 | matches the official text |
+| OCGA 43-39-9 | sources/ocga_43-39/43-39-9.md | 86 | matches the official text |
+| OCGA 43-39-10 | sources/ocga_43-39/43-39-10.md | 123 | matches the official text |
+| OCGA 43-39-11 | sources/ocga_43-39/43-39-11.md | 164 | reserved section; no text |
+| OCGA 43-39-12 | sources/ocga_43-39/43-39-12.md | 75 | matches the official text |
+| OCGA 43-39-13 | sources/ocga_43-39/43-39-13.md | 692 | matches the official text |
+| OCGA 43-39-14 | sources/ocga_43-39/43-39-14.md | 326 | matches the official text |
+| OCGA 43-39-15 | sources/ocga_43-39/43-39-15.md | 153 | matches the official text |
+| OCGA 43-39-16 | sources/ocga_43-39/43-39-16.md | 107 | matches the official text |
+| OCGA 43-39-17 | sources/ocga_43-39/43-39-17.md | 140 | matches the official text |
+| OCGA 43-39-18 | sources/ocga_43-39/43-39-18.md | 220 | matches the official text |
+| OCGA 43-39-19 | sources/ocga_43-39/43-39-19.md | 105 | matches the official text |
+| OCGA 43-39-20 | sources/ocga_43-39/43-39-20.md | 192 | matches the official text |
+| OCGA 43-39-21 | sources/ocga_43-39/43-39-21.md | 83 | matches the official text |
+| OCGA 43-39-22 | sources/ocga_43-39/43-39-22.md | 8606 | corrected to the official text |
+| OCGA 16-6-3 | sources/ocga_satellites/16-6-3.md | 364 | matches the official text |
+| OCGA 16-6-4 | sources/ocga_satellites/16-6-4.md | 873 | matches the official text |
+| OCGA 16-6-5 | sources/ocga_satellites/16-6-5.md | 350 | matches the official text |
+| OCGA 16-6-5.1 | sources/ocga_satellites/16-6-5_1.md | 2011 | matches the official text |
+| OCGA 16-13-110 | sources/ocga_satellites/16-13-110.md | 317 | matches the official text |
+| OCGA 16-13-111 | sources/ocga_satellites/16-13-111.md | 414 | matches the official text |
+| OCGA 16-13-112 | sources/ocga_satellites/16-13-112.md | 90 | matches the official text |
+| OCGA 16-13-113 | sources/ocga_satellites/16-13-113.md | 111 | matches the official text |
+| OCGA 16-13-114 | sources/ocga_satellites/16-13-114.md | 119 | matches the official text |
+| OCGA 19-7-5 | sources/ocga_satellites/19-7-5.md | 3418 | corrected to the official text |
+| OCGA 24-5-501 | sources/ocga_satellites/24-5-501.md | 291 | corrected to the official text |
+| OCGA 24-9-21 | sources/ocga_satellites/24-9-21.md | 381 | REPEALED (recodified as § 24-5-501); kept for reference only |
+| OCGA 30-5-3 | sources/ocga_satellites/30-5-3.md | 885 | matches the official text |
+| OCGA 30-5-4 | sources/ocga_satellites/30-5-4.md | 1237 | matches the official text |
+| OCGA 30-5-8 | sources/ocga_satellites/30-5-8.md | 138 | matches the official text |
+| OCGA 31-7-160 | sources/ocga_satellites/31-7-160.md | 189 | matches the official text |
+| OCGA 31-7-161 | sources/ocga_satellites/31-7-161.md | 286 | matches the official text |
+| OCGA 31-7-162 | sources/ocga_satellites/31-7-162.md | 207 | matches the official text |
+| OCGA 31-7-163 | sources/ocga_satellites/31-7-163.md | 93 | matches the official text |
+| OCGA 31-7-164 | sources/ocga_satellites/31-7-164.md | 138 | matches the official text |
+| OCGA 31-7-165 | sources/ocga_satellites/31-7-165.md | 99 | matches the official text |
+| OCGA 37-3-1 | sources/ocga_satellites/37-3-1.md | 1799 | matches the official text |
+| OCGA 37-3-41 | sources/ocga_satellites/37-3-41.md | 871 | corrected to the official text |
+| OCGA 37-3-42 | sources/ocga_satellites/37-3-42.md | 456 | corrected to the official text |
+| OCGA 43-1-17 | sources/ocga_satellites/43-1-17.md | 119 | from the 2025 Supplement (version effective July 1, 2026); matches the official text |
+| OCGA 43-1-19 | sources/ocga_satellites/43-1-19.md | 3565 | version in force until July 1, 2027; matches the official text |
+| OCGA 43-1-19 (effective July 1, 2027) | sources/ocga_satellites/43-1-19_effective_2027-07-01.md | 5040 | official text of the amended version; not yet in force |
+| OCGA 43-1-20 | sources/ocga_satellites/43-1-20.md | 154 | matches the official text |
+| OCGA 43-1-21 | sources/ocga_satellites/43-1-21.md | 192 | matches the official text |
+| OCGA 43-1-22 | sources/ocga_satellites/43-1-22.md | 80 | matches the official text |
+| OCGA 43-1-23 | sources/ocga_satellites/43-1-23.md | 111 | matches the official text |
+| OCGA 43-1-24 | sources/ocga_satellites/43-1-24.md | 211 | matches the official text |
+| OCGA 43-1-25 | sources/ocga_satellites/43-1-25.md | 138 | matches the official text |
+| OCGA 43-1-26 | sources/ocga_satellites/43-1-26.md | 146 | from the 2025 Supplement (effective July 1, 2026); matches the official text |
+| OCGA 43-1-27 | sources/ocga_satellites/43-1-27.md | 198 | version in force until July 1, 2027; matches the official text |
+| OCGA 43-1-27 (effective July 1, 2027) | sources/ocga_satellites/43-1-27_effective_2027-07-01.md | 228 | official text of the amended version; not yet in force |
 
-Statute text was copied on 2026-12-22 from FindLaw's public copy of the Code ("Current as of March 28, 2024"), except §§ 43-1-17 and 43-1-26, which come from the General Assembly's 2025 Supplement to Title 43. Each file records its URL and retrieval date. The text has not been checked against the official LexisNexis edition, which could not be reached.
+Statute text was copied on 2026-12-22 from FindLaw's public copy of the Code ("Current as of March 28, 2024"), except §§ 43-1-17 and 43-1-26, which come from the General Assembly's 2025 Supplement to Title 43. Each file records its URL and retrieval date. On 2026-12-22 every section was compared word for word with the Official Code of Georgia Annotated on the General Assembly's public-access site (LexisNexis, "Current through the 2026 Regular and Special Sessions of the General Assembly"). Fifty-one files were identical; §§ 19-7-5, 24-5-501, 37-3-41, 37-3-42 and 43-39-22 differed slightly and were corrected to the official wording. The versions of §§ 43-1-19 and 43-1-27 that take effect on July 1, 2027 are held in separate files marked as not yet in force.
 
 ## Non-statute sources
 
