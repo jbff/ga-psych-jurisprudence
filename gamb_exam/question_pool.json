@@ -498,7 +498,7 @@
   },
   {
     "id": 28,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(3)(b)",
     "question_text": "How many interns/fellows may a supervisor oversee concurrently without Board approval?",
@@ -733,7 +733,7 @@
   },
   {
     "id": 41,
-    "domain": "recordkeeping",
+    "domain": "competence",
     "subtopic": "rules-510-8",
     "source_citation": "Rule 510-8-.03",
     "question_text": "How long must CE documentation be retained?",
@@ -751,7 +751,7 @@
   },
   {
     "id": 42,
-    "domain": "licensure",
+    "domain": "competence",
     "subtopic": "rules-510-8",
     "source_citation": "Rule 510-8-.03(3)(a)",
     "question_text": "What happens if an audited licensee fails to document CE?",
@@ -1366,7 +1366,7 @@
   },
   {
     "id": 76,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5",
     "question_text": "Who is a mandated reporter of child abuse in Georgia?",
@@ -1384,7 +1384,7 @@
   },
   {
     "id": 77,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5",
     "question_text": "What is 'child' under Georgia child abuse law?",
@@ -1402,7 +1402,7 @@
   },
   {
     "id": 78,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5(b)(5)",
     "question_text": "Which of the following is 'child abuse' as defined in O.C.G.A. § 19-7-5(b)(5)?",
@@ -1420,8 +1420,8 @@
   },
   {
     "id": 79,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4(a)",
     "question_text": "Who must report suspected abuse/neglect/exploitation of a disabled adult or elder person?",
     "options": {
@@ -1438,8 +1438,8 @@
   },
   {
     "id": 80,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4(b)(1)(A)",
     "question_text": "To whom must reports of disabled adult/elder abuse be made?",
     "options": {
@@ -1456,8 +1456,8 @@
   },
   {
     "id": 81,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4",
     "question_text": "Under O.C.G.A. § 30-5-4, are individuals who report suspected abuse of disabled adults or elder persons immune from liability?",
     "options": {
@@ -1782,7 +1782,7 @@
   {
     "id": 99,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.01 / Rule 510-4-.02",
     "question_text": "What must psychologists do if they learn of misuse of their work?",
     "options": {
@@ -1800,7 +1800,7 @@
   {
     "id": 100,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.02 / Rule 510-4-.02",
     "question_text": "What should psychologists do when ethics conflict with law?",
     "options": {
@@ -1818,7 +1818,7 @@
   {
     "id": 101,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.05 / Rule 510-4-.02",
     "question_text": "Under APA Ethics Code Standard 1.05, when must psychologists take further action (such as referral to an ethics committee or licensing board) on an apparent ethical violation by another psychologist?",
     "options": {
@@ -1836,7 +1836,7 @@
   {
     "id": 102,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.06 / Rule 510-4-.02; Rule 510-5-.10(2)",
     "question_text": "Under APA Ethics Code Standard 1.06 and Board Rule 510-5-.10, is failure to cooperate with an ethics or Board investigation itself a violation?",
     "options": {
@@ -1907,7 +1907,7 @@
   },
   {
     "id": 106,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-4",
     "source_citation": "APA 2.05 / Rule 510-4-.02",
     "question_text": "What must psychologists ensure when delegating work?",
@@ -2286,7 +2286,7 @@
   {
     "id": 127,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.05 / Rule 510-4-.02",
     "question_text": "When may psychologists dispense with informed consent for research?",
     "options": {
@@ -2304,7 +2304,7 @@
   {
     "id": 128,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.07 / Rule 510-4-.02",
     "question_text": "When is deception in research prohibited?",
     "options": {
@@ -2322,7 +2322,7 @@
   {
     "id": 129,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.07 / Rule 510-4-.02",
     "question_text": "What must psychologists do after using deception in research?",
     "options": {
@@ -2340,7 +2340,7 @@
   {
     "id": 130,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.11 / Rule 510-4-.02",
     "question_text": "What is the plagiarism rule?",
     "options": {
@@ -2358,7 +2358,7 @@
   {
     "id": 131,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.12 / Rule 510-4-.02",
     "question_text": "Who should be principal author on a dissertation-based article?",
     "options": {
@@ -2664,7 +2664,7 @@
   {
     "id": 148,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.01",
     "question_text": "What chapters constitute the Georgia psychology Code of Ethics and Supplemental Code of Conduct?",
     "options": {
@@ -2682,7 +2682,7 @@
   {
     "id": 149,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.01",
     "question_text": "Under Board Rule 510-5-.01, do the Georgia psychology Code of Ethics and Code of Conduct apply to applicants and students?",
     "options": {
@@ -2933,7 +2933,7 @@
   },
   {
     "id": 163,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06(3)(a)5",
     "question_text": "In employment (non-training) settings under Rule 510-5-.06, how much supervision must the psychologist provide per 20 hours of a supervisee's face-to-face clinical contact?",
@@ -2951,7 +2951,7 @@
   },
   {
     "id": 164,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06(3)(a)5",
     "question_text": "How many supervisees may a psychologist supervise concurrently without Board approval?",
@@ -2969,7 +2969,7 @@
   },
   {
     "id": 165,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06",
     "question_text": "Who must make the diagnosis when clinical services are rendered by a supervisee?",
@@ -3005,7 +3005,7 @@
   },
   {
     "id": 167,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06(3)(a)4",
     "question_text": "Under Board Rule 510-5-.06, must a supervisee inform clients of his or her role as supervisee and of their right to confer with the supervising psychologist?",
@@ -3023,7 +3023,7 @@
   },
   {
     "id": 168,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06",
     "question_text": "Who is responsible for supervisees' professional acts?",
@@ -3761,7 +3761,7 @@
   },
   {
     "id": 209,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5",
     "question_text": "Under OCGA 19-7-5, how must Georgia's mandatory child abuse reporting statute be construed?",
@@ -3779,7 +3779,7 @@
   },
   {
     "id": 210,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5",
     "question_text": "Under OCGA 19-7-5, what is the minimum statutory period of failure to communicate, visit, or support that evidences parental abandonment?",
@@ -3797,7 +3797,7 @@
   },
   {
     "id": 211,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5(b)(1)(E)",
     "question_text": "Under OCGA 19-7-5(b)(1), intent to abandon a child may be evidenced where a child is found and no parent, guardian, or legal custodian has come forward to claim the child within what period?",
@@ -3815,8 +3815,8 @@
   },
   {
     "id": 212,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4",
     "question_text": "Under OCGA 30-5-4, what type of suspected conduct triggers mandatory reporting for disabled adults or elder persons?",
     "options": {
@@ -3833,8 +3833,8 @@
   },
   {
     "id": 213,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4",
     "question_text": "Under O.C.G.A. § 30-5-4, are clergy members mandatory reporters of suspected abuse, neglect, or exploitation of disabled adults or elder persons?",
     "options": {
@@ -3851,8 +3851,8 @@
   },
   {
     "id": 214,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4",
     "question_text": "Under O.C.G.A. § 30-5-4, are financial institution employees mandatory reporters of suspected financial exploitation of elder persons?",
     "options": {
@@ -3869,8 +3869,8 @@
   },
   {
     "id": 215,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4",
     "question_text": "Under OCGA 30-5-4, if a mandated reporter of disabled adult or elder abuse is on the staff of a hospital or facility, who makes the report?",
     "options": {
@@ -4446,7 +4446,7 @@
   {
     "id": 247,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.09",
     "question_text": "Under Board Rule 510-5-.09, is lack of awareness or misunderstanding of the Code of Ethics a defense to unprofessional conduct?",
     "options": {
@@ -4464,7 +4464,7 @@
   {
     "id": 248,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.09",
     "question_text": "Under Rule 510-5-.09, what must a psychologist do when uncertain whether a situation or course of action violates the ethics codes?",
     "options": {
@@ -4482,7 +4482,7 @@
   {
     "id": 249,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.09",
     "question_text": "Under Rule 510-5-.09, in what contexts is fraud, misrepresentation, or deception prohibited?",
     "options": {
@@ -5022,7 +5022,7 @@
   {
     "id": 279,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.02",
     "question_text": "Under APA Ethics Code Standard 8.02 (Rule 510-4-.02), what core elements must be included in informed consent to research?",
     "options": {
@@ -5040,7 +5040,7 @@
   {
     "id": 280,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.02",
     "question_text": "Under APA Ethics Code Standard 8.02(b) (Rule 510-4-.02), what additional information must psychologists clarify to participants in intervention research involving experimental treatments?",
     "options": {
@@ -5058,7 +5058,7 @@
   {
     "id": 281,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.03",
     "question_text": "Under APA Ethics Code Standard 8.03 (Rule 510-4-.02), when may psychologists record voices or images in research without obtaining prior informed consent?",
     "options": {
@@ -5076,7 +5076,7 @@
   {
     "id": 282,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.04",
     "question_text": "Under APA Ethics Code Standard 8.04 (Rule 510-4-.02), what must psychologists offer when research participation is a course requirement or opportunity for extra credit?",
     "options": {
@@ -5093,8 +5093,8 @@
   },
   {
     "id": 283,
-    "domain": "competence",
-    "subtopic": "ethics",
+    "domain": "prof-relationships",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.10",
     "question_text": "Under APA Ethics Code Standard 8.10 (Rule 510-4-.02), may psychologists fabricate data in scientific publications or professional presentations?",
     "options": {
@@ -5111,8 +5111,8 @@
   },
   {
     "id": 284,
-    "domain": "competence",
-    "subtopic": "ethics",
+    "domain": "prof-relationships",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.10",
     "question_text": "Under APA Ethics Code Standard 8.10 (Rule 510-4-.02), what must psychologists do if they discover significant errors in their published research data?",
     "options": {
@@ -5130,7 +5130,7 @@
   {
     "id": 285,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.13",
     "question_text": "Under APA Ethics Code Standard 8.13 (Rule 510-4-.02), what is the ethical rule regarding duplicate publication of research data?",
     "options": {
@@ -5148,7 +5148,7 @@
   {
     "id": 286,
     "domain": "prof-relationships",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.14",
     "question_text": "Under APA Ethics Code Standard 8.14 (Rule 510-4-.02), what must psychologists do when competent professionals request their published research data for verification?",
     "options": {
@@ -5165,8 +5165,8 @@
   },
   {
     "id": 287,
-    "domain": "competence",
-    "subtopic": "ethics",
+    "domain": "prof-relationships",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 8.15",
     "question_text": "Under APA Ethics Code Standard 8.15 (Rule 510-4-.02), what duty do psychologists have when reviewing materials submitted for presentation, publication, or grant proposals?",
     "options": {
@@ -5237,7 +5237,7 @@
   },
   {
     "id": 291,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)2",
     "question_text": "Under Board Rule 510-2-.05, what is the required individual supervision ratio for postdoctoral supervised work experience (SWE) in clinical practice?",
@@ -5255,7 +5255,7 @@
   },
   {
     "id": 292,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)2",
     "question_text": "Under Board Rule 510-2-.05, what format or technology is permissible for individual supervision during postdoctoral SWE?",
@@ -5273,7 +5273,7 @@
   },
   {
     "id": 293,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)2",
     "question_text": "Under Board Rule 510-2-.05, which licensure fellows are exempt from the standard 1-hour-per-30-hours SWE supervision ratio?",
@@ -5291,7 +5291,7 @@
   },
   {
     "id": 294,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)4",
     "question_text": "Under Board Rule 510-2-.05, when I/O postdoctoral supervision is provided by private arrangement with a qualified psychologist employed elsewhere, how often must the supervisor and fellow meet face-to-face?",
@@ -5309,7 +5309,7 @@
   },
   {
     "id": 295,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)4",
     "question_text": "Under Board Rule 510-2-.05, what share of an I/O fellow's postdoctoral SWE hours must be spent in professional psychological activities with or on behalf of a client?",
@@ -5327,7 +5327,7 @@
   },
   {
     "id": 296,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)1",
     "question_text": "Under Board Rule 510-2-.05, what must the written contract for postdoctoral SWE specify?",
@@ -5345,7 +5345,7 @@
   },
   {
     "id": 297,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(5)(b)1",
     "question_text": "Under Board Rule 510-2-.05, must the postdoctoral SWE supervisor be physically on-site at all times during clinical service provision?",
@@ -5363,7 +5363,7 @@
   },
   {
     "id": 298,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(2)(f)",
     "question_text": "Under Board Rule 510-2-.05, what are the primary qualifications required of a primary psychologist supervisor for predoctoral internship or postdoctoral SWE?",
@@ -5381,7 +5381,7 @@
   },
   {
     "id": 299,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(2)(j)",
     "question_text": "Under Board Rule 510-2-.05, how much of an internship or postdoctoral SWE may a secondary supervisor oversee?",
@@ -5399,7 +5399,7 @@
   },
   {
     "id": 300,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-2",
     "source_citation": "Rule 510-2-.05(2)(j)1",
     "question_text": "Under Board Rule 510-2-.05, which licensed professions are authorized to serve as secondary supervisors for internship or SWE?",
@@ -5580,7 +5580,7 @@
   {
     "id": 310,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.01 / Rule 510-4-.02",
     "question_text": "Under APA Ethics Code Standard 1.01 and Board Rule 510-4-.02, what must psychologists do when they learn of misuse or misrepresentation of their work?",
     "options": {
@@ -5598,7 +5598,7 @@
   {
     "id": 311,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.04",
     "question_text": "Under APA Ethics Code Standard 1.04 (Rule 510-4-.02), what is the appropriate first step when a psychologist believes another psychologist has committed an ethical violation?",
     "options": {
@@ -5616,7 +5616,7 @@
   {
     "id": 312,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.07",
     "question_text": "Under APA Ethics Code Standard 1.07 (Rule 510-4-.02), may psychologists file or encourage the filing of ethics complaints made with reckless disregard for facts?",
     "options": {
@@ -5634,7 +5634,7 @@
   {
     "id": 313,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.08",
     "question_text": "Under APA Ethics Code Standard 1.08 (Rule 510-4-.02), may psychologists deny employment, advancement, or admissions to an individual based solely upon their having made or being the subject of an ethics complaint?",
     "options": {
@@ -5651,7 +5651,7 @@
   },
   {
     "id": 314,
-    "domain": "assessment",
+    "domain": "competence",
     "subtopic": "rules-510-4",
     "source_citation": "APA 2.01f",
     "question_text": "Under APA Ethics Code Standard 2.01(f) (Rule 510-4-.02), what must psychologists do before assuming forensic roles in legal or administrative proceedings?",
@@ -6031,7 +6031,7 @@
   },
   {
     "id": 335,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.02",
     "question_text": "Under Board Rule 510-5-.02, what fundamental legal factor distinguishes an employee from an independent contractor for supervision and practice purposes?",
@@ -6050,7 +6050,7 @@
   },
   {
     "id": 336,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.02",
     "question_text": "Under Board Rule 510-5-.02, under what legal authority does an independent contractor provide mental health services within a psychological group?",
@@ -6069,7 +6069,7 @@
   },
   {
     "id": 337,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.02(10)",
     "question_text": "Under Board Rule 510-5-.02, which tax reporting form generally reflects an employer-employee relationship for clinical personnel?",
@@ -6087,7 +6087,7 @@
   },
   {
     "id": 338,
-    "domain": "competence",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.02(11)",
     "question_text": "Under Board Rule 510-5-.02, which tax reporting form generally reflects an independent contractor relationship in professional practice?",
@@ -6521,8 +6521,8 @@
   },
   {
     "id": 362,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4(a)(2)",
     "question_text": "Under O.C.G.A. § 30-5-4, who besides statutorily designated mandatory reporters may report suspected abuse, neglect, or exploitation of a disabled adult or elder person?",
     "options": {
@@ -7206,7 +7206,7 @@
   },
   {
     "id": 400,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5(e)",
     "question_text": "Under O.C.G.A. § 19-7-5(e), within what mandatory timeframe must a psychologist make a report of suspected child abuse?",
@@ -7224,7 +7224,7 @@
   },
   {
     "id": 401,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "19-7-5",
     "source_citation": "OCGA 19-7-5(e)(2)",
     "question_text": "Under O.C.G.A. § 19-7-5(e), to whom is a mandated report of suspected child abuse made?",
@@ -7441,7 +7441,7 @@
   {
     "id": 413,
     "domain": "privacy",
-    "subtopic": "30-5-4",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4(d)",
     "question_text": "Under O.C.G.A. § 30-5-4(d), does statutory or professional privilege prevent mandatory reporting of elder or disabled adult abuse?",
     "options": {
@@ -7458,8 +7458,8 @@
   },
   {
     "id": 414,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4(b)(2)",
     "question_text": "Under O.C.G.A. § 30-5-4(b)(2), by what means may a mandated report of suspected disabled adult or elder abuse be submitted?",
     "options": {
@@ -7476,8 +7476,8 @@
   },
   {
     "id": 415,
-    "domain": "prof-relationships",
-    "subtopic": "30-5-4",
+    "domain": "licensure",
+    "subtopic": "30-5",
     "source_citation": "OCGA 30-5-4(b)(3)",
     "question_text": "Under O.C.G.A. § 30-5-4(b)(3), within what timeframe must a law enforcement agency forward an elder or disabled adult abuse report to the adult protection director?",
     "options": {
@@ -7728,7 +7728,7 @@
   },
   {
     "id": 429,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06(3)(a)5; Rule 510-2-.05(3)(b)",
     "question_text": "Under Board Rule 510-5-.06(3)(a)5, what is the maximum number of supervisees engaged in psychological services for whom a psychologist may take primary supervisory responsibility concurrently without Board approval?",
@@ -7746,7 +7746,7 @@
   },
   {
     "id": 430,
-    "domain": "prof-relationships",
+    "domain": "licensure",
     "subtopic": "rules-510-5",
     "source_citation": "Rule 510-5-.06(3)(a)4; Rule 510-2-.05(3)(c)4",
     "question_text": "Under Board Rule 510-5-.06(3)(a)4, what must a supervisee tell the patient or client receiving services?",
@@ -7855,7 +7855,7 @@
   {
     "id": 436,
     "domain": "licensure",
-    "subtopic": "board-member-removal",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-3(b)",
     "question_text": "Under O.C.G.A. § 43-39-3(b), what procedure must precede the removal of a member of the State Board of Examiners of Psychologists?",
     "options": {
@@ -7873,7 +7873,7 @@
   {
     "id": 437,
     "domain": "licensure",
-    "subtopic": "board-oath-of-office",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-4",
     "question_text": "Under O.C.G.A. § 43-39-4, what requirement must an appointee to the Georgia State Board of Examiners of Psychologists fulfill prior to entering upon the discharge of official duties?",
     "options": {
@@ -7891,7 +7891,7 @@
   {
     "id": 438,
     "domain": "licensure",
-    "subtopic": "other-licensed-professions-exemption",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-7(6)",
     "question_text": "Under O.C.G.A. § 43-39-7(6), may allied mental health professionals (such as licensed professional counselors or clinical social workers) practice counseling without a psychology license?",
     "options": {
@@ -7909,7 +7909,7 @@
   {
     "id": 439,
     "domain": "licensure",
-    "subtopic": "summary-suspension-for-exam-records-refusal",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-13(a)(1)-(2)",
     "question_text": "Under O.C.G.A. § 43-39-13(a)(1)-(2), what action may the Board take if a licensed psychologist refuses to submit to a compelled physical or mental examination?",
     "options": {
@@ -7927,7 +7927,7 @@
   {
     "id": 440,
     "domain": "licensure",
-    "subtopic": "public-information",
+    "subtopic": "rules-510-1",
     "source_citation": "Rule 510-1-.04",
     "question_text": "Under Board Rule 510-1-.04 (Public Information), how may the public obtain information from the Board or make submissions to it?",
     "options": {
@@ -7945,7 +7945,7 @@
   {
     "id": 441,
     "domain": "recordkeeping",
-    "subtopic": "fee-refunds",
+    "subtopic": "rules-510-1",
     "source_citation": "Rule 510-1-.05",
     "question_text": "Under Board Rule 510-1-.05, which statement correctly describes refunds of fees paid to the Georgia State Board of Examiners of Psychologists?",
     "options": {
@@ -7963,7 +7963,7 @@
   {
     "id": 442,
     "domain": "licensure",
-    "subtopic": "definition-of-sexual-abuse",
+    "subtopic": "19-7-5",
     "source_citation": "O.C.G.A. § 19-7-5(b)(17)",
     "question_text": "Under O.C.G.A. § 19-7-5(b)(17), how is 'sexual abuse' defined for purposes of mandatory child abuse reporting?",
     "options": {
@@ -7981,7 +7981,7 @@
   {
     "id": 443,
     "domain": "licensure",
-    "subtopic": "institutional-reporting-duties",
+    "subtopic": "19-7-5",
     "source_citation": "O.C.G.A. § 19-7-5(c)(2)",
     "question_text": "Under O.C.G.A. § 19-7-5(c)(2), a psychologist who attends to a child as an employee of a hospital, school, social agency, or similar facility has reasonable cause to believe child abuse has occurred. What does the statute require, and what is the effect of notifying the person in charge?",
     "options": {
@@ -7998,8 +7998,8 @@
   },
   {
     "id": 444,
-    "domain": "licensure",
-    "subtopic": "statutory-rape-elements",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-3(a)",
     "question_text": "Under O.C.G.A. § 16-6-3(a), what are the essential legal elements of the offense of statutory rape in Georgia?",
     "options": {
@@ -8016,8 +8016,8 @@
   },
   {
     "id": 445,
-    "domain": "licensure",
-    "subtopic": "statutory-rape-uncorroborated-testimony-rule",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-3(a)",
     "question_text": "Under O.C.G.A. § 16-6-3(a), may a criminal conviction for statutory rape be obtained solely on the uncorroborated testimony of the alleged victim?",
     "options": {
@@ -8034,8 +8034,8 @@
   },
   {
     "id": 446,
-    "domain": "licensure",
-    "subtopic": "statutory-rape-felony-penalties",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-3(b)",
     "question_text": "Under O.C.G.A. § 16-6-3(b), what is the general statutory sentencing range for felony statutory rape in Georgia?",
     "options": {
@@ -8052,8 +8052,8 @@
   },
   {
     "id": 447,
-    "domain": "licensure",
-    "subtopic": "statutory-rape-mandatory-minimum-older-offender",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-3(b)",
     "question_text": "Under O.C.G.A. § 16-6-3(b), what mandatory penalty applies if a defendant convicted of statutory rape was 21 years of age or older at the time of the offense?",
     "options": {
@@ -8070,8 +8070,8 @@
   },
   {
     "id": 448,
-    "domain": "licensure",
-    "subtopic": "statutory-rape-romeo-and-juliet-misdemeanor-exception",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-3(c)",
     "question_text": "Under Georgia's 'Romeo and Juliet' provision in O.C.G.A. § 16-6-3(c), under what exact age conditions is statutory rape punished as a misdemeanor rather than a felony?",
     "options": {
@@ -8088,8 +8088,8 @@
   },
   {
     "id": 449,
-    "domain": "licensure",
-    "subtopic": "statutory-rape-repeat-offender-penalties",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-3(d)(2)",
     "question_text": "Under O.C.G.A. § 16-6-3(d)(2), who must be punished by imprisonment for life or a split sentence followed by probation for life?",
     "options": {
@@ -8106,8 +8106,8 @@
   },
   {
     "id": 450,
-    "domain": "licensure",
-    "subtopic": "child-molestation-elements",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-4(a)",
     "question_text": "Under O.C.G.A. § 16-6-4(a), what are the statutory elements of the offense of child molestation in Georgia?",
     "options": {
@@ -8124,8 +8124,8 @@
   },
   {
     "id": 451,
-    "domain": "licensure",
-    "subtopic": "child-molestation-felony-penalties",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-4(b)(1)",
     "question_text": "Under O.C.G.A. § 16-6-4(b)(1), what is the penalty for a first offense of child molestation?",
     "options": {
@@ -8142,8 +8142,8 @@
   },
   {
     "id": 452,
-    "domain": "licensure",
-    "subtopic": "child-molestation-close-in-age-exception",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-4(b)",
     "question_text": "Under O.C.G.A. § 16-6-4(b), under what statutory circumstances is child molestation punished as a misdemeanor rather than a felony?",
     "options": {
@@ -8160,8 +8160,8 @@
   },
   {
     "id": 453,
-    "domain": "licensure",
-    "subtopic": "aggravated-child-molestation-elements-penalties",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-4(c), (d)(1)",
     "question_text": "Under O.C.G.A. § 16-6-4(c) and (d)(1), what distinguishes aggravated child molestation from child molestation, and what penalty applies?",
     "options": {
@@ -8178,8 +8178,8 @@
   },
   {
     "id": 454,
-    "domain": "licensure",
-    "subtopic": "aggravated-child-molestation-sodomy-close-in-age-exception",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-4(d)(2)",
     "question_text": "Under O.C.G.A. § 16-6-4(d)(2), what close-in-age misdemeanor exception applies to aggravated child molestation involving sodomy?",
     "options": {
@@ -8196,8 +8196,8 @@
   },
   {
     "id": 455,
-    "domain": "licensure",
-    "subtopic": "child-molestation-electronic-transmission-jurisdiction",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-4(e)",
     "question_text": "Under O.C.G.A. § 16-6-4(e), may a person be prosecuted in Georgia for child molestation by electronic transmission (§ 16-6-4(a)(2)) if the person was outside Georgia when engaging in the conduct?",
     "options": {
@@ -8214,8 +8214,8 @@
   },
   {
     "id": 456,
-    "domain": "licensure",
-    "subtopic": "enticing-a-child-elements",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-5(a)",
     "question_text": "Under O.C.G.A. § 16-6-5(a), what actions constitute the criminal offense of enticing a child for indecent purposes in Georgia?",
     "options": {
@@ -8232,8 +8232,8 @@
   },
   {
     "id": 457,
-    "domain": "licensure",
-    "subtopic": "enticing-a-child-elements",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-5(a)",
     "question_text": "Under O.C.G.A. § 16-6-5(a), what conduct constitutes the offense of enticing a child for indecent purposes?",
     "options": {
@@ -8250,8 +8250,8 @@
   },
   {
     "id": 458,
-    "domain": "licensure",
-    "subtopic": "enticing-a-child-penalties-and-exception",
+    "domain": "prof-relationships",
+    "subtopic": "16-6",
     "source_citation": "O.C.G.A. § 16-6-5(b), (c)",
     "question_text": "Under O.C.G.A. § 16-6-5(b) and (c), what is the statutory penalty for felony enticing a child for indecent purposes, and what close-in-age exception applies?",
     "options": {
@@ -8269,7 +8269,7 @@
   {
     "id": 459,
     "domain": "licensure",
-    "subtopic": "misdemeanor-penalty-failure-to-report-elder-abuse",
+    "subtopic": "30-5",
     "source_citation": "O.C.G.A. § 30-5-8(a)",
     "question_text": "Under O.C.G.A. § 30-5-8(a), what criminal penalty applies to a person required by O.C.G.A. § 30-5-4 to report disabled adult or elder person abuse who knowingly and willfully fails to make the report?",
     "options": {
@@ -8287,7 +8287,7 @@
   {
     "id": 460,
     "domain": "privacy",
-    "subtopic": "communications-among-treating-professionals",
+    "subtopic": "24-5-501",
     "source_citation": "O.C.G.A. § 24-5-501(a)(8)",
     "question_text": "Under O.C.G.A. § 24-5-501(a)(8), are communications among mental health professionals about a shared patient's privileged communications themselves excluded from evidence?",
     "options": {
@@ -8305,7 +8305,7 @@
   {
     "id": 461,
     "domain": "privacy",
-    "subtopic": "inter-provider-psychotherapy-team-privilege",
+    "subtopic": "24-5-501",
     "source_citation": "O.C.G.A. § 24-5-501(a)(8)",
     "question_text": "Under O.C.G.A. § 24-5-501(a)(8), communications between or among which professionals, who are rendering or have rendered psychotherapy to a patient, are excluded from evidence when they concern that patient's privileged communications?",
     "options": {
@@ -8323,7 +8323,7 @@
   {
     "id": 462,
     "domain": "licensure",
-    "subtopic": "fingerprint-record-check",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-8(b)(6)",
     "question_text": "Under O.C.G.A. § 43-39-8(b)(6), what criminal history check must a candidate for a psychology license satisfy?",
     "options": {
@@ -8341,7 +8341,7 @@
   {
     "id": 463,
     "domain": "licensure",
-    "subtopic": "exam-question-count-and-experimental-items",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), pp. 4-5",
     "question_text": "According to the PSI Candidate Information Bulletin, how many questions are on the Georgia Psychology Jurisprudence Examination, and what does the bulletin say about 'experimental' questions?",
     "options": {
@@ -8359,7 +8359,7 @@
   {
     "id": 464,
     "domain": "licensure",
-    "subtopic": "exam-time-limit-sixty-minutes",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 4",
     "question_text": "According to the PSI Candidate Information Bulletin, what is the official testing time allowance for the Georgia Psychology Jurisprudence Examination?",
     "options": {
@@ -8377,7 +8377,7 @@
   {
     "id": 465,
     "domain": "licensure",
-    "subtopic": "exam-passing-score-thirty-eight-out-of-fifty",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 4",
     "question_text": "According to the PSI Candidate Information Bulletin, what is the minimum passing score required on the Georgia Psychology Jurisprudence Examination?",
     "options": {
@@ -8395,7 +8395,7 @@
   {
     "id": 466,
     "domain": "licensure",
-    "subtopic": "computer-tutorial-time-allowance",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 4",
     "question_text": "According to the PSI Candidate Information Bulletin, does the 15-minute computer tutorial provided before beginning the jurisprudence examination count against the 60-minute testing time?",
     "options": {
@@ -8412,8 +8412,8 @@
   },
   {
     "id": 467,
-    "domain": "recordkeeping",
-    "subtopic": "examination-fee-eighty-five-dollars",
+    "domain": "licensure",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 1",
     "question_text": "According to the PSI Candidate Information Bulletin, what is the fee to register for the Georgia Psychology Jurisprudence Examination?",
     "options": {
@@ -8431,7 +8431,7 @@
   {
     "id": 468,
     "domain": "licensure",
-    "subtopic": "fax-registration-processing-window",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 2",
     "question_text": "According to the PSI Candidate Information Bulletin, how many business days must a candidate allow for PSI to process a fax registration before attempting to schedule an examination appointment?",
     "options": {
@@ -8449,7 +8449,7 @@
   {
     "id": 469,
     "domain": "licensure",
-    "subtopic": "unclaimed-personal-items-disposal-thirty-days",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 3",
     "question_text": "According to the PSI Candidate Information Bulletin, what is PSI's policy regarding personal items left behind by candidates at a test center?",
     "options": {
@@ -8467,7 +8467,7 @@
   {
     "id": 470,
     "domain": "licensure",
-    "subtopic": "examination-content-outline-domain-distribution",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), pp. 4-5",
     "question_text": "According to the official PSI Candidate Information Bulletin content outline, which domain accounts for the largest number of scored questions on the Georgia Psychology Jurisprudence Examination?",
     "options": {
@@ -8485,7 +8485,7 @@
   {
     "id": 471,
     "domain": "licensure",
-    "subtopic": "candidate-identification-requirements",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 3",
     "question_text": "According to the PSI Candidate Information Bulletin, what identification must a candidate present at the testing center to be admitted for the examination?",
     "options": {
@@ -8503,7 +8503,7 @@
   {
     "id": 472,
     "domain": "licensure",
-    "subtopic": "closed-book-testing-policy",
+    "subtopic": "exam-logistics",
     "source_citation": "PSI Candidate Information Bulletin #1755 (2023), p. 5",
     "question_text": "According to the PSI Candidate Information Bulletin, is the Georgia Psychology Jurisprudence Examination an open-book examination where candidates may consult printed copies of the Board Rules or O.C.G.A.?",
     "options": {
@@ -8521,7 +8521,7 @@
   {
     "id": 473,
     "domain": "licensure",
-    "subtopic": "board-psypact-authority",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-6",
     "question_text": "Under O.C.G.A. § 43-39-6, what authority does the Board have regarding the Psychology Interjurisdictional Compact (Psypact)?",
     "options": {
@@ -8537,7 +8537,7 @@
   {
     "id": 474,
     "domain": "licensure",
-    "subtopic": "board-background-check-authority",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-6",
     "question_text": "Under O.C.G.A. § 43-39-6, what limit applies to reports from the national fingerprint background checks the Board is authorized to conduct?",
     "options": {
@@ -8553,7 +8553,7 @@
   {
     "id": 475,
     "domain": "licensure",
-    "subtopic": "board-called-meetings",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-5(b)",
     "question_text": "Under O.C.G.A. § 43-39-5(b), how may a called (special) meeting of the Board be held?",
     "options": {
@@ -8569,7 +8569,7 @@
   {
     "id": 476,
     "domain": "licensure",
-    "subtopic": "temporary-license-revocation",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-14(a)",
     "question_text": "Under O.C.G.A. § 43-39-14(a), what must the Board do if it finds that the holder of a temporary license has failed either the written or oral examination?",
     "options": {
@@ -8585,7 +8585,7 @@
   {
     "id": 477,
     "domain": "licensure",
-    "subtopic": "psypact-purpose",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-22 (Psypact, Article I)",
     "question_text": "According to the purpose article of the Psychology Interjurisdictional Compact (O.C.G.A. § 43-39-22), what two kinds of practice across state boundaries is the compact intended to regulate?",
     "options": {
@@ -8601,7 +8601,7 @@
   {
     "id": 478,
     "domain": "licensure",
-    "subtopic": "psypact-e-passport",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-22 (Psypact, Article II)",
     "question_text": "As defined in the Psychology Interjurisdictional Compact (O.C.G.A. § 43-39-22), what is an 'E.Passport'?",
     "options": {
@@ -8617,7 +8617,7 @@
   {
     "id": 479,
     "domain": "licensure",
-    "subtopic": "psypact-ipc",
+    "subtopic": "43-39",
     "source_citation": "O.C.G.A. § 43-39-22 (Psypact, Article II)",
     "question_text": "As defined in the Psychology Interjurisdictional Compact (O.C.G.A. § 43-39-22), what is an 'Interjurisdictional Practice Certificate (IPC)'?",
     "options": {
@@ -8633,7 +8633,7 @@
   {
     "id": 480,
     "domain": "licensure",
-    "subtopic": "grounds-aiding-unlicensed-practice",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(a)(7)",
     "question_text": "Under O.C.G.A. § 43-1-19(a)(7), which of the following is a ground for board discipline?",
     "options": {
@@ -8649,7 +8649,7 @@
   {
     "id": 481,
     "domain": "licensure",
-    "subtopic": "grounds-inability-to-practice",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(a)(10)",
     "question_text": "Under O.C.G.A. § 43-1-19(a)(10), a board may act when a licensee displays an inability to practice with reasonable skill and safety to the public. What may cause that inability under the paragraph?",
     "options": {
@@ -8665,7 +8665,7 @@
   {
     "id": 482,
     "domain": "licensure",
-    "subtopic": "private-reprimand",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(d)(2)",
     "question_text": "Under O.C.G.A. § 43-1-19(d)(2), to whom may a private reprimand be disclosed?",
     "options": {
@@ -8681,7 +8681,7 @@
   {
     "id": 483,
     "domain": "licensure",
-    "subtopic": "recovery-of-costs",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(d)(8)",
     "question_text": "Under O.C.G.A. § 43-1-19(d)(8), what may a board impose on a licensee or applicant in addition to other sanctions?",
     "options": {
@@ -8697,7 +8697,7 @@
   {
     "id": 484,
     "domain": "licensure",
-    "subtopic": "judicial-review-venue",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(f)",
     "question_text": "Under O.C.G.A. § 43-1-19(f), where is initial judicial review of a final decision of a professional licensing board had?",
     "options": {
@@ -8713,7 +8713,7 @@
   {
     "id": 485,
     "domain": "privacy",
-    "subtopic": "client-records-in-board-hearings",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(h)(3)",
     "question_text": "Under O.C.G.A. § 43-1-19(h)(3), when a licensee is the subject of a board inquiry, how are records relating to persons who received the licensee's services treated?",
     "options": {
@@ -8729,7 +8729,7 @@
   {
     "id": 486,
     "domain": "licensure",
-    "subtopic": "complainant-notification",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(h)(5)",
     "question_text": "Under O.C.G.A. § 43-1-19(h)(5), when a member of the public files a complaint against a licensee, by when must the complainant be notified of the disposition?",
     "options": {
@@ -8745,7 +8745,7 @@
   {
     "id": 487,
     "domain": "licensure",
-    "subtopic": "immunity-for-reporting-licensees",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(i)",
     "question_text": "Under O.C.G.A. § 43-1-19(i), when is a person immune from civil and criminal liability for reporting the acts or omissions of a licensee that violate the licensing law?",
     "options": {
@@ -8761,7 +8761,7 @@
   {
     "id": 488,
     "domain": "licensure",
-    "subtopic": "letter-of-concern",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(j)",
     "question_text": "Under O.C.G.A. § 43-1-19(j), what is the status of a 'letter of concern' issued by a board to resolve a pending action?",
     "options": {
@@ -8777,7 +8777,7 @@
   {
     "id": 489,
     "domain": "licensure",
-    "subtopic": "failure-to-appear-at-hearing",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(k)",
     "question_text": "Under O.C.G.A. § 43-1-19(k), what may a board do if a licensee or applicant, after reasonable notice, fails to appear at a hearing?",
     "options": {
@@ -8793,7 +8793,7 @@
   {
     "id": 490,
     "domain": "licensure",
-    "subtopic": "probationary-license-court-division",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(p)",
     "question_text": "Under O.C.G.A. § 43-1-19(p), what must a board do when an applicant submits an application for licensure or renewal together with proof of completion of a drug court, mental health court, veterans court, operating under the influence court, or family treatment court division?",
     "options": {
@@ -8809,7 +8809,7 @@
   {
     "id": 491,
     "domain": "licensure",
-    "subtopic": "directly-relates-test",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(q)",
     "question_text": "Under O.C.G.A. § 43-1-19(q), when may a professional licensing board refuse or revoke a license because of a felony conviction or a crime involving moral turpitude?",
     "options": {
@@ -8825,7 +8825,7 @@
   {
     "id": 492,
     "domain": "licensure",
-    "subtopic": "directly-relates-factors",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(q)(2)",
     "question_text": "Under O.C.G.A. § 43-1-19(q)(2), which of the following must a board consider in deciding whether an offense 'directly relates' to the licensed occupation?",
     "options": {
@@ -8841,7 +8841,7 @@
   {
     "id": 493,
     "domain": "licensure",
-    "subtopic": "inactive-status-licenses",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-22",
     "question_text": "Under O.C.G.A. § 43-1-22, who may provide for inactive status licenses for the professional licensing boards?",
     "options": {
@@ -8857,7 +8857,7 @@
   {
     "id": 494,
     "domain": "licensure",
-    "subtopic": "limit-on-board-rulemaking",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-26",
     "question_text": "Under O.C.G.A. § 43-1-26 (effective July 1, 2026), to what is the rulemaking power of each professional licensing board limited?",
     "options": {
@@ -8873,7 +8873,7 @@
   {
     "id": 495,
     "domain": "licensure",
-    "subtopic": "board-member-removal-by-governor",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-17",
     "question_text": "Under O.C.G.A. § 43-1-17 (general provisions for professional licensing boards), who may remove a board member from office, and for what?",
     "options": {
@@ -8889,7 +8889,7 @@
   {
     "id": 496,
     "domain": "licensure",
-    "subtopic": "first-misdemeanor-drug-conviction",
+    "subtopic": "16-13",
     "source_citation": "O.C.G.A. § 16-13-111(b)(1)",
     "question_text": "Under O.C.G.A. § 16-13-111(b)(1), what discretion does a licensing authority have when a licensee's first controlled-substance conviction is for a misdemeanor?",
     "options": {
@@ -8905,7 +8905,7 @@
   {
     "id": 497,
     "domain": "licensure",
-    "subtopic": "child-abuse-report-contents",
+    "subtopic": "19-7-5",
     "source_citation": "O.C.G.A. § 19-7-5(e)(2)",
     "question_text": "Under O.C.G.A. § 19-7-5(e)(2), what must a report of suspected child abuse contain?",
     "options": {
@@ -8921,7 +8921,7 @@
   {
     "id": 498,
     "domain": "licensure",
-    "subtopic": "child-definition",
+    "subtopic": "19-7-5",
     "source_citation": "O.C.G.A. § 19-7-5(b)(4)",
     "question_text": "For purposes of Georgia's child abuse reporting statute, O.C.G.A. § 19-7-5(b)(4), who is a 'child'?",
     "options": {
@@ -8937,7 +8937,7 @@
   {
     "id": 499,
     "domain": "licensure",
-    "subtopic": "elder-and-disabled-adult-definitions",
+    "subtopic": "30-5",
     "source_citation": "O.C.G.A. § 30-5-3(5), (6)",
     "question_text": "Under O.C.G.A. § 30-5-3, what ages define a 'disabled adult' and an 'elder person' for adult protective services reporting?",
     "options": {
@@ -8953,7 +8953,7 @@
   {
     "id": 500,
     "domain": "licensure",
-    "subtopic": "elder-abuse-reporter-immunity",
+    "subtopic": "30-5",
     "source_citation": "O.C.G.A. § 30-5-4(c)",
     "question_text": "Under O.C.G.A. § 30-5-4(c), when does a person who reports abuse, neglect, or exploitation of a disabled adult or elder person lose immunity from civil liability and criminal prosecution?",
     "options": {
@@ -8969,7 +8969,7 @@
   {
     "id": 501,
     "domain": "prof-relationships",
-    "subtopic": "improper-sexual-contact-exceptions",
+    "subtopic": "16-6-5.1",
     "source_citation": "O.C.G.A. § 16-6-5.1(e)",
     "question_text": "Under O.C.G.A. § 16-6-5.1(e), to which conduct does the improper sexual contact statute not apply?",
     "options": {
@@ -8985,7 +8985,7 @@
   {
     "id": 502,
     "domain": "prof-relationships",
-    "subtopic": "improper-sexual-contact-second-degree-penalty",
+    "subtopic": "16-6-5.1",
     "source_citation": "O.C.G.A. § 16-6-5.1(c), (g)",
     "question_text": "Under O.C.G.A. § 16-6-5.1, a psychotherapist knowingly engages in sexual contact (not sexually explicit conduct) with an adult who is the subject of the therapist's psychotherapy. What is the offense and its basic penalty?",
     "options": {
@@ -9001,7 +9001,7 @@
   {
     "id": 503,
     "domain": "licensure",
-    "subtopic": "peace-officer-emergency-transport",
+    "subtopic": "37-3",
     "source_citation": "O.C.G.A. § 37-3-42(b)",
     "question_text": "Under O.C.G.A. § 37-3-42, a peace officer may take a person for emergency examination in certain circumstances involving a physician. What does subsection (b) provide about psychologists?",
     "options": {
@@ -9257,7 +9257,7 @@
   {
     "id": 519,
     "domain": "competence",
-    "subtopic": "ethics",
+    "subtopic": "rules-510-4",
     "source_citation": "APA 1.03 / Rule 510-4-.02",
     "question_text": "Under APA Ethics Code Standard 1.03 (adopted by Rule 510-4-.02), what do psychologists do when the demands of an organization they work for conflict with the Ethics Code?",
     "options": {
@@ -9513,7 +9513,7 @@
   {
     "id": 535,
     "domain": "licensure",
-    "subtopic": "grounds-child-support",
+    "subtopic": "43-1",
     "source_citation": "O.C.G.A. § 43-1-19(a)(11)",
     "question_text": "Under O.C.G.A. § 43-1-19(a)(11), which of the following is a ground on which a board may refuse or discipline a license?",
     "options": {
