@@ -200,3 +200,89 @@ def test_generate_exam_count_validation():
     with pytest.raises(ValueError, match="Georgia jurisprudence exam simulation requires count=50"):
         generate_exam(25, db_path=DEFAULT_DB_PATH)
 
+
+
+def test_domain_targets_round_up_to_at_least_70_percent():
+    """Per-domain targets are never below 70% and together clear the pass mark."""
+    from gamb_exam.generator import domain_target
+
+    targets = {domain: domain_target(quota) for domain, quota in DOMAIN_QUOTAS.items()}
+    for domain, quota in DOMAIN_QUOTAS.items():
+        assert targets[domain] / quota >= 0.70, f"{domain} target is below 70%"
+        assert (targets[domain] - 1) / quota < 0.70, f"{domain} target is higher than needed"
+    assert sum(targets.values()) >= PASSING_SCORE
+
+
+def test_exam_never_draws_study_only_items(tmp_path: Path):
+    """Exam-logistics items stay in the pool but are never drawn into a simulated exam."""
+    from gamb_exam.generator import NON_EXAM_SUBTOPICS
+
+    tmp_db = tmp_path / "logistics.db"
+    seed_database(db_path=tmp_db)
+    conn = get_connection(tmp_db)
+    try:
+        tagged = conn.execute(
+            "SELECT count(*) FROM questions WHERE subtopic = 'exam-logistics'"
+        ).fetchone()[0]
+    finally:
+        conn.close()
+    assert tagged >= 1, "pool should contain study-only exam-logistics items"
+    for seed in range(40):
+        questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
+        assert all(q["subtopic"] not in NON_EXAM_SUBTOPICS for q in questions)
+
+
+def test_existing_database_is_updated_when_pool_changes(tmp_path: Path):
+    """A database seeded from an older pool is brought up to date, keeping history."""
+    from gamb_exam.db import ensure_db_initialized, get_pool_fingerprint, set_pool_fingerprint
+    from gamb_exam.seed import current_pool_fingerprint
+
+    tmp_db = tmp_path / "stale.db"
+    seed_database(db_path=tmp_db)
+    assert get_pool_fingerprint(tmp_db) == current_pool_fingerprint()
+    assert ensure_db_initialized(tmp_db) is False
+
+    # Simulate a database left over from an older pool: one stale question text,
+    # one recorded answer, and an old fingerprint.
+    conn = get_connection(tmp_db)
+    try:
+        with conn:
+            conn.execute("UPDATE questions SET question_text = 'STALE' WHERE id = 1")
+    finally:
+        conn.close()
+    session_id = create_session(mode="test", db_path=tmp_db)
+    save_session_answer(session_id, 1, "A", True, db_path=tmp_db)
+    set_pool_fingerprint("older-pool", db_path=tmp_db)
+
+    assert ensure_db_initialized(tmp_db) is True
+    assert get_question_by_id(1, db_path=tmp_db)["question_text"] != "STALE"
+    assert get_pool_fingerprint(tmp_db) == current_pool_fingerprint()
+    conn = get_connection(tmp_db)
+    try:
+        assert conn.execute("SELECT count(*) FROM session_answers").fetchone()[0] == 1
+    finally:
+        conn.close()
+
+
+def test_custom_database_without_fingerprint_is_left_alone(tmp_db_path: Path):
+    """A hand-built database (no fingerprint, not the default path) is never overwritten."""
+    from gamb_exam.db import ensure_db_initialized, init_db, insert_question
+
+    init_db(tmp_db_path)
+    insert_question(
+        {
+            "domain": "licensure",
+            "subtopic": "custom",
+            "source_citation": "Custom",
+            "question_text": "Custom question?",
+            "option_a": "a",
+            "option_b": "b",
+            "option_c": "c",
+            "option_d": "d",
+            "correct_option": "A",
+            "explanation": "custom",
+        },
+        db_path=tmp_db_path,
+    )
+    assert ensure_db_initialized(tmp_db_path) is False
+    assert get_question_by_id(1, db_path=tmp_db_path)["question_text"] == "Custom question?"

@@ -187,7 +187,7 @@ def test_generate_compendium(tmp_path: Path):
     assert "http://johnbflemingphd.com" in q_text
     assert "Q1." in q_text
     assert "Q435." in q_text
-    assert "Q472." in q_text
+    assert "Q535." in q_text
     # Questions section must NOT reveal the correct option
     assert "Correct Option:" not in q_text
 
@@ -199,7 +199,7 @@ def test_generate_compendium(tmp_path: Path):
     assert "http://johnbflemingphd.com" in k_text
     assert "Q1" in k_text
     assert "Q435" in k_text
-    assert "Q472" in k_text
+    assert "Q535" in k_text
 
     html_text = html_path.read_text(encoding="utf-8")
     assert "John B. Fleming, PhD" in html_text
@@ -297,6 +297,13 @@ def test_generate_practice_forms(tmp_path: Path):
     ids_c = {q["id"] for q in forms["C"]["questions"]}
     assert ids_a != ids_b
     assert ids_b != ids_c
+    # Forms share no question at all, and none draws a study-only logistics item
+    assert not (ids_a & ids_b), f"Forms A and B overlap: {sorted(ids_a & ids_b)}"
+    assert not (ids_a & ids_c), f"Forms A and C overlap: {sorted(ids_a & ids_c)}"
+    assert not (ids_b & ids_c), f"Forms B and C overlap: {sorted(ids_b & ids_c)}"
+    assert len(ids_a | ids_b | ids_c) == 150
+    for data in forms.values():
+        assert all(q.get("subtopic") != "exam-logistics" for q in data["questions"])
 
 
 def test_generate_practice_forms_insufficient_questions(tmp_path: Path):
@@ -391,7 +398,7 @@ def test_generate_web_quizzer(tmp_path: Path):
     # Check that all questions are serialized
     assert '"id": 1' in content
     assert '"id": 435' in content
-    assert '"id": 472' in content
+    assert '"id": 535' in content
     assert "localStorage" in content
     assert 'id="stats-modal"' in content
     assert "gamb_stats" in content
