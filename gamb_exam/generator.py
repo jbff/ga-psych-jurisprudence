@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import random
 from pathlib import Path
 from typing import Any
@@ -19,6 +20,22 @@ DOMAIN_QUOTAS: dict[str, int] = {
     "privacy": 5,
     "recordkeeping": 3,
 }
+
+# Subtopic tags that mark study-only items (for example exam-day logistics from the
+# PSI bulletin). They are not part of the official content outline, so they stay in
+# study mode and the flashcards but are never drawn into a simulated exam.
+NON_EXAM_SUBTOPICS: frozenset[str] = frozenset({"exam-logistics"})
+
+
+def is_exam_eligible(question: dict[str, Any]) -> bool:
+    """Return True if the question may be drawn into a simulated exam."""
+    return (question.get("subtopic") or "") not in NON_EXAM_SUBTOPICS
+
+
+def domain_target(quota: int) -> int:
+    """Smallest whole number of correct answers that is at least 70% of the quota."""
+    return math.ceil(quota * 0.70 - 1e-9)
+
 
 TOTAL_QUESTIONS: int = 50
 PASSING_SCORE: int = 38
@@ -150,6 +167,7 @@ def generate_exam_questions(
                     FROM questions q
                     LEFT JOIN session_answers sa ON q.id = sa.question_id
                     WHERE q.domain = ?
+                      AND COALESCE(q.subtopic, '') NOT IN (__PH__)
                     GROUP BY q.id
                     ORDER BY times_answered ASC, RANDOM()
                     LIMIT ?
@@ -159,10 +177,13 @@ def generate_exam_questions(
                     SELECT q.*
                     FROM questions q
                     WHERE q.domain = ?
+                      AND COALESCE(q.subtopic, '') NOT IN (__PH__)
                     ORDER BY RANDOM()
                     LIMIT ?
                 """
-            cursor.execute(query, (domain, quota))
+            excluded = sorted(NON_EXAM_SUBTOPICS)
+            query = query.replace("__PH__", ", ".join("?" for _ in excluded))
+            cursor.execute(query, (domain, *excluded, quota))
             rows = cursor.fetchall()
             if len(rows) < quota:
                 raise ValueError(
@@ -278,9 +299,9 @@ def export_mock_markdown(
 
     for domain_code, quota in DOMAIN_QUOTAS.items():
         disp_name = DOMAIN_DISPLAY_NAMES.get(domain_code, domain_code)
-        target_correct = round(quota * 0.70)
+        target_correct = domain_target(quota)
         k_lines.append(
-            f"| {disp_name} (`{domain_code}`) | {quota} | / {quota} | {target_correct}/{quota} (70%) | [ ] Pass  [ ] Review |"
+            f"| {disp_name} (`{domain_code}`) | {quota} | / {quota} | {target_correct}/{quota} | [ ] Pass  [ ] Review |"
         )
 
     k_lines.extend(

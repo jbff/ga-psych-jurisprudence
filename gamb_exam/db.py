@@ -70,6 +70,11 @@ def init_db(db_path: Path | str | None = None) -> None:
                     time_spent_seconds INTEGER
                 );
 
+                CREATE TABLE IF NOT EXISTS pool_meta (
+                    key TEXT PRIMARY KEY,
+                    value TEXT NOT NULL
+                );
+
                 CREATE INDEX IF NOT EXISTS idx_questions_domain ON questions(domain);
                 CREATE INDEX IF NOT EXISTS idx_session_answers_session ON session_answers(session_id);
                 CREATE INDEX IF NOT EXISTS idx_session_answers_question ON session_answers(question_id);
@@ -79,12 +84,50 @@ def init_db(db_path: Path | str | None = None) -> None:
         conn.close()
 
 
-def ensure_db_initialized(db_path: Path | str | None = None) -> bool:
-    """Ensure database schema exists and is seeded with questions.
+POOL_FINGERPRINT_KEY = "pool_fingerprint"
 
-    If database does not exist or has 0 questions, initializes the schema and
-    seeds the question pool from the Anki study deck.
-    Returns True if seeding was performed, False if already populated.
+
+def get_pool_fingerprint(db_path: Path | str | None = None) -> str | None:
+    """Return the fingerprint of the question pool this database was last seeded from."""
+    conn = get_connection(db_path)
+    try:
+        row = conn.execute(
+            "SELECT value FROM pool_meta WHERE key = ?", (POOL_FINGERPRINT_KEY,)
+        ).fetchone()
+    except sqlite3.OperationalError:
+        return None
+    finally:
+        conn.close()
+    return row[0] if row else None
+
+
+def set_pool_fingerprint(fingerprint: str, db_path: Path | str | None = None) -> None:
+    """Record the fingerprint of the question pool this database now holds."""
+    conn = get_connection(db_path)
+    try:
+        with conn:
+            conn.execute(
+                "INSERT INTO pool_meta(key, value) VALUES(?, ?) "
+                "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+                (POOL_FINGERPRINT_KEY, fingerprint),
+            )
+    finally:
+        conn.close()
+
+
+def ensure_db_initialized(db_path: Path | str | None = None) -> bool:
+    """Ensure database schema exists and holds the current question pool.
+
+    - Empty or missing database: initialize the schema and seed the pool.
+    - Database seeded from an older pool (its stored fingerprint differs from the
+      shipped ``question_pool.json``): update the questions in place, keeping
+      session history.
+    - Database at the default path with no stored fingerprint (created before
+      fingerprints existed): treated as stale and updated in place.
+    - Any other database with no stored fingerprint is left alone, so a custom
+      question set is never overwritten.
+
+    Returns True if questions were seeded or updated, False otherwise.
     """
     target_path = DEFAULT_DB_PATH if db_path is None else db_path
     if str(target_path) == ":memory:":
@@ -108,7 +151,18 @@ def ensure_db_initialized(db_path: Path | str | None = None) -> bool:
 
         seed_database(db_path=target_path)
         return True
-    return False
+
+    from gamb_exam.seed import current_pool_fingerprint, sync_question_pool
+
+    stored = get_pool_fingerprint(target_path)
+    current = current_pool_fingerprint()
+    if current is None or stored == current:
+        return False
+    is_default = Path(target_path).resolve() == DEFAULT_DB_PATH.resolve()
+    if stored is None and not is_default:
+        return False
+    sync_question_pool(db_path=target_path)
+    return True
 
 
 def insert_question(question_dict: dict[str, Any], db_path: Path | str | None = None) -> int:
