@@ -46,11 +46,26 @@ No version number, tag or release has been assigned yet.
 - The lower-value facts left by that sweep were then written up as well: 555 more questions and cards (Q782–Q1336), so that each testable fact in the held text has a question and a card. They cover the rest of the Psychology Interjurisdictional Compact (205 items: definitions, the conditions for telepsychology and temporary practice, the Commission's organisation, rulemaking, oversight, default, withdrawal and construction), Rules 510-2-.01, 510-2-.04, 510-2-.05, 510-3-.01 and 510-3-.02 (111), the child and adult abuse reporting and sexual offence statutes (67), further APA standards (44), the involuntary-treatment, health records and prescription statutes (39), Rules 510-5 and 510-6 (35), §§ 43-39-1 to 43-39-21 (20), §§ 43-1-19 to 43-1-27 and § 24-5-501 (20) and Rules 510-7 to 510-10 (14). Each item was written from the held text and checked against it by a second reader; 78 were corrected in that check and none removed. (COV-004)
 - Not written, because the text they depend on is not held in `sources/`: definitions and conditions given only by cross-reference to other Code sections (for example § 30-5-4(b)(1)(B), § 19-7-5(b)(2), several definitions in §§ 30-5-3, 16-6-5.1, 16-13-110 and 37-3-1, and the sentencing clauses that refer to §§ 17-10-6.1, 17-10-6.2 and 17-10-7), the fee schedule, and the stale cross-references in Rules 510-8-.02(7) and 510-8-.03(3).
 - A further independent read of all 801 items added since Q535 (Q536–Q1336) against the source text corrected 5 (Q541, Q619, Q620, Q693, Q962) and removed none. Q926 was reworded to meet the pool's style tests.
-- Pool: 1,336 questions, 1,336 cards; card *n* is the card for question *n*.
+- Pool after those sweeps: 1,336 questions and cards. That pool was not released; see "Consolidation" below for the pool that replaces it. Question numbers in the entries above from Q536 upward refer to that unreleased pool.
+
+### Consolidation
+
+The 1,336-item pool had grown by writing one question for every fact in the held text, which put 228 Compact items and hundreds of single-detail items on equal footing with the core rules. It is replaced by a 766-item pool that covers the same facts.
+
+- Every item has a `tier` (1 core rule, 2 supporting rule, 3 single detail) and an outline `topic`. Counts: tier 1 182, tier 2 340, tier 3 244.
+- The 801 items added after Q535 were folded into 290 items that each test several related particulars; no fact was dropped. Compact (§ 43-39-22) items went from 228 to 56.
+- 59 near-duplicates, each confirmed by a second reader, were merged into the item that already tested the point.
+- Q1–Q535 keep their numbers where the item survives. The numbers of the merged duplicates below 536 were reused for combined items, so about 59 low numbers now carry different content. `data/consolidation_id_map.json` maps every former number (1–1336) to its present one.
+- The fact inventory links many facts to one item; validation fails if any former fact is left without an item.
+- Exam sampling (CLI, web quiz, Forms A–C, mock): domain quotas unchanged (14/13/9/6/5/3); items are drawn across outline topics, weighted 6:3:1 by tier; at most one tier 3 item per domain and five per exam; at most one Compact item per exam; at most three items from any one section or rule. In 3,000 simulated exams the average is 30.6 tier 1, 17.3 tier 2 and 2.1 tier 3 items, and 0.7 Compact items (never more than one).
+- Drill mode and `gamb-exam study --tier` can select core rules, supporting rules or all details.
+- Independent answer-key check without the key: fresh readers answered all 825 pre-merge items from the source alone and matched the key on all 815 that have a held source; 41 items had wording corrected in the explanation or card.
+- Wrong options were rewritten on 704 items, because most answers could be picked without knowing the law (the keyed option was the longest on 54–79% of items; wrong options used absolutes or were implausible). Keys, stems and explanations were not changed. A further reader then judged every option of every item against the source.
+- Not added, because the text is not held: O.C.G.A. § 19-9-3 (referred to by Rule 510-5-.08(6); the official site required a bot check) and the Board fee schedule (the Secretary of State site refused automated access). Sentencing provisions of Title 17 (§§ 17-10-6.1, 17-10-6.2, 17-10-7) are deliberately out of scope: they govern criminal sentencing, not the practice of psychology.
 
 ### Fact inventory
 
-- Rebuilt `data/fact_inventory.json`: 1,322 facts, one per tested point, each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
+- Rebuilt `data/fact_inventory.json`: 1,432 facts, one per tested point (a question may test several), each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
 - Validation now fails if a fact links to a question or card that cites a different provision, or if any question is unlinked. (COV-003)
 
 ### Categories
@@ -59,9 +74,9 @@ No version number, tag or release has been assigned yet.
 - Supervision-requirement, delegation and employee/contractor items moved to Licensure and Regulations. (CAT-002)
 - Sex-offence statutes (§§ 16-6-3, 16-6-4, 16-6-5) grouped with § 16-6-5.1 under Professional Relationships. (CAT-003)
 - The ten PSI exam-logistics items are tagged `exam-logistics`: kept for study, never drawn into simulated exams or printed forms. (CAT-004)
-- 148 housekeeping items on the Psychology Interjurisdictional Compact (§ 43-39-22) carry the tag `study-only-compact`: the recitals and purposes of Article I, the Article II definitions that the practice articles do not turn on, and all of Articles IX to XIV (Coordinated Database, the Commission, rulemaking, oversight, dispute resolution and enforcement, effective date, withdrawal, amendment, construction and severability). The tag is off by default, so these items are drawn into simulated exams, practice forms and the mock exam like any other, because the Board's outline does not exclude them. To make them study-only, add `"study-only-compact"` to `NON_EXAM_SUBTOPICS` in `gamb_exam/generator.py` and run `gamb-exam build-assets`.
+- The `study-only-compact` tag is gone. Compact items are limited in exams by the sampling rule instead (see "Consolidation").
 - Six scattered items moved; every `subtopic` now names the item's source family. (CAT-005)
-- Items per domain: Professional Relationships 149, Licensure 828, Competence 206, Assessment 61, Privacy 51, Recordkeeping 41. (CAT-006, partly)
+- Items per domain: Professional Relationships 109, Licensure 432, Competence 118, Assessment 43, Privacy 36, Recordkeeping 28. (CAT-006, partly)
 
 ### Generators and practice forms
 
@@ -85,4 +100,4 @@ No version number, tag or release has been assigned yet.
 ### Tests
 
 - Added regression tests that tie corrected answers to wording in the source files, and checks that every cited statute section is held and that no question cites a repealed section. (MISC-006)
-- Added tests for non-overlapping forms, study-only items, target rounding, database update and fact linking. 136 tests.
+- Added tests for non-overlapping forms, study-only items, target rounding, database update, fact linking, tiers, sampling caps and the id map. 147 tests.

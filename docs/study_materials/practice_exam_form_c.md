@@ -36,17 +36,17 @@
 
 ### Q1. Under APA Ethics Code Standard 4.01 (adopted by Rule 510-4-.02), what do psychologists recognize about the extent and limits of confidentiality, and what information does the duty to protect cover?
 
-- **A)** They are fixed by the Ethics Code, not varied by law, institutional rules, or professional relationship; the duty covers confidential information in written records but not other media
+- **A)** They may be set by the client/patient's stated wishes or established by the psychologist's professional judgment in each particular case; the duty covers confidential information obtained through or stored in writing
 - **B)** They may be regulated by law or established by institutional rules or professional or scientific relationship; the duty covers confidential information obtained through or stored in any medium
-- **C)** They may be regulated by law or established by institutional rules or professional or scientific relationship; the duty covers confidential information in written records only
-- **D)** They are fixed by the Ethics Code, not varied by law, institutional rules, or professional relationship; the duty covers confidential information obtained through or stored in any medium
+- **C)** They may be regulated by law or established by institutional rules or professional or scientific relationship; the duty covers confidential information obtained through or stored in writing
+- **D)** They may be set by the client/patient's stated wishes or established by the psychologist's professional judgment in each particular case; the duty covers confidential information obtained through or stored in any medium
 
 ### Q2. Under APA Ethics Code Standard 7.06(a) (adopted by Rule 510-4-.02), what do psychologists establish in academic and supervisory relationships regarding feedback to students and supervisees?
 
 - **A)** A timely and specific process for providing feedback, with information regarding the process provided to the student at the beginning of supervision
-- **B)** A written evaluation at least once each year in place of ongoing feedback, with information regarding the process provided to the student on the student's request
-- **C)** A timely and specific process for providing feedback, with information regarding that feedback process provided to the student on the student's own request
-- **D)** A written evaluation at least once each year in place of ongoing feedback, with information regarding the process provided to the student at the beginning of supervision
+- **B)** A regular schedule of written evaluations, with information regarding the process provided to the student before the first formal evaluation is made
+- **C)** A regular schedule of written evaluations, with information regarding the process provided to the student at the beginning of supervision
+- **D)** A timely and specific process for providing feedback, with information regarding the process provided to the student before the first formal evaluation is made
 
 ### Q3. Under Board Rule 510-5-.04(2), how do federal, state and local laws and regulations governing records relate to the rule's record retention requirements?
 
@@ -58,9 +58,9 @@
 ### Q4. When should psychologists terminate therapy?
 
 - **A)** When it becomes reasonably clear the client no longer needs the service, is not likely to benefit, or is being harmed by continued service
-- **B)** When it becomes reasonably clear the client has reached the number of sessions that the third-party payer has authorized for the service in question
-- **C)** When it becomes reasonably clear the client has missed three consecutive sessions without notice or has an unpaid balance for services
-- **D)** When the client and the psychologist have both agreed in writing that each goal set out in the original treatment plan has been met
+- **B)** When it becomes reasonably clear the client is not following the treatment plan, is missing sessions, or is unable to pay for continued service
+- **C)** When it becomes reasonably clear the client has moved out of state, is likely to file a complaint, or is in a multiple relationship
+- **D)** When it becomes reasonably clear the client has used the sessions a payer authorized, is seeing another provider, or is dissatisfied with service
 
 ### Q5. Under O.C.G.A. §§ 16-13-110(a) and 16-13-114, which statement about the reach of the licensed-individual drug sanction article is accurate?
 
@@ -78,31 +78,31 @@
 
 ### Q7. Under APA Ethics Code Standard 3.11(b) (Rule 510-4-.02), what must psychologists do if organizational roles or law preclude providing feedback or disclosure to individuals?
 
-- **A)** Inform the affected individuals and groups of that restriction once the service ends
-- **B)** Decline the engagement unless the organization agrees to permit feedback to individuals
+- **A)** Inform the affected individuals and groups of that restriction when the results become available
+- **B)** Seek a waiver of that restriction from the organization at the outset of the service to them
 - **C)** Inform the affected individuals and groups of that restriction at the outset of the service
-- **D)** Obtain a written waiver of feedback from each affected individual before service begins
+- **D)** Seek a waiver of that restriction from the organization when the results become available
 
 ### Q8. When should psychologists avoid a multiple relationship?
 
-- **A)** When a current client is in a second role, whether or not impairment or harm is expected
+- **A)** When it could involve a current client, supervisee, or student, or a person related to one
 - **B)** When it could impair objectivity, competence, or effectiveness, or risk exploitation or harm
-- **C)** When it involves a financial interest above the amount the Board has set by rule
-- **D)** When the client objects to it in writing after being told of the risk of harm
+- **C)** When it could become known to colleagues, clients, or the public, or reflect poorly on the profession
+- **D)** When it could involve social, financial, or business contact, or continue after services have ended
 
 ### Q9. Under APA Ethics Code Standard 9.06 (Rule 510-4-.02), what factors must psychologists consider when interpreting psychological assessment results?
 
-- **A)** Test factors and test-taking abilities, but not assessment purpose or characteristics of the person assessed
-- **B)** Assessment purpose and test factors, but not situational, personal, linguistic, or cultural differences
+- **A)** Presenting complaint, treatment history, collateral reports, and medical, legal, educational, or occupational records
+- **B)** Assessment purpose, referral source, payer requirements, and diagnostic, prognostic, treatment, or placement implications
 - **C)** Assessment purpose, test factors, test-taking abilities, and situational, personal, linguistic, or cultural differences
-- **D)** Assessment purpose, the referral source's stated preferences, and the scores obtained by the normative sample group
+- **D)** Assessment setting, examiner factors, scoring service used, and publisher, edition, format, or administration differences
 
 ### Q10. Under APA Ethics Code Standard 6.03 (Rule 510-4-.02), may psychologists withhold records under their control needed for emergency treatment solely because payment has not been received?
 
-- **A)** Yes; psychologists may withhold records needed for emergency treatment after written notice of nonpayment
+- **A)** Yes; psychologists may withhold records requested and needed for emergency treatment after written notice of nonpayment
 - **B)** No; psychologists may not withhold records requested and needed for emergency treatment solely for nonpayment
-- **C)** Yes; psychologists may withhold records needed for emergency treatment until a payment plan is agreed
-- **D)** No; psychologists may not withhold such records unless the balance has been unpaid for more than 90 days
+- **C)** Yes; psychologists may withhold records requested and needed for emergency treatment until payment is made
+- **D)** No; psychologists may not withhold records requested and needed for emergency treatment once a collection agency is engaged
 
 ### Q11. An unlicensed person with a doctoral degree in psychology teaches and conducts research as an employee of a university recognized by the Board. Under O.C.G.A. § 43-39-7(2), which statement is accurate?
 
@@ -113,10 +113,10 @@
 
 ### Q12. Under APA Ethics Code Standard 9.08 (Rule 510-4-.02), may psychologists base assessment or intervention decisions or recommendations on outdated test results or obsolete tests?
 
-- **A)** Yes; they may base such decisions on outdated data or test results where no newer results are available, and on obsolete tests where the current edition is not yet in general use
+- **A)** Yes; they may base such decisions on data or test results that are outdated for the current purpose, or on tests and measures that are obsolete, provided the limitations are described in the report
 - **B)** No; they do not base such decisions on data or test results that are outdated for the current purpose, or on tests and measures that are obsolete and not useful for the current purpose
-- **C)** No; they do not base such decisions on data or test results that are more than two years old, or on tests and measures for which the publisher has since released a newer edition
-- **D)** Yes; they may base such decisions on data or test results that are outdated for the current purpose, though not on tests and measures that are obsolete and not useful for it
+- **C)** No; they do not base such decisions on data or test results that predate the current episode of care, or on tests and measures superseded by a later edition for the current purpose
+- **D)** Yes; they may base such decisions on tests and measures that are obsolete for the current purpose, or on data or test results that are outdated, provided no more recent results can be obtained
 
 ### Q13. A psychologist licensed at the doctoral level in another jurisdiction performs two hours of psychological work in Georgia on a single day under the permission for limited practice. Under Board Rule 510-9-.03(1)(b), how does that day count toward the 30 days per calendar year, and to whom does the permission apply?
 
@@ -128,16 +128,16 @@
 ### Q14. Under APA Ethics Code Standard 9.01(b) (adopted by Rule 510-4-.02), what do psychologists do when, despite reasonable efforts, an examination of the individual adequate to support their statements or conclusions is not practical?
 
 - **A)** Document the efforts they made and the result, clarify the probable impact of their limited information on the reliability and validity of their opinions, and appropriately limit their conclusions or recommendations
-- **B)** Refer the matter to a psychologist who is able to examine the individual, clarify the probable impact of the delay on the individual concerned, and decline to offer their own conclusions or recommendations
-- **C)** Document the efforts they made and the result, obtain the individual's written consent to an opinion based on limited information, and then state their conclusions or recommendations in the usual manner
-- **D)** Notify the referral source that an examination was not practical, rely on the records of a psychologist who did examine the individual, and state their conclusions or recommendations to the same extent as after an examination
+- **B)** Notify the referral source of the efforts they made and the result, clarify the probable impact of their limited information on the reliability and validity of their opinions, and appropriately defer their conclusions or recommendations
+- **C)** Document the efforts they made and the result, seek the individual's consent where feasible to an opinion based on limited information, and appropriately defer their conclusions or recommendations
+- **D)** Notify the referral source of the efforts they made and the result, seek the individual's consent where feasible to an opinion based on limited information, and appropriately limit their conclusions or recommendations
 
 ### Q15. Which statement about sexual intimacies with former therapy clients/patients after the two-year interval under APA Ethics Code Standard 10.08(b) (adopted by Rule 510-4-.02) is accurate?
 
 - **A)** Psychologists may engage in them once the two-year interval has passed, and the relevant factors for showing no exploitation include the amount of time since therapy terminated, the circumstances of termination, and the client's/patient's current mental status
-- **B)** Psychologists may engage in them once the two-year interval has passed, and the burden of showing exploitation in light of the time since therapy terminated and the circumstances of termination then rests on the former client/patient or on the Board
+- **B)** Psychologists may engage in them once the two-year interval has passed, and the burden of showing exploitation then rests on the Board, in light of the amount of time since therapy terminated, the circumstances of termination, and the client's/patient's current mental status
 - **C)** Psychologists do not engage in them except in the most unusual circumstances, and the relevant factors for showing no exploitation include the amount of time since therapy terminated, the circumstances of termination, and the client's/patient's current mental status
-- **D)** Psychologists do not engage in them except in the most unusual circumstances, and the relevant factors for showing no exploitation are limited to the amount of time since therapy terminated and the written consent of the former client/patient to the relationship in question
+- **D)** Psychologists do not engage in them except in the most unusual circumstances, and the burden of showing exploitation then rests on the Board, in light of the amount of time since therapy terminated, the circumstances of termination, and the client's/patient's current mental status
 
 ### Q16. Under O.C.G.A. § 43-1-19(b), which provisions of the 'Georgia Administrative Procedure Act' are adopted and incorporated by reference into the Code section?
 
@@ -148,10 +148,10 @@
 
 ### Q17. Under O.C.G.A. § 30-5-4(d), does statutory or professional privilege prevent mandatory reporting of elder or disabled adult abuse?
 
-- **A)** No; abuse, neglect, or exploitation must be reported notwithstanding any privileged communication (including a clergy confession)
-- **B)** Yes; abuse, neglect, or exploitation learned of through a communication made privileged by law is exempt from reporting (as with clergy confession)
+- **A)** No; abuse, neglect, or exploitation must be reported notwithstanding any privileged communication (except spousal privilege)
+- **B)** Yes; abuse, neglect, or exploitation learned through a privileged communication is exempt from reporting (including psychotherapist privilege)
 - **C)** No; abuse, neglect, or exploitation must be reported notwithstanding any privileged communication (except clergy confession)
-- **D)** Yes; abuse, neglect, or exploitation is reportable despite privilege only once the person concerned has consented to the report in writing
+- **D)** Yes; abuse, neglect, or exploitation learned through a privileged communication is exempt from reporting (except where the adult is in imminent danger)
 
 ### Q18. When do Georgia psychology licenses expire?
 
@@ -162,9 +162,9 @@
 
 ### Q19. Under Board Rule 510-3-.02(a)7, what counts as work experience equivalent to the postdoctoral SWE for an endorsement applicant licensed for less than 10 years?
 
-- **A)** One year of full-time practice (at least 20 hours a week for 50 weeks a year) in an organized setting that provided supervision and collaboration, or licensure in another jurisdiction for at least five years
-- **B)** One year of full-time practice (at least 20 hours a week for 50 weeks a year) in an organized setting that provided supervision and collaboration, or licensure in another jurisdiction for at least two years
-- **C)** Three years of full-time practice (at least 30 hours a week for 50 weeks a year) in an organized setting that provided supervision and collaboration, or licensure in another jurisdiction for at least three years
+- **A)** Two years of full-time practice (at least 40 hours per week for 50 weeks per year) in an organized setting where supervision and collaboration were provided, or licensure in another jurisdiction for at least three years
+- **B)** Three years of full-time practice (at least 40 hours per week for 50 weeks per year) in an organized setting where supervision and collaboration were provided, or licensure in another jurisdiction for at least four years
+- **C)** Two years of full-time practice (at least 30 hours per week for 50 weeks per year) in an organized setting where supervision and collaboration were provided, or licensure in another jurisdiction for at least three years
 - **D)** Three years of full-time practice (at least 30 hours per week for 50 weeks per year) in an organized setting where supervision and collaboration were provided, or licensure in another jurisdiction for at least five years
 
 ### Q20. Under O.C.G.A. § 16-6-5.1(d), is client consent an admissible defense to criminal prosecution for improper sexual contact by a psychotherapist?
@@ -176,24 +176,24 @@
 
 ### Q21. Under APA Ethics Code Standard 8.08, Debriefing (adopted by Rule 510-4-.02), what must psychologists provide to research participants?
 
-- **A)** An opportunity to obtain appropriate information about the nature of the research once the results have been published, with no duty to correct misconceptions
-- **B)** A written summary of the results and conclusions of the research within 30 days after the study ends, with a copy of the participant's own data on request
+- **A)** An opportunity after publication to obtain appropriate information about the nature, results, and conclusions of the research, with a written summary of the findings sent to each participant
+- **B)** A prompt opportunity to obtain appropriate information about the nature and purpose of the research, with a written summary of the findings sent to each participant
 - **C)** A prompt opportunity to obtain appropriate information about the nature, results, and conclusions of the research, with reasonable steps to correct misconceptions
-- **D)** A prompt opportunity to obtain appropriate information about the nature of the research, but not its results or conclusions, with a referral for counseling services
+- **D)** An opportunity after publication to obtain appropriate information about the nature and purpose of the research, with reasonable steps to correct misconceptions
 
 ### Q22. Who must report suspected abuse/neglect/exploitation of a disabled adult or elder person?
 
 - **A)** Mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, clergy, employees of agencies providing health related services to elder persons or disabled adults, and (for suspected exploitation) employees of financial institutions or investment companies; any other person may report
-- **B)** Mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, clergy, and (for suspected abuse, neglect, or exploitation alike) employees of financial institutions or investment companies, including while they act as a fiduciary; every other person must also report
-- **C)** Physicians, nurses, and adult protective services personnel, but not mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, or clergy; employees of financial institutions or investment companies, like other persons, may report suspected exploitation
-- **D)** Mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, and employees of agencies providing health related services to elder persons or disabled adults, but not clergy or employees of financial institutions or investment companies; persons outside these categories are not permitted to report
+- **B)** Mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, clergy, employees of agencies providing health related services to elder persons or disabled adults, and (for all such conduct) employees of financial institutions or investment companies; any other person must report
+- **C)** Mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, attorneys, employees of agencies providing health related services to elder persons or disabled adults, and (for all such conduct) employees of financial institutions or investment companies; any other person must report
+- **D)** Mandated child abuse reporters, physical and occupational therapists, day-care personnel, coroners and medical examiners, EMS personnel, attorneys, employees of agencies providing health related services to elder persons or disabled adults, and (for suspected exploitation) employees of financial institutions or investment companies; any other person must report
 
 ### Q23. Under Rule 510-5-.07, what are psychologists encouraged to ensure is preserved when psychological tests and assessment procedures are administered via telepsychology?
 
-- **A)** Security of the test's materials through the presence of an on-site proctor who has been approved by the test publisher
+- **A)** Comfort of the examinee with the technology and the accommodations specified in the referral request
 - **B)** Integrity of the test's psychometric properties and the administration conditions specified in the test manual
-- **C)** Equivalence of the examinee's remote scores with scores obtained at a prior in-person administration of the same test
-- **D)** A complete audio and video recording of the administration, retained together with the test protocols in the client record
+- **C)** Privacy of the examinee's remote setting and the confidentiality conditions specified in the consent form
+- **D)** Continuity of the audio and video connection and the technical conditions specified by the telehealth platform vendor
 
 ### Q24. Under Board Rule 510-5-.01(2), when do the Code of Ethics and Supplemental Code of Conduct govern a psychologist, and what does a violation of them constitute?
 
@@ -211,17 +211,17 @@
 
 ### Q26. Under APA Ethics Code Standard 2.01(c) and (e) (adopted by Rule 510-4-.02), what do psychologists do about work that is new to them or that lies in an emerging area?
 
-- **A)** Undertake relevant education, training, supervised experience, consultation, or study for what is new to them; in emerging areas without recognized training standards, defer the work until such standards have been established
-- **B)** Obtain the approval of the Board before providing services involving populations or techniques new to them; in emerging areas without recognized training standards, take reasonable steps to ensure competence and protect others from harm
-- **C)** Obtain the approval of the Board before providing services involving populations or techniques new to them; in emerging areas without recognized training standards, apply the recognized training standards of the most closely related established area
+- **A)** Undertake relevant education, training, supervised experience, consultation, or study for what is new to them; in emerging areas without recognized training standards, take reasonable steps to follow the training standards of the most closely related area
+- **B)** Obtain a specialty credential or certification in the area concerned for what is new to them; in emerging areas without recognized training standards, take reasonable steps to ensure competence and protect others from harm
+- **C)** Obtain a specialty credential or certification in the area concerned for what is new to them; in emerging areas without recognized training standards, take reasonable steps to follow the training standards of the most closely related area
 - **D)** Undertake relevant education, training, supervised experience, consultation, or study for what is new to them; in emerging areas without recognized training standards, take reasonable steps to ensure competence and protect others from harm
 
 ### Q27. Under Board Rule 510-10-.03, are educational, vocational, and academic achievement tests considered exclusively within the domain of psychology?
 
-- **A)** Yes; while other professionals may administer these tests, interpreting them is within the domain of the profession of psychology alone
-- **B)** Yes; these tests are entirely within the domain of psychology, and administering them requires licensure as a psychologist
+- **A)** Yes; because these tests measure mental abilities, they fall within the definition of psychological testing in the rule
+- **B)** Yes; while other professionals administer these tests, interpreting them falls within the domain of the profession of psychology
 - **C)** No; while psychologists administer these tests, they are not entirely within the domain of the profession of psychology alone
-- **D)** No; these tests are outside the domain of the profession of psychology, and psychologists do not administer or interpret them
+- **D)** No; while psychologists may interpret these tests, administering them falls within the domain of the profession of education
 
 ### Q28. Which statement about the biennial continuing education requirement in Board Rule 510-8-.01(1) is accurate?
 
@@ -232,10 +232,10 @@
 
 ### Q29. Under Board Rule 510-5-.08, must a forensic psychologist conduct a personal examination before testifying regarding an individual's psychological characteristics?
 
-- **A)** Yes; a personal examination must be conducted, and where it is not feasible despite reasonable efforts the psychologist must decline to testify
-- **B)** No; a personal examination is required for written forensic reports, while oral testimony may rest on a review of records and collateral interviews
+- **A)** Yes; a personal examination must be conducted unless the parties stipulate otherwise, in which case conclusions rest on the records
+- **B)** No; a personal examination must be conducted for custody evaluations, while other testimony may rest on records and collateral interviews
 - **C)** Yes; a personal examination must be conducted unless not feasible despite reasonable efforts, in which case conclusions must be limited
-- **D)** No; a review of records is sufficient for testimony on psychological characteristics, provided the court has approved that method in advance
+- **D)** No; a personal examination may be replaced by a review of records at the psychologist's discretion, in which case conclusions must be limited
 
 ### Q30. Under O.C.G.A. § 43-39-16, on what basis are the confidential relations and communications between a licensed psychologist and client placed, and what does the article provide about their disclosure?
 
@@ -261,23 +261,23 @@
 ### Q33. Under Board Rule 510-5-.02(1)(c), when a minor or legally incompetent adult has a legal guardian, who is the client?
 
 - **A)** The legal guardian is the client for decision-making purposes, except that the individual receiving services is the client for issues directly affecting his or her physical or emotional safety and for issues reserved to the individual and agreed to by the guardian beforehand
-- **B)** The individual receiving services is the client for decision-making purposes, except that the legal guardian is the client for issues directly affecting the individual's own physical or emotional safety and for those issues reserved to the guardian and agreed to by the individual beforehand
-- **C)** The legal guardian is the client for decision-making purposes, except that the court that appointed the legal guardian is the client for issues directly affecting the individual's own physical or emotional safety and for those issues reserved to the court in the court's order of guardianship
-- **D)** The legal guardian and the individual receiving services are jointly the client for decision-making purposes, except that the legal guardian alone is the client for issues of payment for the services and for those issues that the individual is not able to understand even with assistance
+- **B)** The legal guardian is the client for decision-making purposes, except that the individual receiving services is the client for issues directly affecting his or her course of treatment and for issues that the psychologist judges the individual mature enough to decide alone
+- **C)** The individual receiving services is the client for decision-making purposes, except that the legal guardian is the client for issues of consent, payment, and release of records and for issues that the psychologist judges the individual not mature enough to decide alone
+- **D)** The individual receiving services is the client for decision-making purposes, except that the legal guardian is the client for issues directly affecting the individual's physical or emotional safety and for issues reserved to the guardian and agreed to by the individual beforehand
 
 ### Q34. Under Board Rule 510-5-.07, must telepsychology practitioners obtain and document informed consent in writing?
 
-- **A)** No; psychologists must document written informed consent for in-person services, while telepsychology consent may be verbal
-- **B)** Yes; psychologists must obtain written informed consent, on a form approved by the Board, before each telepsychology session
-- **C)** No; psychologists may rely on verbal informed consent, provided it is acknowledged on the recording of the initial session
+- **A)** No; psychologists must obtain and document informed consent in the manner used for in-person services, which may be verbal
+- **B)** Yes; psychologists must obtain and document written informed consent in the general form used for in-person psychological services
+- **C)** No; psychologists must obtain and document informed consent addressing unique telepsychology concerns in either verbal or written form
 - **D)** Yes; psychologists must obtain and document written informed consent specifically addressing unique telepsychology concerns
 
 ### Q35. Under APA Ethics Code Standard 5.03 (adopted by Rule 510-4-.02), to what extent must psychologists responsible for announcements, catalogs, brochures, or advertisements describing workshops or other non-degree-granting educational programs ensure that the descriptions are accurate?
 
-- **A)** Where they personally wrote the description
+- **A)** To the degree to which they present the program
 - **B)** To the degree to which they exercise control
-- **C)** In full, whether or not they had any control
-- **D)** To the extent the program sponsor asks them to
+- **C)** To the degree to which they are compensated
+- **D)** To the degree to which participants rely on them
 
 ### Q36. Which statement about the persons covered by the employee or agent offenses in O.C.G.A. § 16-6-5.1 is accurate?
 
@@ -302,24 +302,24 @@
 
 ### Q39. Which statement about terminating therapy under APA Ethics Code Standard 10.10(b) and (c) (adopted by Rule 510-4-.02) is accurate?
 
-- **A)** Psychologists may terminate when threatened or otherwise endangered by the client/patient or another person with whom the client/patient has a relationship, and before termination they provide pretermination counseling but they do not suggest any alternative service providers, which the client/patient is then left to find independently
-- **B)** Psychologists may terminate when threatened or otherwise endangered by the client/patient but not by another person with whom the client/patient has a relationship, and before termination they obtain the agreement of the third-party payer and provide pretermination counseling unless this is precluded by the actions of the client/patient
+- **A)** Psychologists may terminate when threatened or otherwise endangered by the client/patient or another person with whom the client/patient has a relationship, and before termination they obtain a consultation and arrange a transfer to an alternative provider unless precluded by the actions of clients/patients or third-party payers
+- **B)** Psychologists terminate when threatened or otherwise endangered by the client/patient or another person with whom the client/patient has a relationship, and before termination they obtain a consultation and arrange a transfer to an alternative provider unless precluded by the actions of clients/patients or third-party payers
 - **C)** Psychologists may terminate when threatened or otherwise endangered by the client/patient or another person with whom the client/patient has a relationship, and before termination they provide pretermination counseling and suggest alternative providers unless precluded by the actions of clients/patients or third-party payers
-- **D)** Psychologists may terminate when threatened or otherwise endangered by the client/patient but not by another person with whom the client/patient has a relationship, and before termination they provide pretermination counseling and suggest alternative providers unless this is precluded by the actions of clients/patients or third-party payers
+- **D)** Psychologists terminate when threatened or otherwise endangered by the client/patient or another person with whom the client/patient has a relationship, and before termination they provide pretermination counseling and suggest alternative providers unless precluded by the actions of clients/patients or third-party payers
 
 ### Q40. Which statement about obtaining informed consent under APA Ethics Code Standard 3.10(a) and (b) (adopted by Rule 510-4-.02) is accurate?
 
-- **A)** Consent is obtained in language reasonably understandable to the person for services provided in person but not for those that are provided via electronic transmission; where the law does not permit or require consent by a legally authorized person, psychologists take reasonable steps to protect the individual's rights and welfare
+- **A)** Consent is obtained in language reasonably understandable to the person unless acting without consent is mandated by law or governmental regulation; where the law does not permit or require consent by a legally authorized person, psychologists take reasonable steps to obtain the consent of a family member
 - **B)** Consent is obtained in language reasonably understandable to the person unless acting without consent is mandated by law or governmental regulation; where the law does not permit or require consent by a legally authorized person, psychologists take reasonable steps to protect the individual's rights and welfare
-- **C)** Consent is obtained in language reasonably understandable to the person unless acting without consent is mandated by law or governmental regulation; where the law does not permit or require consent by a legally authorized person, psychologists decline to provide the service until a court has appointed a guardian for the individual
-- **D)** Consent is obtained in language reasonably understandable to the person for services provided in person but not for those that are provided via electronic transmission; where the law does not permit or require consent by a legally authorized person, psychologists instead obtain consent from the individual's nearest adult relative
+- **C)** Consent is obtained in language reasonably understandable to the person unless the psychologist reasonably judges that seeking consent is clinically contraindicated; where the law does not permit or require consent by a legally authorized person, psychologists take reasonable steps to protect the individual's rights and welfare
+- **D)** Consent is obtained in language reasonably understandable to the person unless the psychologist reasonably judges that seeking consent is clinically contraindicated; where the law does not permit or require consent by a legally authorized person, psychologists take reasonable steps to obtain the consent of a family member
 
 ### Q41. Which statement about cooperating with ethics committees under APA Ethics Code Standard 1.06 (adopted by Rule 510-4-.02) is accurate?
 
-- **A)** Psychologists cooperate in ethics investigations of the APA or any state psychological association, member or not, and failure to cooperate is weighed in the adjudication of the complaint without being an ethics violation in itself
+- **A)** Psychologists cooperate in ethics investigations of the APA or the state psychological association where they practice, and a request to defer adjudication pending the outcome of litigation relieves them of the duty to cooperate until it ends
 - **B)** Psychologists cooperate in ethics investigations of the APA or any affiliated state psychological association to which they belong, and a request to defer adjudication pending the outcome of litigation does not alone constitute noncooperation
-- **C)** Psychologists cooperate in ethics investigations of the APA or any affiliated state psychological association to which they belong, and a request to defer adjudication pending the outcome of litigation is itself noncooperation
-- **D)** Psychologists cooperate in ethics investigations of the APA or any state psychological association, member or not, and a request to defer adjudication pending the outcome of litigation does not alone constitute noncooperation
+- **C)** Psychologists cooperate in ethics investigations of the APA or any affiliated state psychological association to which they belong, and a request to defer adjudication pending the outcome of litigation relieves them of the duty to cooperate until it ends
+- **D)** Psychologists cooperate in ethics investigations of the APA or the state psychological association where they practice, and a request to defer adjudication pending the outcome of litigation does not alone constitute noncooperation
 
 ### Q42. Who must make the diagnosis when clinical services are rendered by a supervisee?
 
@@ -337,17 +337,17 @@
 
 ### Q44. What is 'telepsychology' in Georgia rules?
 
-- **A)** Provision of continuing education using telecommunication technologies
-- **B)** Provision of psychological services to clients located in another state
+- **A)** Provision of psychological supervision using telecommunication technologies
+- **B)** Provision of psychological services using interactive videoconferencing
 - **C)** Provision of psychological services using telecommunication technologies
-- **D)** Provision of psychological services by live video, but not by telephone or e-mail
+- **D)** Provision of psychological supervision using interactive videoconferencing
 
 ### Q45. Under APA Ethics Code Standard 10.02(b) (adopted by Rule 510-4-.02), what do psychologists do if it becomes apparent that they may be called on to perform potentially conflicting roles, such as family therapist and then witness for one party in divorce proceedings?
 
-- **A)** Ask the court to select the role to be performed, and continue in both until it rules
+- **A)** Take reasonable steps to notify the court of the conflict, and follow its direction on the roles
 - **B)** Take reasonable steps to clarify and modify, or withdraw from, roles appropriately
-- **C)** Withdraw from both roles promptly, without first trying to clarify or modify them
-- **D)** Carry on in both roles, provided each family member is told of the conflict in writing
+- **C)** Take reasonable steps to keep the roles separate, and document each appropriately
+- **D)** Take reasonable steps to obtain each party's consent, and continue in both roles appropriately
 
 ### Q46. Under Board Rule 510-5-.06(3)(a)6 (delegation in employment settings), who may select and interpret psychological tests, and who must sign a written report?
 
@@ -365,24 +365,24 @@
 
 ### Q48. Under O.C.G.A. § 24-5-501(a)(8), are communications among mental health professionals about a shared patient's privileged communications themselves excluded from evidence?
 
-- **A)** No; communications among the listed professionals regarding that patient's otherwise privileged communications are admissible unless the patient has filed a written claim of privilege as to each one
+- **A)** No; communications between or among the listed mental health professionals, regarding that patient's otherwise privileged communications, are admissible when the court finds them relevant to the patient's condition
 - **B)** Yes; communications between or among the listed mental health professionals who are rendering or have rendered psychotherapy to the patient, regarding that patient's otherwise privileged communications, are excluded
-- **C)** Yes; communications among the listed professionals who are currently rendering psychotherapy to the patient are excluded, but those of professionals who rendered it in the past are not
-- **D)** No; communications among the listed professionals who are rendering or have rendered psychotherapy to the patient are admissible, the privilege being lost once one is repeated to another professional
+- **C)** Yes; communications between any of the listed mental health professionals and the patient's attending physician or family members, regarding that patient's otherwise privileged communications, are excluded
+- **D)** No; communications between or among the listed mental health professionals who are rendering or have rendered psychotherapy to the patient are admissible once the patient's privileged communications have been shared among those professionals
 
 ### Q49. Under Board Rule 510-5-.03(1), what must psychologists do when they are developing competency in a service or technique that is either new to the psychologist or new to the profession?
 
-- **A)** Complete an initial course of education and training in the new area, after which consultation with other psychologists or relevant professionals is optional
+- **A)** Engage in appropriate self-study of the literature in the new area and seek and obtain consultation when a client/patient requests a second opinion
 - **B)** Engage in ongoing consultation with other psychologists or relevant professionals and seek and obtain appropriate education and training in the new area
-- **C)** Refrain from offering the new service or technique until a specialty board recognized by the Board has certified their education and training in the new area
-- **D)** Obtain the Board's written approval before offering the new service or technique and file with the Board a plan for their education and training in the new area
+- **C)** Engage in periodic peer review of a sample of their cases in the new area and seek and obtain a specialty credential before practicing independently
+- **D)** Engage in ongoing supervision by a licensed psychologist with competence in the new area and report the education and training obtained in the new area at renewal
 
 ### Q50. Under APA Ethics Code Standard 8.13 (Rule 510-4-.02), what is the ethical rule regarding duplicate publication of research data?
 
-- **A)** Psychologists may publish previously published data as original data once the first journal consents to it
+- **A)** Psychologists do not publish previously published data as original data without coauthors' consent
 - **B)** Psychologists do not publish previously published data as original data without proper acknowledgment
-- **C)** Psychologists may publish previously published data as original data after two years without acknowledgment
-- **D)** Psychologists do not republish any previously published data, whether or not there is proper acknowledgment
+- **C)** Psychologists do not publish previously published data as original data without a new statistical analysis
+- **D)** Psychologists do not publish previously published data a second time without the first journal's approval
 
 ---
 
