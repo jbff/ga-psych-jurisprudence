@@ -87,5 +87,5 @@
 | **EPPP Remediation: After 3 Attempts** | **3 semester hours** or **15 CE hours** before each of the fourth, fifth and sixth attempts. | Rule 510-2-.01 |
 | **EPPP Remediation: After 6 Attempts** | **9 semester hours** or **45 CE hours** before each retake starting with the seventh attempt. | Rule 510-2-.01 |
 | **Board Composition** | **6 members**: five licensed psychologists and one consumer member, appointed by the Governor. | O.C.G.A. § 43-39-3(a) |
-| **Passing Scores** | Jurisprudence exam: **38 out of 50** (PSI bulletin; the Board sets the passing score). EPPP: the standard passing score set by ASPPB. | Rule 510-2-.01; PSI Bulletin |
+| **Passing Scores** | Jurisprudence exam: the Board sets the passing score. EPPP: the standard passing score set by ASPPB. | Rule 510-2-.01 |
 | **Board Fines** | Not to exceed **$500** for each violation. | O.C.G.A. § 43-1-19(d)(7) |

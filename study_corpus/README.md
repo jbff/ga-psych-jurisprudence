@@ -47,5 +47,5 @@ There is **zero duplication**: every piece of material exists in exactly a singl
    - Licensure and Regulations: 13 questions (26%)
    - Competence: 9 questions (18%)
    Together, these three domains account for **72% of the examination** (36 out of 50 questions).
-3. **Master Atomic Testable Facts**: Review the 1,432 tested facts in `../data/fact_inventory.json`.
-4. **Practice with Spaced Repetition**: Use the 766-card deck in `../anki/gamb_deck.tsv`, the practice exams in `../pdfs/` and `../docs/study_materials/`, or the zero-install web quizzer in `../web/index.html`.
+3. **Master Atomic Testable Facts**: Review the 1,423 tested facts in `../data/fact_inventory.json`.
+4. **Practice with Spaced Repetition**: Use the 835-card deck in `../anki/gamb_deck.tsv`, the practice exams in `../pdfs/` and `../docs/study_materials/`, or the zero-install web quizzer in `../web/index.html`.

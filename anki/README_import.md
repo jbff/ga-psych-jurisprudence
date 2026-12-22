@@ -11,16 +11,15 @@
 1. Open Anki 2.1 and choose **File > Import**.
 2. Select `gamb_deck.tsv` and set **Note type** to **Basic**.
 3. Ensure fields map to `front`, `back`, and `tags`; choose an existing deck named **GA Jurisprudence GAMB** (or create it).
-4. Deck contains **766 cards**, one per question in the pool, drawn from the Georgia jurisprudence corpus held in `sources/` (56 O.C.G.A. sections and the 10 Department 510 rule chapters) and from the PSI bulletin, which is referenced but not held.
-5. Ten cards tagged `exam-logistics` cover exam-day facts from the PSI bulletin (number of questions, time, passing score, fee, identification). They are study-only and are never drawn into simulated exams; suspend that tag if you do not want them. All other cards test statute or rule content.
-   Every card also carries a tier tag: `tier1` (core rule), `tier2` (supporting number, deadline, condition or exception) or `tier3` (micro-detail: governance, procedure, bare definitions). Simulated exams draw mostly tier 1 and tier 2 items; the cards cover everything. To study the essentials first, filter on `tag:tier1`, then `tag:tier2`.
+4. Deck contains **835 cards**, one per question in the pool, drawn from the Georgia jurisprudence corpus held in `sources/` (56 O.C.G.A. sections and the 10 Department 510 rule chapters) plus an excerpt of O.C.G.A. § 19-9-3. Every card tests statute or rule content; the former exam-logistics cards about the test itself have been removed.
+5. Every card carries a tier tag: `tier1` (core rule), `tier2` (supporting number, deadline, condition or exception) or `tier3` (micro-detail: governance, procedure, bare definitions). Simulated exams draw mostly tier 1 and tier 2 items; the cards cover everything. To study the essentials first, filter on `tag:tier1`, then `tag:tier2`.
 6. Tagged by the official 6 exam outline domains:
-   - `licensure` (432 cards)
-   - `competence` (118 cards)
-   - `prof-relationships` (109 cards)
-   - `assessment` (43 cards)
-   - `privacy` (36 cards)
-   - `recordkeeping` (28 cards)
-7. Study schedule: at ~30 new cards/day the new-card introductions take about 26 days; starting with the tier 1 and tier 2 cards (522 cards) takes about 18.
+   - `licensure` (475 cards)
+   - `competence` (138 cards)
+   - `prof-relationships` (111 cards)
+   - `assessment` (45 cards)
+   - `privacy` (37 cards)
+   - `recordkeeping` (29 cards)
+7. Study schedule: at ~30 new cards/day the new-card introductions take about 28 days; starting with the tier 1 and tier 2 cards (554 cards) takes about 19.
 8. Cards 1–535 mostly hold one fact each. Cards from 536 on, and a few lower-numbered ones that took over the number of a removed duplicate, are combined cards: one provision with its several particulars, so that small details are learned with the rule they belong to. Every card ends with an exact legal citation such as `(OCGA 43-39-7)` or `(Rule 510-5-.04)`.
 9. Tags on each card: the domain, the source family (for example `rules-510-5`, `43-39`, `19-7-5`), the tier, and one `fact:<id>` per fact the card carries, linking the card to `data/fact_inventory.json`. Card *n* is the card for question *n* in the pool.

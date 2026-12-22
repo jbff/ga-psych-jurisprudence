@@ -50,9 +50,9 @@ No version number, tag or release has been assigned yet.
 
 ### Consolidation
 
-The 1,336-item pool had grown by writing one question for every fact in the held text, which put 228 Compact items and hundreds of single-detail items on equal footing with the core rules. It is replaced by a 766-item pool that covers the same facts.
+The 1,336-item pool had grown by writing one question for every fact in the held text, which put 228 Compact items and hundreds of single-detail items on equal footing with the core rules. It was first replaced by a 766-item pool covering the same facts, then refined to the present 835 items (see "After consolidation" below).
 
-- Every item has a `tier` (1 core rule, 2 supporting rule, 3 single detail) and an outline `topic`. Counts: tier 1 182, tier 2 340, tier 3 244.
+- Every item has a `tier` (1 core rule, 2 supporting rule, 3 single detail) and an outline `topic`. Counts in the present pool: tier 1 193, tier 2 360, tier 3 282.
 - The 801 items added after Q535 were folded into 290 items that each test several related particulars; no fact was dropped. Compact (§ 43-39-22) items went from 228 to 56.
 - 59 near-duplicates, each confirmed by a second reader, were merged into the item that already tested the point.
 - Q1–Q535 keep their numbers where the item survives. The numbers of the merged duplicates below 536 were reused for combined items, so about 59 low numbers now carry different content. `data/consolidation_id_map.json` maps every former number (1–1336) to its present one.
@@ -61,11 +61,22 @@ The 1,336-item pool had grown by writing one question for every fact in the held
 - Drill mode and `gamb-exam study --tier` can select core rules, supporting rules or all details.
 - Independent answer-key check without the key: fresh readers answered all 825 pre-merge items from the source alone and matched the key on all 815 that have a held source; 41 items had wording corrected in the explanation or card.
 - Wrong options were rewritten on 704 items, because most answers could be picked without knowing the law (the keyed option was the longest on 54–79% of items; wrong options used absolutes or were implausible). Keys, stems and explanations were not changed. A further reader then judged every option of every item against the source.
-- Not added, because the text is not held: O.C.G.A. § 19-9-3 (referred to by Rule 510-5-.08(6); the official site required a bot check) and the Board fee schedule (the Secretary of State site refused automated access). Sentencing provisions of Title 17 (§§ 17-10-6.1, 17-10-6.2, 17-10-7) are deliberately out of scope: they govern criminal sentencing, not the practice of psychology.
+- Not added, because the text is not held: the Board fee schedule (the Secretary of State's fee search is behind a bot check). Sentencing provisions of Title 17 (§§ 17-10-6.1, 17-10-6.2, 17-10-7) are deliberately out of scope: they govern sentencing procedure, not the practice of psychology.
+
+### After consolidation
+
+- Removed the ten exam-logistics questions and cards (number of questions, time, pass mark, fee, rescheduling, test-centre rules, identification, open or closed book). They came from the PSI bulletin, not from the Code or the Board rules, and are about the test itself. No item cites the bulletin any more; the `exam-logistics` tag is gone; the cheat sheet no longer gives the pass mark. The exam format remains in the README as a note and as the basis for the generator's quotas and timer. The id map lists the removed numbers under `removed`. (Supersedes ANS-005 and the study-only handling under CAT-004.)
+- Split 65 items that each carried more than four facts into 144 items by sub-topic; no item now carries more than four facts and every fact stays linked. The id map lists the parts under `split`.
+- Reworded or repaired 53 items whose question gave the answer away or whose options were open to challenge, from the source text.
+- Added an excerpt of O.C.G.A. § 19-9-3 (lead-in to (a)(3), (a)(3)(O) and (a)(7)), copied from the official Code on 2026-12-22, and one item on the immunity of a court-appointed custody evaluator (referred to by Rule 510-5-.08(6)).
+- Balanced answer lengths: the keyed option is now the single longest on 21% of items and the single shortest on 22% (chance is 25% each), in every domain between 16% and 25%.
+- Merged one exact duplicate (records needed for emergency treatment, APA 6.03).
+- A fresh reader then judged every option of all 314 changed items against the source with the key hidden: 313 had exactly one true option; one (§ 16-13-111) had a second true option, which was replaced, and seven wordings were brought back to the source's terms. A giveaway test on the 191 new questions led to new wrong options on 72; their re-read found two more options that could be defended (APA 7.07, Compact Art. X(D)), both replaced.
+- Pool: 835 questions and cards; by domain 475 licensure, 138 competence, 111 professional relationships, 45 assessment, 37 privacy, 29 record keeping. In 3,000 simulated exams the average exam has 30.6 tier 1, 17.2 tier 2 and 2.2 tier 3 items, at most one Compact item (in 69% of exams) and at most three items from one section or rule.
 
 ### Fact inventory
 
-- Rebuilt `data/fact_inventory.json`: 1,432 facts, one per tested point (a question may test several), each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
+- Rebuilt `data/fact_inventory.json`: 1,423 facts, one per tested point (a question may test several), each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
 - Validation now fails if a fact links to a question or card that cites a different provision, or if any question is unlinked. (COV-003)
 
 ### Categories
@@ -73,10 +84,10 @@ The 1,336-item pool had grown by writing one question for every fact in the held
 - Child-abuse and elder-abuse reporting items moved to Licensure and Regulations, as in the official outline. (CAT-001)
 - Supervision-requirement, delegation and employee/contractor items moved to Licensure and Regulations. (CAT-002)
 - Sex-offence statutes (§§ 16-6-3, 16-6-4, 16-6-5) grouped with § 16-6-5.1 under Professional Relationships. (CAT-003)
-- The ten PSI exam-logistics items are tagged `exam-logistics`: kept for study, never drawn into simulated exams or printed forms. (CAT-004)
+- The ten PSI exam-logistics items were first tagged study-only and have since been removed from the pool (see "After consolidation"). (CAT-004)
 - The `study-only-compact` tag is gone. Compact items are limited in exams by the sampling rule instead (see "Consolidation").
 - Six scattered items moved; every `subtopic` now names the item's source family. (CAT-005)
-- Items per domain: Professional Relationships 109, Licensure 432, Competence 118, Assessment 43, Privacy 36, Recordkeeping 28. (CAT-006, partly)
+- Items per domain: Professional Relationships 111, Licensure 475, Competence 138, Assessment 45, Privacy 37, Recordkeeping 29. (CAT-006, partly)
 
 ### Generators and practice forms
 
@@ -100,4 +111,4 @@ The 1,336-item pool had grown by writing one question for every fact in the held
 ### Tests
 
 - Added regression tests that tie corrected answers to wording in the source files, and checks that every cited statute section is held and that no question cites a repealed section. (MISC-006)
-- Added tests for non-overlapping forms, study-only items, target rounding, database update, fact linking, tiers, sampling caps and the id map. 147 tests.
+- Added tests for non-overlapping forms, absence of exam-logistics items, target rounding, database update, fact linking, tiers, sampling caps and the id map. 145 tests.
