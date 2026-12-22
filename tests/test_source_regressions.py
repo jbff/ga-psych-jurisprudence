@@ -42,8 +42,6 @@ CASES: list[tuple[int, list[str], str, list[str]]] = [
     (449, ["previously convicted", "21 years of age or older"], SAT + "16-6-3.md", ["21 years of age or older"]),
     (453, ["not less than 25 years", "probation for life"], SAT + "16-6-4.md", ["probation for life"]),
     (462, ["fingerprint record check"], CH39 + "43-39-8.md", ["fingerprint record check"]),
-    (463, ["50 questions", "five to ten"], PSI, ["38 out of 50", "experimental"]),
-    (465, ["38 correct out of 50"], PSI, ["38 out of 50"]),
     (499, ["18 years of age or older", "65 years of age or older"], SAT + "30-5-3.md",
      ["means a person 65 years of age or older who is not a resident"]),
     (510, ["five years", "three references"], RULES, ["510-3-.02"]),

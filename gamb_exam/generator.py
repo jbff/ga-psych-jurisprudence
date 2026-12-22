@@ -22,10 +22,10 @@ DOMAIN_QUOTAS: dict[str, int] = {
     "recordkeeping": 3,
 }
 
-# Subtopic tags that mark study-only items (exam-day logistics from the PSI
-# bulletin). They are not part of the official content outline, so they stay in
-# study mode and the flashcards but are never drawn into a simulated exam.
-NON_EXAM_SUBTOPICS: frozenset[str] = frozenset({"exam-logistics"})
+# Subtopic tags that mark study-only items: kept in study mode and the
+# flashcards but never drawn into a simulated exam. None at present (the
+# exam-logistics items about the test itself were removed from the pool).
+NON_EXAM_SUBTOPICS: frozenset[str] = frozenset()
 
 # --- Exam sampling rule -------------------------------------------------------
 # Every pool item carries a tier and an outline topic (see question_pool.json):

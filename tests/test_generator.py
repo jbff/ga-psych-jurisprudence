@@ -213,22 +213,16 @@ def test_domain_targets_round_up_to_at_least_70_percent():
     assert sum(targets.values()) >= PASSING_SCORE
 
 
-def test_exam_never_draws_study_only_items(tmp_path: Path):
-    """Exam-logistics items stay in the pool but are never drawn into a simulated exam."""
+def test_pool_has_no_exam_logistics_items(tmp_path: Path):
+    """Items about the test itself (PSI bulletin logistics) are not study content."""
     from gamb_exam.generator import NON_EXAM_SUBTOPICS
 
+    pool = _pool()
+    assert all(q["subtopic"] != "exam-logistics" for q in pool)
+    assert all("PSI" not in q["source_citation"] for q in pool)
     tmp_db = tmp_path / "logistics.db"
     seed_database(db_path=tmp_db)
-    conn = get_connection(tmp_db)
-    try:
-        tagged = conn.execute(
-            "SELECT count(*) FROM questions WHERE subtopic = 'exam-logistics'"
-        ).fetchone()[0]
-    finally:
-        conn.close()
-    assert tagged >= 1, "pool should contain study-only exam-logistics items"
-    assert NON_EXAM_SUBTOPICS == frozenset({"exam-logistics"})
-    for seed in range(40):
+    for seed in range(10):
         questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
         assert all(q["subtopic"] not in NON_EXAM_SUBTOPICS for q in questions)
 
@@ -323,7 +317,9 @@ def test_consolidation_id_map_covers_every_old_item():
     data = json.loads((root / "data" / "consolidation_id_map.json").read_text(encoding="utf-8"))
     ids = {q["id"] for q in _pool()}
     assert set(data["map"]) == {str(i) for i in range(1, 1337)}
-    assert set(data["map"].values()) <= ids
+    removed = set(data.get("removed", {}))
+    assert {v for k, v in data["map"].items() if k not in removed} <= ids
+    assert all(data["map"][k] is None for k in removed)
     for old, info in data["retired"].items():
         assert data["map"][old] == info["covered_by"]
 
