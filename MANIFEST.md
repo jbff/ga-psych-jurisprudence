@@ -36,6 +36,7 @@
 | OCGA 16-13-113 | sources/ocga_satellites/16-13-113.md | 111 | matches the official text |
 | OCGA 16-13-114 | sources/ocga_satellites/16-13-114.md | 119 | matches the official text |
 | OCGA 19-7-5 | sources/ocga_satellites/19-7-5.md | 3418 | corrected to the official text |
+| OCGA 19-9-3 (excerpt) | sources/ocga_satellites/19-9-3.md | — | excerpt: lead-in to (a)(3), (a)(3)(O) and (a)(7), copied from the official text on 2026-12-22 |
 | OCGA 24-5-501 | sources/ocga_satellites/24-5-501.md | 291 | corrected to the official text |
 | OCGA 24-9-21 | sources/ocga_satellites/24-9-21.md | 381 | REPEALED (recodified as § 24-5-501); kept for reference only |
 | OCGA 30-5-3 | sources/ocga_satellites/30-5-3.md | 885 | matches the official text |

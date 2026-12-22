@@ -4,7 +4,7 @@ The bulletin itself is not kept in this repository (copyright PSI Services LLC).
 Get the current copy from PSI:
 
 - Official page: https://test-takers.psiexams.com/gamb
-- Edition the exam-logistics questions were checked against: copyright 2023, marked "Updated 11/13/2023"
+- Edition last consulted (the project no longer carries questions or cards about the test itself; the exam format is used only for the generator's quotas and timing): copyright 2023, marked "Updated 11/13/2023"
 - Last checked against that edition: 2026-12-22
 
 ## What the project takes from the bulletin (in the project's own words)
