@@ -124,7 +124,7 @@
 - **Domain:** Professional Relationships
 - **Correct Option:** B
 - **Source Citation:** APA 7.07 / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 7.07 (Rule 510-4-.02) provides that psychologists do not engage in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom psychologists have or are likely to have evaluative authority.
+- **Explanation:** APA Ethics Code Standard 7.07 (Rule 510-4-.02) provides that psychologists do not engage in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom psychologists have or are likely to have evaluative authority. The standard is not drawn by university or hospital system, nor by research collaboration.
 
 ### Q20 (Pool Item #128)
 - **Domain:** Professional Relationships
@@ -154,7 +154,7 @@
 - **Domain:** Professional Relationships
 - **Correct Option:** B
 - **Source Citation:** APA 10.05 / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former clients/patients.
+- **Explanation:** APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception or condition; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former therapy clients/patients. Standard 10.06, on close relatives, guardians, or significant others of current clients/patients, states no interval.
 
 ### Q25 (Pool Item #143)
 - **Domain:** Professional Relationships
@@ -1528,7 +1528,7 @@
 - **Domain:** Licensure and Regulations
 - **Correct Option:** D
 - **Source Citation:** Rule 510-5-.02(11)
-- **Explanation:** Rule 510-5-.02(11) defines an independent contractor as an individual free from the direct supervision of the contracting person or entity, including the time, manner, and method of services, who generally receives a year end IRS 1099 form. Such an individual practices under the authority of their own license, and that independence is not consistent with a supervisory relationship.
+- **Explanation:** Rule 510-5-.02(11) states that an individual providing mental health services as an independent contractor practices under the authority of their own license and that an independent contractor generally receives a year-end IRS 1099 tax form.
 
 ### Q254 (Pool Item #337)
 - **Domain:** Licensure and Regulations
@@ -1936,7 +1936,7 @@
 - **Domain:** Licensure and Regulations
 - **Correct Option:** A
 - **Source Citation:** O.C.G.A. § 43-39-7(6)
-- **Explanation:** O.C.G.A. § 43-39-7(6) provides that nothing in the article shall be construed to prohibit any person from engaging in the lawful practice of medicine, nursing, professional counseling, social work, and marriage and family therapy, as provided for under other state law, provided that such person shall not use the title 'psychologist' nor imply that he or she is a psychologist.
+- **Explanation:** O.C.G.A. § 43-39-7(6) provides that nothing in the article shall be construed to prohibit any person from engaging in the lawful practice of medicine, nursing, professional counseling, social work, and marriage and family therapy, as provided for under other state law, provided that such person shall not use the title 'psychologist' nor imply that he or she is a psychologist. The no-fees proviso belongs to paragraphs (1) and (2), direct supervision by a licensed psychologist to paragraph (7), and the 30-day limit to paragraph (8).
 
 ### Q322 (Pool Item #439)
 - **Domain:** Licensure and Regulations
@@ -2812,7 +2812,7 @@
 - **Domain:** Licensure and Regulations
 - **Correct Option:** D
 - **Source Citation:** O.C.G.A. § 19-7-5(f)
-- **Explanation:** O.C.G.A. § 19-7-5(f) grants immunity from any civil or criminal liability to those participating in the making of a report or causing a report to be made, and extends it to individuals who otherwise provide information or assistance, including, but not limited to, medical evaluations or consultations, in connection with a report, and to participation in any judicial proceeding or any other proceeding resulting therefrom, provided the participation is made in good faith. It adds that any person making a report, whether required by the Code section or not, shall be immune from liability as provided in the subsection.
+- **Explanation:** O.C.G.A. § 19-7-5(f) provides that those participating in the making of a report or causing a report to be made, individuals who otherwise provide information or assistance in connection with a report, and those participating in any judicial proceeding or any other proceeding resulting therefrom shall in so doing be immune from any civil or criminal liability that might otherwise be incurred or imposed, provided that such participation is made in good faith. It adds that any person making a report, whether required by the Code section or not, shall be immune from liability as provided in the subsection. The subsection does not make immunity depend on the report being confirmed.
 
 ### Q468 (Pool Item #656)
 - **Domain:** Licensure and Regulations
@@ -3268,7 +3268,7 @@
 - **Domain:** Licensure and Regulations
 - **Correct Option:** A
 - **Source Citation:** O.C.G.A. § 30-5-3(2), (11), (15)
-- **Explanation:** Under § 30-5-3(2) a 'caretaker' is a person who has the responsibility for the care of a disabled adult or elder person as a result of family relationship, contract, voluntary assumption of that responsibility, or by operation of law. Under (15) 'protective services' are services necessary to protect a disabled adult or elder person from abuse, neglect, or exploitation, including evaluation of the need for services and mobilization of essential services; under (11) an 'investment company' is an individual or organized group of persons engaged or proposing to engage in effecting transactions in securities or issuing securities, or in the business of advising others about securities or issuing securities analysis for compensation.
+- **Explanation:** Under § 30-5-3(2) a 'caretaker' is a person who has the responsibility for the care of a disabled adult or elder person as a result of family relationship, contract, voluntary assumption of that responsibility, or by operation of law; under (5) and (6) a disabled adult or elder person is a person who is not a resident of a long-term care facility. Under (15) 'protective services' are services necessary to protect a disabled adult or elder person from abuse, neglect, or exploitation, including evaluation of the need for services and mobilization of essential services, and under (7) essential services do not include taking a person into physical custody without that person's consent. Under (11) an 'investment company' is an individual or organized group of persons engaged or proposing to engage in effecting transactions in securities or issuing securities, or in the business of advising others about securities or issuing securities analysis for compensation.
 
 ### Q544 (Pool Item #789)
 - **Domain:** Licensure and Regulations
@@ -3280,7 +3280,7 @@
 - **Domain:** Licensure and Regulations
 - **Correct Option:** C
 - **Source Citation:** O.C.G.A. § 43-39-1(7)
-- **Explanation:** (7): the practice of psychology includes, but is not limited to, engaging in neuropsychology; engaging in psychotherapy; and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and personality characteristics, for such purposes as psychological classification or evaluation, or for educational or vocational placement, or for such purposes as psychological counseling, guidance, or readjustment.
+- **Explanation:** (7): the practice of psychology includes, but is not limited to, engaging in neuropsychology; engaging in psychotherapy; and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and personality characteristics, for such purposes as psychological classification or evaluation, or for educational or vocational placement, or for such purposes as psychological counseling, guidance, or readjustment. The paragraph names no physical capacities, and it states that nothing in it shall be construed as permitting the administration or prescription of drugs.
 
 ### Q546 (Pool Item #791)
 - **Domain:** Licensure and Regulations
@@ -3430,7 +3430,7 @@
 - **Domain:** Licensure and Regulations
 - **Correct Option:** D
 - **Source Citation:** O.C.G.A. § 43-39-22, Art. X(D)(6), (11)-(12)
-- **Explanation:** Art. X(D)(6): the Commission may accept appropriate donations and grants of money, equipment, supplies, materials and services, and receive, utilize, and dispose of them, provided it strives at all times to avoid any appearance of impropriety or conflict of interest. Art. X(D)(11): it may appoint committees, including advisory committees comprised of members, State regulators, State legislators or their representatives, consumer representatives, and other interested persons designated in the Compact and the Bylaws. Art. X(D)(12): it may provide and receive information from, and cooperate with, law enforcement agencies.
+- **Explanation:** Art. X(D)(6): the Commission may accept appropriate donations and grants of money, equipment, supplies, materials and services, and receive, utilize, and dispose of them, provided it strives at all times to avoid any appearance of impropriety or conflict of interest; no legislative approval is stated. Art. X(D)(11): the Commission itself may appoint committees, including advisory committees comprised of members, State regulators, State legislators or their representatives, consumer representatives, and other interested persons designated in the Compact and the Bylaws. Art. X(D)(12): it may provide and receive information from, and cooperate with, law enforcement agencies, with no subpoena or court order stated.
 
 ### Q571 (Pool Item #816)
 - **Domain:** Licensure and Regulations
@@ -3808,7 +3808,7 @@
 - **Domain:** Competence
 - **Correct Option:** A
 - **Source Citation:** O.C.G.A. § 31-7-164
-- **Explanation:** O.C.G.A. § 31-7-164 provides that the exercise of privileges in any medical facility or institution may be limited, restricted, or revoked for reasons including, but not limited to, the violation of the facility's or institution's rules, regulations, or procedures which are applied, in good faith, in a nondiscriminatory manner to all practitioners in the facility or institution exercising such privileges or entitled to exercise such privileges.
+- **Explanation:** O.C.G.A. § 31-7-164 provides that the exercise of privileges in any medical facility or institution may be limited, restricted, or revoked for reasons including, but not limited to, the violation of the facility's or institution's rules, regulations, or procedures which are applied, in good faith, in a nondiscriminatory manner to all practitioners in the facility or institution exercising such privileges or entitled to exercise such privileges. The section states no written-notice, hearing, staff-vote or state-license particular.
 
 ### Q634 (Pool Item #237)
 - **Domain:** Competence
@@ -3844,7 +3844,7 @@
 - **Domain:** Competence
 - **Correct Option:** C
 - **Source Citation:** Rule 510-5-.09(2)
-- **Explanation:** Rule 510-5-.09(2) prohibits fraud, misrepresentation, or deception in obtaining a psychology license, in passing a psychology licensing examination, in assisting another to obtain a psychology license or to pass a psychology licensing examination, in billing clients or third party payers, in providing psychological services, in reporting the results of psychological evaluations or services, or in conducting any other activity related to the practice of psychology. It states no financial-loss or supervisor condition, and its catch-all is tied to the practice of psychology.
+- **Explanation:** Rule 510-5-.09(2) prohibits fraud, misrepresentation, or deception in obtaining a psychology license, in passing a psychology licensing examination, in assisting another to obtain a psychology license or to pass a psychology licensing examination, in billing clients or third party payers, in providing psychological services, in reporting the results of psychological evaluations or services, or in conducting any other activity related to the practice of psychology. Reporting license status, advertising credentials and filing complaints are not named in the rule; they fall under it only through its closing words on any other activity related to the practice of psychology.
 
 ### Q640 (Pool Item #254)
 - **Domain:** Competence
@@ -4558,7 +4558,7 @@
 - **Domain:** Assessment
 - **Correct Option:** D
 - **Source Citation:** Rule 510-10-.03(2)(b)
-- **Explanation:** Rule 510-10-.03(2)(b) provides that psychologists also administer and interpret other tests, including but not limited to educational and vocational tests, interest inventories and academic achievement tests; however, these other tests are not entirely within the domain of the profession of psychology alone.
+- **Explanation:** Rule 510-10-.03(2)(b) provides that psychologists also administer and interpret other tests, including but not limited to educational and vocational tests, interest inventories, academic achievement tests, tests that evaluate marital and family functioning, and tests that assess alcohol and substance abuse and dependence; however, these other tests are not entirely within the domain of the profession of psychology alone. The other options list what paragraph (1) of the rule defines as mental abilities, personality characteristics and neuropsychological functioning, the subjects of psychological testing.
 
 ### Q759 (Pool Item #421)
 - **Domain:** Assessment

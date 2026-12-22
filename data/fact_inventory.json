@@ -3076,7 +3076,7 @@
     "domain": "prof-relationships",
     "domain_display": "Professional Relationships",
     "subtopic": "rules-510-4",
-    "rule_summary": "APA Ethics Code Standard 7.07 (Rule 510-4-.02) provides that psychologists do not engage in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom psychologists have or are likely to have evaluative authority.",
+    "rule_summary": "APA Ethics Code Standard 7.07 (Rule 510-4-.02) provides that psychologists do not engage in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom psychologists have or are likely to have evaluative authority. The standard is not drawn by university or hospital system, nor by research collaboration.",
     "key_parameters": {
       "tested_point": "Under APA 7.07, with which students or supervisees do psychologists not engage in sexual relationships?",
       "answer": "Those in their department, agency, or training center, or over whom they have or are likely to have evaluative authority",
@@ -3517,10 +3517,10 @@
     "domain": "prof-relationships",
     "domain_display": "Professional Relationships",
     "subtopic": "rules-510-4",
-    "rule_summary": "APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former clients/patients.",
+    "rule_summary": "APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception or condition; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former therapy clients/patients. Standard 10.06, on close relatives, guardians, or significant others of current clients/patients, states no interval.",
     "key_parameters": {
-      "tested_point": "What does APA 10.05 provide on sexual intimacies with current therapy clients/patients, and does it state any exception?",
-      "answer": "Psychologists do not engage in them; the standard states no exception or waiting period",
+      "tested_point": "What does APA 10.05 provide on sexual intimacies with current therapy clients/patients, and does it state any exception, interval or burden?",
+      "answer": "It states the prohibition without any exception or condition; the two-year interval belongs to the standard on former therapy clients/patients",
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
@@ -5808,10 +5808,10 @@
     "domain": "competence",
     "domain_display": "Competence",
     "subtopic": "31-7",
-    "rule_summary": "O.C.G.A. § 31-7-164 provides that the exercise of privileges in any medical facility or institution may be limited, restricted, or revoked for reasons including, but not limited to, the violation of the facility's or institution's rules, regulations, or procedures which are applied, in good faith, in a nondiscriminatory manner to all practitioners in the facility or institution exercising such privileges or entitled to exercise such privileges.",
+    "rule_summary": "O.C.G.A. § 31-7-164 provides that the exercise of privileges in any medical facility or institution may be limited, restricted, or revoked for reasons including, but not limited to, the violation of the facility's or institution's rules, regulations, or procedures which are applied, in good faith, in a nondiscriminatory manner to all practitioners in the facility or institution exercising such privileges or entitled to exercise such privileges. The section states no written-notice, hearing, staff-vote or state-license particular.",
     "key_parameters": {
-      "tested_point": "O.C.G.A. § 31-7-164: for what reasons may the exercise of privileges in a medical facility be limited, restricted, or revoked?",
-      "answer": "For reasons including violation of the facility's rules applied in good faith, in a nondiscriminatory manner, to all practitioners",
+      "tested_point": "O.C.G.A. § 31-7-164: privileges may be limited, restricted, or revoked for violation of the facility's rules, regulations, or procedures. How does the section say those rules are applied?",
+      "answer": "In good faith, in a nondiscriminatory manner, to all practitioners exercising or entitled to exercise such privileges",
       "source_file": "sources/ocga_satellites/31-7-164.md"
     },
     "associated_question_ids": [
@@ -6459,10 +6459,10 @@
     "domain": "competence",
     "domain_display": "Competence",
     "subtopic": "rules-510-5",
-    "rule_summary": "Rule 510-5-.09(2) prohibits fraud, misrepresentation, or deception in obtaining a psychology license, in passing a psychology licensing examination, in assisting another to obtain a psychology license or to pass a psychology licensing examination, in billing clients or third party payers, in providing psychological services, in reporting the results of psychological evaluations or services, or in conducting any other activity related to the practice of psychology. It states no financial-loss or supervisor condition, and its catch-all is tied to the practice of psychology.",
+    "rule_summary": "Rule 510-5-.09(2) prohibits fraud, misrepresentation, or deception in obtaining a psychology license, in passing a psychology licensing examination, in assisting another to obtain a psychology license or to pass a psychology licensing examination, in billing clients or third party payers, in providing psychological services, in reporting the results of psychological evaluations or services, or in conducting any other activity related to the practice of psychology. Reporting license status, advertising credentials and filing complaints are not named in the rule; they fall under it only through its closing words on any other activity related to the practice of psychology.",
     "key_parameters": {
-      "tested_point": "Rule 510-5-.09(2): besides the psychologist's own license and examination, what licensure conduct does the fraud prohibition reach?",
-      "answer": "It reaches assisting another to obtain a psychology license or to pass a psychology licensing examination",
+      "tested_point": "Rule 510-5-.09(2): besides the psychologist's own license and examination, what licensure conduct does the fraud prohibition expressly name?",
+      "answer": "Assisting another to obtain a psychology license or to pass a psychology licensing examination",
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
@@ -8664,10 +8664,10 @@
     "domain": "licensure",
     "domain_display": "Licensure and Regulations",
     "subtopic": "rules-510-5",
-    "rule_summary": "Rule 510-5-.02(11) defines an independent contractor as an individual free from the direct supervision of the contracting person or entity, including the time, manner, and method of services, who generally receives a year end IRS 1099 form. Such an individual practices under the authority of their own license, and that independence is not consistent with a supervisory relationship.",
+    "rule_summary": "Rule 510-5-.02(11) states that an individual providing mental health services as an independent contractor practices under the authority of their own license and that an independent contractor generally receives a year-end IRS 1099 tax form.",
     "key_parameters": {
-      "tested_point": "Rule 510-5-.02(11): under whose authority does an independent contractor providing mental health services practice, and is the relationship supervisory?",
-      "answer": "An independent contractor, practicing under the authority of their own license and outside a supervisory relationship",
+      "tested_point": "Rule 510-5-.02(11): under whose authority does an independent contractor providing mental health services practice, and which year-end IRS form does such a contractor generally receive?",
+      "answer": "Under the authority of their own license, generally receiving a year-end IRS 1099 tax form",
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
@@ -10218,10 +10218,10 @@
     "domain": "assessment",
     "domain_display": "Assessment",
     "subtopic": "rules-510-10",
-    "rule_summary": "Rule 510-10-.03(2)(b) provides that psychologists also administer and interpret other tests, including but not limited to educational and vocational tests, interest inventories and academic achievement tests; however, these other tests are not entirely within the domain of the profession of psychology alone.",
+    "rule_summary": "Rule 510-10-.03(2)(b) provides that psychologists also administer and interpret other tests, including but not limited to educational and vocational tests, interest inventories, academic achievement tests, tests that evaluate marital and family functioning, and tests that assess alcohol and substance abuse and dependence; however, these other tests are not entirely within the domain of the profession of psychology alone. The other options list what paragraph (1) of the rule defines as mental abilities, personality characteristics and neuropsychological functioning, the subjects of psychological testing.",
     "key_parameters": {
-      "tested_point": "How does Rule 510-10-.03(2)(b) characterize educational, vocational and academic achievement tests?",
-      "answer": "Psychologists also administer and interpret them, but they are not entirely within the domain of psychology alone",
+      "tested_point": "Rule 510-10-.03(2)(b): which 'other tests' does it name, and how does it characterize them?",
+      "answer": "Interest inventories, academic achievement tests, and tests that evaluate marital and family functioning",
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
@@ -11247,10 +11247,10 @@
     "domain": "licensure",
     "domain_display": "Licensure and Regulations",
     "subtopic": "43-39",
-    "rule_summary": "O.C.G.A. § 43-39-7(6) provides that nothing in the article shall be construed to prohibit any person from engaging in the lawful practice of medicine, nursing, professional counseling, social work, and marriage and family therapy, as provided for under other state law, provided that such person shall not use the title 'psychologist' nor imply that he or she is a psychologist.",
+    "rule_summary": "O.C.G.A. § 43-39-7(6) provides that nothing in the article shall be construed to prohibit any person from engaging in the lawful practice of medicine, nursing, professional counseling, social work, and marriage and family therapy, as provided for under other state law, provided that such person shall not use the title 'psychologist' nor imply that he or she is a psychologist. The no-fees proviso belongs to paragraphs (1) and (2), direct supervision by a licensed psychologist to paragraph (7), and the 30-day limit to paragraph (8).",
     "key_parameters": {
       "tested_point": "Under O.C.G.A. § 43-39-7(6), on what condition does the article leave the lawful practice of medicine, nursing, professional counseling, social work, and marriage and family therapy unrestricted?",
-      "answer": "They may practice as provided for under other state law, provided they do not use the title 'psychologist' nor imply that they are psychologists",
+      "answer": "Provided that such person shall not use the title 'psychologist' nor imply that he or she is a psychologist",
       "source_file": "sources/ocga_43-39/43-39-7.md"
     },
     "associated_question_ids": [
@@ -20489,7 +20489,7 @@
     "subtopic": "19-7-5",
     "rule_summary": "Any person making a child abuse report, whether required by the Code section or not, is immune from liability as provided in § 19-7-5(f).",
     "key_parameters": {
-      "tested_point": "O.C.G.A. § 19-7-5(f): who, besides a mandated reporter making a report, has good faith immunity?",
+      "tested_point": "O.C.G.A. § 19-7-5(f): what immunity does a person making a child abuse report have, whether required to report or not, and on what condition?",
       "answer": "Any person making a child abuse report, whether required by the Code section or not, is immune from liability as provided in § 19-7-5(f).",
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
@@ -20510,7 +20510,7 @@
     "subtopic": "19-7-5",
     "rule_summary": "The immunity extends to individuals who otherwise provide information or assistance, including medical evaluations or consultations, in connection with a report, and to participation in any resulting judicial or other proceeding, if made in good faith.",
     "key_parameters": {
-      "tested_point": "O.C.G.A. § 19-7-5(f): who, besides a mandated reporter making a report, has good faith immunity?",
+      "tested_point": "O.C.G.A. § 19-7-5(f): what immunity does a person making a child abuse report have, whether required to report or not, and on what condition?",
       "answer": "The immunity extends to individuals who otherwise provide information or assistance, including medical evaluations or consultations, in connection with a report, and to participation in any resulting judicial or other proceeding, if made in good faith.",
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },

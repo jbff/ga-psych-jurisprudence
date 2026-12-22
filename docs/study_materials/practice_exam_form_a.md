@@ -92,10 +92,10 @@
 
 ### Q9. Under APA Ethics Code Standard 5.02 (Rule 510-4-.02), when a psychologist engages others to create or place public statements that promote the psychologist's practice, where does professional responsibility for those statements lie?
 
-- **A)** The practice or agency that employs the psychologist retains professional responsibility for such promotional statements
-- **B)** The media outlet that carries them assumes professional responsibility for such promotional statements
+- **A)** The others whom the psychologist engaged may accept professional responsibility for such statements by written contract
+- **B)** The psychologist who engaged those others may assign professional responsibility for such statements by written contract
 - **C)** The psychologist who engaged those others retains professional responsibility for such promotional statements
-- **D)** The person or firm engaged to create or place them assumes professional responsibility for such promotional statements
+- **D)** The others whom the psychologist engaged hold professional responsibility for such promotional statements
 
 ### Q10. Under Board Rule 510-8-.01(4), how and when must a psychologist with a disability request an accommodation that facilitates satisfaction of the continuing education requirements?
 
@@ -342,12 +342,12 @@
 - **C)** The best interests of their clients/patients, with appropriate consent and subject to applicable law
 - **D)** The stated preferences of their clients/patients, with appropriate notice and subject to payer contracts
 
-### Q45. Which statement about the reach of the prohibition on fraud, misrepresentation, or deception in Board Rule 510-5-.09(2) is accurate?
+### Q45. Board Rule 510-5-.09(2) bars fraud, misrepresentation, or deception in the psychologist's own obtaining of a psychology license and passing of a psychology licensing examination. Which other licensure conduct does the rule expressly name?
 
-- **A)** It reaches assisting another to obtain a psychology license or to pass a psychology licensing examination
-- **B)** It reaches a client's or third party payer's deception of the psychologist in billing for services
-- **C)** It reaches misrepresentation in a psychologist's personal financial dealings unrelated to the practice of psychology
-- **D)** It reaches assisting another to obtain a license in an unrelated trade or to pass that trade's licensing examination
+- **A)** Assisting another to obtain a psychology license or to pass a psychology licensing examination
+- **B)** Filing a complaint with the Board about another licensee's psychology license or professional conduct
+- **C)** Advertising the psychologist's own license, degrees or specialty credentials to the public
+- **D)** Reporting another psychologist's license status to an employer, insurer or credentialing body
 
 ### Q46. Under Rule 510-9-.04, where may a psychologist holding a volunteer service license practice?
 
@@ -771,7 +771,7 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Domain:** Competence
 - **Correct Option:** A
 - **Source Citation:** Rule 510-5-.09(2)
-- **Explanation:** Rule 510-5-.09(2) prohibits fraud, misrepresentation, or deception in obtaining a psychology license, in passing a psychology licensing examination, in assisting another to obtain a psychology license or to pass a psychology licensing examination, in billing clients or third party payers, in providing psychological services, in reporting the results of psychological evaluations or services, or in conducting any other activity related to the practice of psychology. It states no financial-loss or supervisor condition, and its catch-all is tied to the practice of psychology.
+- **Explanation:** Rule 510-5-.09(2) prohibits fraud, misrepresentation, or deception in obtaining a psychology license, in passing a psychology licensing examination, in assisting another to obtain a psychology license or to pass a psychology licensing examination, in billing clients or third party payers, in providing psychological services, in reporting the results of psychological evaluations or services, or in conducting any other activity related to the practice of psychology. Reporting license status, advertising credentials and filing complaints are not named in the rule; they fall under it only through its closing words on any other activity related to the practice of psychology.
 
 ### Q46 (Pool Item #257)
 - **Domain:** Licensure and Regulations

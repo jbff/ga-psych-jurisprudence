@@ -330,10 +330,10 @@
 
 ### Q43. Under Board Rule 510-5-.02(9), how is 'telepsychology' defined?
 
-- **A)** Providing psychological services using telecommunication technologies to a client in another state, including by telephone
-- **B)** Providing psychological services using interactive audio and video technologies, including telephone and videoconferencing
+- **A)** Providing psychological services to clients in another state using telecommunication technologies, including telephone, e-mail, chat, and text
+- **B)** Providing psychological services using live audio-video technologies, including telephone and videoconferencing
 - **C)** Providing psychological services using telecommunication technologies, including telephone, e-mail, chat, and text
-- **D)** Providing psychological services using Internet-based technologies, including e-mail, chat, text, and video
+- **D)** Providing psychological services to clients in another state using live audio-video technologies, including telephone and videoconferencing
 
 ### Q44. Under APA Ethics Code Standard 10.02(b) (adopted by Rule 510-4-.02), what do psychologists do if it becomes apparent that they may be called on to perform potentially conflicting roles, such as family therapist and then witness for one party in divorce proceedings?
 

@@ -146,11 +146,11 @@
 - **C)** Only information that the client/patient has approved in writing for that communication
 - **D)** Only information obtained firsthand by the psychologist who is making the communication
 
-### Q17. Under APA Ethics Code Standard 7.07 (Rule 510-4-.02), which option states the full class of students and supervisees with whom psychologists do not engage in sexual relationships?
+### Q17. Under APA Ethics Code Standard 7.07 (Rule 510-4-.02), with which students or supervisees do psychologists not engage in sexual relationships?
 
-- **A)** Those enrolled in their own courses or practica, or over whom they have had evaluative authority in the past two years
-- **B)** Those who are currently enrolled in a course they teach, or over whom they have or are likely to have evaluative authority
-- **C)** Those in their department, agency, or training center, and over whom they currently have direct evaluative authority
+- **A)** Those in their university or hospital system, or with whom they have or are likely to have a research collaboration
+- **B)** Those in their university or hospital system, or over whom they have or are likely to have evaluative authority
+- **C)** Those in their department, agency, or training center, or with whom they have or are likely to have a research collaboration
 - **D)** Those in their department, agency, or training center, or over whom they have or are likely to have evaluative authority
 
 ### Q18. Under O.C.G.A. § 43-1-19(a)(3), which statement about a conviction of a felony or of a crime involving moral turpitude as a ground for board action is accurate?
@@ -370,12 +370,12 @@
 - **C)** Cooperate with other professionals in order to satisfy referral sources and third-party payers
 - **D)** Cooperate with other professionals in order to share their clients'/patients' records fully and promptly
 
-### Q49. Which statement accurately describes APA Ethics Code Standard 10.05 (adopted by Board Rule 510-4-.02) on sexual intimacies with current therapy clients/patients?
+### Q49. Which statement about APA Ethics Code Standard 10.05 (adopted by Board Rule 510-4-.02), on sexual intimacies with current therapy clients/patients, is accurate?
 
-- **A)** Psychologists do not engage in them; the standard states no exception or waiting period
-- **B)** Psychologists do not engage in them; the standard states that they bear the burden of showing no exploitation
-- **C)** Psychologists do not engage in them; the standard sets a two-year wait but no exception
-- **D)** Psychologists do not engage in them; the standard states no waiting period but one exception
+- **A)** It states the prohibition without any exception or condition; the two-year interval belongs to the standard on former therapy clients/patients
+- **B)** It states the prohibition without any exception or condition; the two-year interval belongs to the standard on relatives of current clients/patients
+- **C)** It sets a burden of showing no exploitation; the two-year interval belongs to the standard on former therapy clients/patients
+- **D)** It sets a burden of showing no exploitation; the two-year interval belongs to the standard on relatives of current clients/patients
 
 ### Q50. Under Board Rule 510-10-.03(1), what is neuropsychological testing used for, and under which definition is sensory-motor functioning listed?
 
@@ -603,7 +603,7 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Domain:** Professional Relationships
 - **Correct Option:** D
 - **Source Citation:** APA 7.07 / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 7.07 (Rule 510-4-.02) provides that psychologists do not engage in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom psychologists have or are likely to have evaluative authority.
+- **Explanation:** APA Ethics Code Standard 7.07 (Rule 510-4-.02) provides that psychologists do not engage in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom psychologists have or are likely to have evaluative authority. The standard is not drawn by university or hospital system, nor by research collaboration.
 
 ### Q18 (Pool Item #616)
 - **Domain:** Licensure and Regulations
@@ -795,7 +795,7 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Domain:** Professional Relationships
 - **Correct Option:** A
 - **Source Citation:** APA 10.05 / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former clients/patients.
+- **Explanation:** APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception or condition; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former therapy clients/patients. Standard 10.06, on close relatives, guardians, or significant others of current clients/patients, states no interval.
 
 ### Q50 (Pool Item #828)
 - **Domain:** Assessment

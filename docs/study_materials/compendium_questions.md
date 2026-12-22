@@ -142,12 +142,12 @@
 - **C)** Yes; provided that the student consents in writing and was offered a practitioner who is unaffiliated with the program
 - **D)** Yes; provided that the therapy is given in a group format and the content is kept out of the student's evaluations
 
-### Q19. Under APA Ethics Code Standard 7.07 (Rule 510-4-.02), which option states the full class of students and supervisees with whom psychologists do not engage in sexual relationships?
+### Q19. Under APA Ethics Code Standard 7.07 (Rule 510-4-.02), with which students or supervisees do psychologists not engage in sexual relationships?
 
-- **A)** Those in their department, agency, or training center, and over whom they currently have direct evaluative authority
+- **A)** Those in their department, agency, or training center, or with whom they have or are likely to have a research collaboration
 - **B)** Those in their department, agency, or training center, or over whom they have or are likely to have evaluative authority
-- **C)** Those enrolled in their own courses or practica, or over whom they have had evaluative authority in the past two years
-- **D)** Those who are currently enrolled in a course they teach, or over whom they have or are likely to have evaluative authority
+- **C)** Those in their university or hospital system, or with whom they have or are likely to have a research collaboration
+- **D)** Those in their university or hospital system, or over whom they have or are likely to have evaluative authority
 
 ### Q20. When is deception in research prohibited?
 
@@ -177,12 +177,12 @@
 - **C)** The student, except under exceptional circumstances
 - **D)** The advisor, if the student consents
 
-### Q24. Which statement accurately describes APA Ethics Code Standard 10.05 (adopted by Board Rule 510-4-.02) on sexual intimacies with current therapy clients/patients?
+### Q24. Which statement about APA Ethics Code Standard 10.05 (adopted by Board Rule 510-4-.02), on sexual intimacies with current therapy clients/patients, is accurate?
 
-- **A)** Psychologists do not engage in them; the standard states that they bear the burden of showing no exploitation
-- **B)** Psychologists do not engage in them; the standard states no exception or waiting period
-- **C)** Psychologists do not engage in them; the standard sets a two-year wait but no exception
-- **D)** Psychologists do not engage in them; the standard states no waiting period but one exception
+- **A)** It states the prohibition without any exception or condition; the two-year interval belongs to the standard on relatives of current clients/patients
+- **B)** It states the prohibition without any exception or condition; the two-year interval belongs to the standard on former therapy clients/patients
+- **C)** It sets a burden of showing no exploitation; the two-year interval belongs to the standard on former therapy clients/patients
+- **D)** It sets a burden of showing no exploitation; the two-year interval belongs to the standard on relatives of current clients/patients
 
 ### Q25. Under APA Ethics Code Standard 10.06 (Rule 510-4-.02), with which individuals do psychologists not engage in sexual intimacies?
 
@@ -1660,9 +1660,9 @@
 
 ### Q235. Under APA Ethics Code Standard 5.02 (Rule 510-4-.02), when a psychologist engages others to create or place public statements that promote the psychologist's practice, where does professional responsibility for those statements lie?
 
-- **A)** The person or firm engaged to create or place them assumes professional responsibility for such promotional statements
-- **B)** The practice or agency that employs the psychologist retains professional responsibility for such promotional statements
-- **C)** The media outlet that carries them assumes professional responsibility for such promotional statements
+- **A)** The others whom the psychologist engaged hold professional responsibility for such promotional statements
+- **B)** The others whom the psychologist engaged may accept professional responsibility for such statements by written contract
+- **C)** The psychologist who engaged those others may assign professional responsibility for such statements by written contract
 - **D)** The psychologist who engaged those others retains professional responsibility for such promotional statements
 
 ### Q236. Under APA Ethics Code Standard 5.03 (Rule 510-4-.02), what elements must announcements describing non-degree-granting workshops or seminars accurately describe?
@@ -1784,12 +1784,12 @@
 - **C)** An employee is subject to the employer's direction and control over time, manner, and method of work
 - **D)** An employee is engaged by the employer under a written agreement for a term of a year or more
 
-### Q253. A psychological group contracts with a mental health provider who controls the time, manner, and method of their own services and receives a year-end IRS 1099 form. Under Board Rule 510-5-.02, what is this provider's status and authority to practice?
+### Q253. Under Board Rule 510-5-.02(11), under what authority does an individual providing mental health services as an independent contractor practice, and which year-end IRS tax form does such a contractor generally receive?
 
-- **A)** An independent contractor, practicing under the extended authority of the group's psychologist as that psychologist's supervisee
-- **B)** An employee, practicing under the authority of their own license and subject to the group's direction of their duties
-- **C)** An employee, practicing under the extended authority of the group's psychologist in a supervisory relationship
-- **D)** An independent contractor, practicing under the authority of their own license and outside a supervisory relationship
+- **A)** Under the authority of their own license, generally receiving a year-end IRS W-2 tax form
+- **B)** Under the authority of the contracting psychologist's license, generally receiving a year-end IRS 1099 tax form
+- **C)** Under the authority of the contracting psychologist's license, generally receiving a year-end IRS W-2 tax form
+- **D)** Under the authority of their own license, generally receiving a year-end IRS 1099 tax form
 
 ### Q254. Under Board Rule 510-5-.02, which tax reporting form generally reflects an employer-employee relationship for clinical personnel?
 
@@ -2260,12 +2260,12 @@
 - **C)** Sign a written conflict of interest statement and file it in the office of the Governor
 - **D)** Obtain Senate confirmation and file the certificate of confirmation with the division director
 
-### Q321. Under O.C.G.A. § 43-39-7(6), which statement about persons engaged in the lawful practice of professional counseling, social work, or marriage and family therapy is accurate?
+### Q321. O.C.G.A. § 43-39-7(6) says the article does not prohibit the lawful practice of professional counseling, social work, or marriage and family therapy as provided for under other state law. What proviso does paragraph (6) attach?
 
-- **A)** They may practice as provided for under other state law, provided they do not use the title 'psychologist' nor imply that they are psychologists
-- **B)** They may practice as provided for under other state law, provided that no fees are charged directly to clients or through a third party
-- **C)** They may engage in the practice of psychology as this chapter defines it, provided they do not use the title 'psychologist' nor imply that they are psychologists
-- **D)** They may engage in the practice of psychology as this chapter defines it, provided that no fees are charged directly to clients or through a third party
+- **A)** Provided that such person shall not use the title 'psychologist' nor imply that he or she is a psychologist
+- **B)** Provided that no fees are charged by such person directly to clients or through a third party
+- **C)** Provided that such person is under the direct supervision and responsibility of a currently licensed psychologist
+- **D)** Provided that such person limits that practice in Georgia to no more than 30 days per year
 
 ### Q322. Under Board Rule 510-9-.04(d), (e)(1) and (f), which statement about obtaining and renewing a license by consent order for volunteer service is accurate?
 
@@ -2563,10 +2563,10 @@
 
 ### Q364. Under Board Rule 510-3-.02(f), what follows where an endorsement applicant has had disciplinary action taken against him or her by any licensing authority or professional organization, or the record reflects any other matter that puts competency to practice in question?
 
-- **A)** The Board may in its discretion refer the application to the division director
-- **B)** The Board may in its discretion grant licensure once the other authority consents
+- **A)** The Board shall deny licensure to the applicant for that reason
+- **B)** The Board shall refer the application to the division director for a decision
 - **C)** The Board may in its discretion deny licensure to the applicant for that reason
-- **D)** The Board shall deny licensure to the applicant until that matter has been resolved
+- **D)** The Board may in its discretion refer the application to the division director for a decision
 
 ### Q365. Under Board Rule 510-3-.02(a)7, what counts as work experience equivalent to the postdoctoral SWE for an endorsement applicant licensed for less than 10 years?
 
@@ -2991,9 +2991,9 @@
 ### Q425. Under O.C.G.A. § 43-39-22, Art. X(B)(6), which set consists of matters for which the Commission may convene in a closed, non-public meeting?
 
 - **A)** Non-compliance of a Compact State with its obligations under the Compact; current, threatened, or reasonably anticipated litigation against the Commission; disclosure of information of a personal nature that would be a clearly unwarranted invasion of personal privacy
-- **B)** Negotiation of contracts for the purchase or sale of goods, services, or real estate; the yearly audit of the Commission's receipts and disbursements by a certified or licensed public accountant; disclosure of information of a personal nature that would be a clearly unwarranted invasion of personal privacy
-- **C)** Non-compliance of a Compact State with its obligations under the Compact; the annual assessment to be levied on and collected from each Compact State to cover the Commission's budget; accusation against any person of a crime or the formal censure of any person
-- **D)** A Compact State's enactment of a statute withdrawing from the Compact; current, threatened, or reasonably anticipated litigation against the Commission; the yearly audit of the Commission's receipts and disbursements by a certified or licensed public accountant
+- **B)** Non-compliance of a Compact State with its obligations under the Compact; the annual assessment to be levied on and collected from each Compact State to cover the Commission's budget; the yearly audit of the Commission's receipts and disbursements by a certified or licensed public accountant
+- **C)** A Compact State's enactment of a statute withdrawing from the Compact; current, threatened, or reasonably anticipated litigation against the Commission; the yearly audit of the Commission's receipts and disbursements by a certified or licensed public accountant
+- **D)** A Compact State's enactment of a statute withdrawing from the Compact; the annual assessment to be levied on and collected from each Compact State to cover the Commission's budget; disclosure of information of a personal nature that would be a clearly unwarranted invasion of personal privacy
 
 ### Q426. Under O.C.G.A. § 43-39-22, Art. X(C), by what vote does the Compact Commission prescribe its Bylaws or Rules, and what governs its personnel policies and programs?
 
@@ -3282,12 +3282,12 @@
 - **C)** The person may report or cause reports to be made as provided in the Code section
 - **D)** The person may ask a person specified in subsection (c) to make the report
 
-### Q467. Which statement describes the immunity from civil or criminal liability that O.C.G.A. § 19-7-5(f) gives for good faith participation in connection with a child abuse report?
+### Q467. Under O.C.G.A. § 19-7-5(f), what protection does a person who makes a child abuse report, whether required to report or not, receive, and on what condition?
 
-- **A)** Any person making a report is immune whether required to report or not, as are individuals who otherwise provide information or assistance, such as medical evaluations, while a witness in a resulting proceeding has witness immunity
-- **B)** A person required to report is immune from both, and a voluntary reporter from civil liability, as are individuals who otherwise provide information or assistance, such as medical evaluations, or who participate in any resulting judicial or other proceeding
-- **C)** A person required to report is immune from both, and a voluntary reporter from civil liability, as are individuals who otherwise provide information or assistance, such as medical evaluations, while a witness in a resulting proceeding has witness immunity
-- **D)** Any person making a report is immune whether required to report or not, as are individuals who otherwise provide information or assistance, such as medical evaluations, or who participate in any resulting judicial or other proceeding
+- **A)** Immunity from any civil or criminal liability, provided that the report is later confirmed by the agency
+- **B)** Immunity from civil liability alone, provided that the participation is made in good faith
+- **C)** Immunity from civil liability alone, provided that the report is later confirmed by the agency
+- **D)** Immunity from any civil or criminal liability, provided that the participation is made in good faith
 
 ### Q468. Under O.C.G.A. § 19-7-5(e)(2), which statement about the form and documentation of a child abuse report is accurate?
 
@@ -3816,10 +3816,10 @@
 
 ### Q543. How does O.C.G.A. § 30-5-3 define 'caretaker', 'protective services' and 'investment company' for the Disabled Adults and Elder Persons Protection Act?
 
-- **A)** A caretaker has responsibility for care by family relationship, contract, voluntary assumption, or operation of law; protective services include evaluating the need for services and mobilizing essential services; an investment company is an individual or organized group in the securities business
-- **B)** A caretaker has responsibility for care by family relationship, contract, voluntary assumption, or operation of law; protective services are limited to evaluating the need for services and making a report to law enforcement; an investment company is an incorporated group in the securities business
-- **C)** A caretaker has responsibility for care by contract, court appointment, or employment in the adult's place of residence; protective services include evaluating the need for services and mobilizing essential services; an investment company is an incorporated group in the securities business
-- **D)** A caretaker has responsibility for care by contract, court appointment, or employment in the adult's place of residence; protective services are limited to evaluating the need for services and making a report to law enforcement; an investment company is an individual or organized group in the securities business
+- **A)** A caretaker is responsible for the care of a disabled adult or elder person by family relationship, contract, voluntary assumption, or operation of law; protective services include evaluating the need for services and mobilizing essential services; an investment company is an individual or organized group in the securities business
+- **B)** A caretaker is responsible for the care of a disabled adult or elder person by family relationship, contract, voluntary assumption, or operation of law; protective services include evaluating the need for services and taking physical custody where consent is refused; an investment company is an individual or organized group in the lending business
+- **C)** A caretaker is responsible for the care of a long-term care facility resident by family relationship, contract, voluntary assumption, or operation of law; protective services include evaluating the need for services and mobilizing essential services; an investment company is an individual or organized group in the lending business
+- **D)** A caretaker is responsible for the care of a long-term care facility resident by family relationship, contract, voluntary assumption, or operation of law; protective services include evaluating the need for services and taking physical custody where consent is refused; an investment company is an individual or organized group in the securities business
 
 ### Q544. Under O.C.G.A. § 43-1-19(d)(6) and (e), what may a professional licensing board do about treatment and about the imposition of judgment and penalty?
 
@@ -3828,12 +3828,12 @@
 - **C)** Condition the penalty upon, or withhold formal disposition pending, submission to care, counseling, or treatment as the division director may direct; make an adverse finding but withhold judgment and penalty, or impose them and suspend enforcement while a court appeal is pending
 - **D)** Condition the penalty upon, or withhold formal disposition pending, submission to care, counseling, or treatment as the board may direct; make an adverse finding but withhold judgment and penalty, or impose them, suspend enforcement, and place the licensee on probation
 
-### Q545. Under O.C.G.A. § 43-39-1(7), how does the definition of the 'practice of psychology' treat neuropsychology, psychotherapy and testing?
+### Q545. Which of the following does the definition of the 'practice of psychology' in O.C.G.A. § 43-39-1(7) expressly name among the services it includes?
 
-- **A)** It includes engaging in neuropsychology and in psychotherapy, and interviewing, administering, and interpreting board-designated tests of mental abilities, aptitudes, interests, and personality characteristics for such purposes as psychological classification or evaluation, educational or vocational placement, or psychological counseling
-- **B)** It includes engaging in psychotherapy and, on referral from a licensed physician, in neuropsychology, and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and personality characteristics for such purposes as psychological classification or evaluation, educational or vocational placement, or psychological counseling, guidance, or readjustment
-- **C)** It includes engaging in neuropsychology and in psychotherapy, and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and personality characteristics for such purposes as psychological classification or evaluation, educational or vocational placement, or psychological counseling, guidance, or readjustment
-- **D)** It includes engaging in psychotherapy and, on referral from a licensed physician, in neuropsychology, and interviewing, administering, and interpreting board-designated tests of mental abilities, aptitudes, interests, and personality characteristics for such purposes as psychological classification or evaluation, educational or vocational placement, or psychological counseling
+- **A)** Engaging in neuropsychology and in psychotherapy, and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and physical capacities for the selection or adjustment of medication
+- **B)** Engaging in neuropsychology and in pharmacotherapy, and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and personality characteristics for the selection or adjustment of medication
+- **C)** Engaging in neuropsychology and in psychotherapy, and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and personality characteristics for educational or vocational placement
+- **D)** Engaging in neuropsychology and in pharmacotherapy, and interviewing, administering, and interpreting tests of mental abilities, aptitudes, interests, and physical capacities for educational or vocational placement
 
 ### Q546. Under O.C.G.A. § 43-39-13(a)(2), which statement about the records the Board may require from a psychologist it reasonably believes to be incapacitated is accurate?
 
@@ -3999,16 +3999,16 @@
 ### Q569. Under O.C.G.A. § 43-39-22, Art. X(C)(6)-(8), what do the Compact Commission's Bylaws or Rules cover on ethics, winding up, and publication?
 
 - **A)** A Code of Ethics on permissible and prohibited activities of Commission members and employees; a mechanism for concluding operations and equitably disposing of surplus funds after the Compact terminates and debts are paid or reserved; and publication of the Bylaws, with a copy and any amendment filed with the appropriate agency or officer in each Compact State
-- **B)** A Code of Ethics on permissible and prohibited activities of Commission members and employees; a mechanism for concluding operations and equitably disposing of surplus funds after the Compact terminates and debts are paid or reserved; and publication of the Bylaws, with a copy and any amendment submitted for approval to the legislature of each Compact State
-- **C)** A Code of Ethics on permissible and prohibited activities of Commission members and employees; a mechanism for closing the accounts and equitably disposing of surplus funds at the end of each fiscal year once debts are paid or reserved; and publication of the Bylaws, with a copy and any amendment filed with the appropriate agency or officer in each Compact State
-- **D)** A Code of Ethics on permissible and prohibited activities of Commission members and employees; a mechanism for closing the accounts and equitably disposing of surplus funds at the end of each fiscal year once debts are paid or reserved; and publication of the Bylaws, with a copy and any amendment submitted for approval to the legislature of each Compact State
+- **B)** A Code of Ethics on permissible and prohibited activities of Commission members and employees; a mechanism for concluding operations and equitably disposing of surplus funds after the Compact terminates, with unpaid debts assumed by the Compact States; and publication of the Bylaws, with a copy and any amendment filed with the Association of State and Provincial Psychology Boards
+- **C)** A Code of Ethics on permissible and prohibited activities of Compact State psychologists; a mechanism for concluding operations and equitably disposing of surplus funds after the Compact terminates and debts are paid or reserved; and publication of the Bylaws, with a copy and any amendment filed with the Association of State and Provincial Psychology Boards
+- **D)** A Code of Ethics on permissible and prohibited activities of Compact State psychologists; a mechanism for concluding operations and equitably disposing of surplus funds after the Compact terminates, with unpaid debts assumed by the Compact States; and publication of the Bylaws, with a copy and any amendment filed with the appropriate agency or officer in each Compact State
 
 ### Q570. Which statement about the Compact Commission's powers over donations, committees, and law enforcement under O.C.G.A. § 43-39-22, Art. X(D) is accurate?
 
-- **A)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, striving to avoid any appearance of impropriety or conflict of interest; appoint advisory committees that include State regulators, State legislators and consumer representatives; and give information to law enforcement agencies only under a court order
-- **B)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, striving to avoid any appearance of impropriety or conflict of interest; appoint advisory committees that include State regulators, State prosecutors and consumer representatives; and exchange information and cooperate with law enforcement agencies
-- **C)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, striving to avoid any appearance of impropriety or conflict of interest; appoint advisory committees that include State regulators, State prosecutors and consumer representatives; and give information to law enforcement agencies only under a court order
-- **D)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, striving to avoid any appearance of impropriety or conflict of interest; appoint advisory committees that include State regulators, State legislators and consumer representatives; and exchange information and cooperate with law enforcement agencies
+- **A)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, striving to avoid any appearance of impropriety or conflict of interest; ask each Compact State's Governor to appoint advisory committees of State regulators, State legislators, and consumer representatives; and provide information to law enforcement agencies upon receipt of a subpoena or a court order
+- **B)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, once each is approved by the legislatures of the Compact States; appoint advisory committees comprised of members, State regulators, State legislators or their representatives, and consumer representatives; and provide information to law enforcement agencies upon receipt of a subpoena or a court order
+- **C)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, once each is approved by the legislatures of the Compact States; ask each Compact State's Governor to appoint advisory committees of State regulators, State legislators, and consumer representatives; and provide and receive information from, and cooperate with, law enforcement agencies
+- **D)** It may accept appropriate donations and grants of money, equipment, supplies, materials and services, striving to avoid any appearance of impropriety or conflict of interest; appoint advisory committees comprised of members, State regulators, State legislators or their representatives, and consumer representatives; and provide and receive information from, and cooperate with, law enforcement agencies
 
 ### Q571. Under O.C.G.A. § 43-39-22, Art. X(E)(1)-(2), how is the Executive Board of the Compact Commission composed?
 
@@ -4317,10 +4317,10 @@
 
 ### Q614. Under Board Rule 510-5-.02(9), how is 'telepsychology' defined?
 
-- **A)** Providing psychological services using interactive audio and video technologies, including telephone and videoconferencing
-- **B)** Providing psychological services using telecommunication technologies to a client in another state, including by telephone
+- **A)** Providing psychological services using live audio-video technologies, including telephone and videoconferencing
+- **B)** Providing psychological services to clients in another state using telecommunication technologies, including telephone, e-mail, chat, and text
 - **C)** Providing psychological services using telecommunication technologies, including telephone, e-mail, chat, and text
-- **D)** Providing psychological services using Internet-based technologies, including e-mail, chat, text, and video
+- **D)** Providing psychological services to clients in another state using live audio-video technologies, including telephone and videoconferencing
 
 ### Q615. What is required to practice telepsychology in Georgia?
 
@@ -4448,12 +4448,12 @@
 - **C)** Yes; nothing in the statute prohibits a psychologist on hospital staff or employed by a hospital from continuing to work
 - **D)** Yes; the statute protects a psychologist who is on hospital staff, though not one who is an employee of a hospital
 
-### Q633. Under O.C.G.A. § 31-7-164, on what basis may the exercise of privileges in a medical facility be limited, restricted, or revoked?
+### Q633. O.C.G.A. § 31-7-164 names violation of a medical facility's rules, regulations, or procedures as a reason for which the exercise of privileges may be limited, restricted, or revoked. How does it say those rules are applied?
 
-- **A)** For reasons including violation of the facility's rules applied in good faith, in a nondiscriminatory manner, to all practitioners
-- **B)** For reasons limited to violation of the facility's rules applied in good faith, in a nondiscriminatory manner, to all practitioners
-- **C)** For reasons including violation of the facility's rules applied in good faith, in a uniform manner, to the psychologists on its staff
-- **D)** For reasons including violation of the facility's rules, upon a finding made in good faith by the practitioner's licensing board
+- **A)** In good faith, in a nondiscriminatory manner, to all practitioners exercising or entitled to exercise such privileges
+- **B)** After written notice, in a nondiscriminatory manner, to all practitioners holding a current license issued by this state
+- **C)** In good faith, after a hearing before the governing body, to the practitioner whose privileges are under review
+- **D)** After written notice, following a vote of the medical staff, to the practitioner whose privileges are under review
 
 ### Q634. Under Rule 510-5-.07(5)(c)5, what must psychologists include in telepsychology informed consent?
 
@@ -4480,8 +4480,8 @@
 
 - **A)** Psychologists must be familiar with the codes, and unawareness of a standard is itself a defense to a first charge
 - **B)** Psychologists must be familiar with the codes, and misunderstanding a standard is not itself a defense to a charge
-- **C)** Psychologists must be familiar with the codes, and a charge is not itself sustained without proof they knew the standard
-- **D)** Psychologists must be familiar with the codes, and documented reliance on a consultation is itself a defense to a charge
+- **C)** Psychologists must consult when uncertain of the codes, and misunderstanding a standard is itself a defense to a first charge
+- **D)** Psychologists must consult when uncertain of the codes, and unawareness of a standard is a defense once they have consulted
 
 ### Q638. Under Rule 510-5-.09, what must a psychologist do when uncertain whether a situation or course of action violates the ethics codes?
 
@@ -4490,12 +4490,12 @@
 - **C)** Notify the Board in writing, request an advisory opinion, or suspend the course of action in the meantime
 - **D)** Document the reasoning in the record, obtain the client's informed consent, or decline the proposed action
 
-### Q639. Which statement about the reach of the prohibition on fraud, misrepresentation, or deception in Board Rule 510-5-.09(2) is accurate?
+### Q639. Board Rule 510-5-.09(2) bars fraud, misrepresentation, or deception in the psychologist's own obtaining of a psychology license and passing of a psychology licensing examination. Which other licensure conduct does the rule expressly name?
 
-- **A)** It reaches assisting another to obtain a license in an unrelated trade or to pass that trade's licensing examination
-- **B)** It reaches misrepresentation in a psychologist's personal financial dealings unrelated to the practice of psychology
-- **C)** It reaches assisting another to obtain a psychology license or to pass a psychology licensing examination
-- **D)** It reaches a client's or third party payer's deception of the psychologist in billing for services
+- **A)** Reporting another psychologist's license status to an employer, insurer or credentialing body
+- **B)** Advertising the psychologist's own license, degrees or specialty credentials to the public
+- **C)** Assisting another to obtain a psychology license or to pass a psychology licensing examination
+- **D)** Filing a complaint with the Board about another licensee's psychology license or professional conduct
 
 ### Q640. Which statement about the biennial continuing education requirement in Board Rule 510-8-.01(1) is accurate?
 
@@ -4653,10 +4653,10 @@
 
 ### Q662. Under Board Rule 510-8-.02, which statement about an 'asynchronous activity' for continuing education is accurate?
 
-- **A)** It is an online course or recording of a previously held program that counts as a face-to-face activity
-- **B)** It is a printed home-study course or journal reading with a post-test that one can complete on one's own schedule
+- **A)** It is a live online interactive video conference or webinar that one can attend in real time as it is held
+- **B)** It is a live online interactive video conference or webinar that counts as a face-to-face activity
 - **C)** It is an online course or recording of a previously held program that one can access on one's own schedule
-- **D)** It is an online course or recording of a previously held program that satisfies the professional ethics requirement
+- **D)** It is an online course or recording of a previously held program that counts as a face-to-face activity
 
 ### Q663. Under Board Rule 510-8-.02, how many continuing education credits may be earned for first or second authoring of a peer-reviewed journal article?
 
@@ -5322,17 +5322,17 @@
 
 ### Q757. Under APA Ethics Code Standard 9.09 (Rule 510-4-.02), how is responsibility allocated when a psychologist uses an automated or other service to score and interpret tests?
 
-- **A)** The scoring service retains responsibility for the appropriate interpretation of the instruments that it has scored
+- **A)** The scoring service retains responsibility for the appropriate application, interpretation, and use of instruments
 - **B)** The psychologist retains responsibility for the appropriate application, interpretation, and use of the instruments
-- **C)** The test publisher retains responsibility for the appropriate application, interpretation, and use of the instruments
-- **D)** The psychologist retains responsibility for the appropriate application and use, and the service for interpretation
+- **C)** The scoring service assumes responsibility for the appropriate interpretation, and the psychologist for application and use
+- **D)** The test publisher assumes responsibility for the appropriate interpretation, and the psychologist for application and use
 
-### Q758. How does Board Rule 510-10-.03(2)(b) characterize educational and vocational tests, interest inventories, and academic achievement tests?
+### Q758. Which tests does Board Rule 510-10-.03(2)(b) name as 'other tests' that psychologists also administer and interpret?
 
-- **A)** Psychologists also administer and interpret them, but they are chiefly within the domain of the profession of education
-- **B)** Other professions also administer them, but interpreting them is largely within the domain of psychology alone
-- **C)** Other professions also administer and interpret them, but they do so under the general supervision of a psychologist
-- **D)** Psychologists also administer and interpret them, but they are not entirely within the domain of psychology alone
+- **A)** Tests of intelligence, cognition, creativity and problem solving, and tests of memory, language and abstraction
+- **B)** Objective and projective personality tests, and tests of attitudes, motivation and self-image
+- **C)** Tests of sensory-motor functioning, visual spatial ability, attention and executive functioning
+- **D)** Interest inventories, academic achievement tests, and tests that evaluate marital and family functioning
 
 ### Q759. Under O.C.G.A. § 43-39-1(7), what is the effect of a licensed psychologist describing or labeling testing he or she conducts within the scope of practice as 'psychological' in nature?
 
@@ -5352,8 +5352,8 @@
 
 - **A)** Mental abilities include memory, abstraction and creativity; personality characteristics include traits, self-image and motivation
 - **B)** Mental abilities include memory, abstraction and motivation; personality characteristics include traits, self-image and creativity
-- **C)** Mental abilities include memory, self-image and creativity; personality characteristics include traits, attitudes and motivation
-- **D)** Mental abilities include memory, attitudes and motivation; personality characteristics include traits, self-image and creativity
+- **C)** Mental abilities include memory, self-image and creativity; personality characteristics include traits, abstraction and motivation
+- **D)** Mental abilities include memory, self-image and motivation; personality characteristics include traits, abstraction and creativity
 
 ### Q762. Under O.C.G.A. § 19-9-3(a)(7), a judge is authorized to order a psychological custody evaluation of the family. What protection does that paragraph give a court appointed custody evaluator, in addition to the privilege afforded a witness?
 
