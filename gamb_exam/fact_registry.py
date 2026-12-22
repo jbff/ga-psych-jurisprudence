@@ -8,6 +8,7 @@ Board rules, and PSI testing standards.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -47,6 +48,41 @@ REQUIRED_FACT_FIELDS: tuple[str, ...] = (
     "associated_anki_card_ids",
     "audit_status",
 )
+
+
+_RULE_RE = re.compile(r"510-(\d+)-\.(\d+)")
+_APA_RE = re.compile(r"\bAPA\s+(\d{1,2}\.\d{2})")
+_OCGA_RE = re.compile(r"(?<![\d.-])(\d{2}-\d{1,2}-\d{1,3}(?:\.\d+)?)(?![\d-])")
+
+
+def citation_keys(citation: str) -> list[str]:
+    """Return the provisions a citation string points to, in order of appearance.
+
+    Keys are section-level: ``"Rule 510-2-.05"``, ``"APA 4.05"`` (an APA Ethics Code
+    standard as adopted by Rule 510-4-.02), ``"43-1-19"`` (an O.C.G.A. section) or
+    ``"PSI"`` (the PSI Candidate Information Bulletin). Subsections are ignored, so
+    ``"O.C.G.A. § 43-1-19(a)(7)"`` and ``"OCGA 43-1-19"`` give the same key.
+    """
+    text = citation or ""
+    found: list[tuple[int, str]] = []
+    if "PSI" in text:
+        found.append((text.index("PSI"), "PSI"))
+    apa_spans = [m for m in _APA_RE.finditer(text)]
+    for m in apa_spans:
+        found.append((m.start(), f"APA {m.group(1)}"))
+    for m in _RULE_RE.finditer(text):
+        key = f"Rule 510-{m.group(1)}-.{m.group(2)}"
+        # "APA 4.05 / Rule 510-4-.02" names the adopting rule, not a second provision
+        if apa_spans and key == "Rule 510-4-.02":
+            continue
+        found.append((m.start(), key))
+    for m in _OCGA_RE.finditer(text):
+        found.append((m.start(), m.group(1)))
+    keys: list[str] = []
+    for _, key in sorted(found):
+        if key not in keys:
+            keys.append(key)
+    return keys
 
 
 def load_facts(path: Path | str | None = None) -> list[dict[str, Any]]:
@@ -254,6 +290,49 @@ def validate_fact_inventory(
                         errors.append(
                             f"Fact {fid} references question_id {qid} not found in question_pool"
                         )
+
+        # 14b. Link integrity: a fact may only link to questions that cite the
+        # fact's own provision and that name the fact in their fact_ids; every
+        # question must be linked; card n is the card for question n.
+        questions_by_id = {
+            q["id"]: q
+            for q in question_pool
+            if isinstance(q, dict) and isinstance(q.get("id"), int)
+        }
+        linked_qids: set[int] = set()
+        known_fact_ids = {f.get("fact_id") for f in facts if isinstance(f, dict)}
+        for fact in facts:
+            if not isinstance(fact, dict):
+                continue
+            fid = fact.get("fact_id", "<unknown>")
+            fact_keys = set(citation_keys(str(fact.get("citation", ""))))
+            if not fact_keys:
+                errors.append(f"Fact {fid} citation names no recognizable provision")
+            qids = fact.get("associated_question_ids")
+            cids = fact.get("associated_anki_card_ids")
+            if isinstance(qids, list) and isinstance(cids, list) and sorted(qids) != sorted(cids):
+                errors.append(
+                    f"Fact {fid} links different question ids and card ids (card n belongs to question n)"
+                )
+            for qid in qids if isinstance(qids, list) else []:
+                question = questions_by_id.get(qid)
+                if question is None:
+                    continue
+                linked_qids.add(qid)
+                q_keys = set(citation_keys(str(question.get("source_citation", ""))))
+                if not (fact_keys & q_keys):
+                    errors.append(
+                        f"Fact {fid} ({fact.get('citation')}) links question {qid}, which cites a "
+                        f"different provision ({question.get('source_citation')})"
+                    )
+                if fid not in (question.get("fact_ids") or []):
+                    errors.append(f"Fact {fid} links question {qid}, but the question does not name the fact")
+        for qid, question in questions_by_id.items():
+            if qid not in linked_qids:
+                errors.append(f"Question {qid} is not linked from any fact")
+            for fid in question.get("fact_ids") or []:
+                if fid not in known_fact_ids:
+                    errors.append(f"Question {qid} names unknown fact {fid}")
 
     # 15. Anki TSV foreign key validation
     if anki_lines is not None:

@@ -14,8 +14,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.01 provides that a candidate who fails the Georgia Jurisprudence Examination (GAMB) must wait at least 30 days before retaking the examination.",
     "fact_ids": [
-      "FACT-PSI-005",
-      "FACT-RULE-510-2-001"
+      "FACT-RULE-510-2-01-001"
     ]
   },
   {
@@ -33,9 +32,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.01 requires passing the Examination for Professional Practice in Psychology (EPPP) prior to taking the Georgia jurisprudence exam (GAMB).",
     "fact_ids": [
-      "FACT-43-39-8-004",
-      "FACT-PSI-011",
-      "FACT-RULE-510-2-002"
+      "FACT-RULE-510-2-01-002"
     ]
   },
   {
@@ -53,9 +50,7 @@
     "correct_option": "C",
     "explanation": "Under Rule 510-2-.01, after passing the EPPP and the GAMB jurisprudence exam, the final examination requirement for licensure is the Georgia Board Oral Examination.",
     "fact_ids": [
-      "FACT-43-39-8-004",
-      "FACT-PSI-011",
-      "FACT-RULE-510-2-003"
+      "FACT-RULE-510-2-01-003"
     ]
   },
   {
@@ -73,7 +68,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.01(4)(b)1 provides that if the applicant for provisional license is denied, the applicant may petition the Board, within 60 days of the date of the letter of denial, to reconsider the application. After 60 days the file will be closed.",
     "fact_ids": [
-      "FACT-43-39-10-001"
+      "FACT-RULE-510-2-01-004"
     ]
   },
   {
@@ -91,7 +86,7 @@
     "correct_option": "A",
     "explanation": "Under Rule 510-2-.01(5)(b), if the Board requests additional information the applicant has 30 days to respond. (For provisional license applications, Rule 510-2-.01(4)(b)2 adds that failure to respond will result in denial of the application and closing of the applicant's file.)",
     "fact_ids": [
-      "FACT-RULE-510-2-001"
+      "FACT-RULE-510-2-01-001"
     ]
   },
   {
@@ -145,8 +140,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-3 specifies that board members serve five-year terms and until their qualified successors are appointed.",
     "fact_ids": [
-      "FACT-43-39-3-003",
-      "FACT-43-39-3-004"
+      "FACT-43-39-3-003"
     ]
   },
   {
@@ -164,7 +158,6 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-2 provides that no member of the board shall be liable to civil action for any act performed in good faith in the performance of that member's duties as prescribed by law.",
     "fact_ids": [
-      "FACT-43-39-18-001",
       "FACT-43-39-2-001"
     ]
   },
@@ -183,8 +176,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-5 and Rule 510-1-.02 provide that the Board shall elect annually from its members a president and vice-president.",
     "fact_ids": [
-      "FACT-43-39-5-001",
-      "FACT-RULE-510-1-002"
+      "FACT-43-39-5-001"
     ]
   },
   {
@@ -220,7 +212,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-7 mandates that any person who wishes to engage in the practice of psychology in Georgia must obtain a valid license from the Board.",
     "fact_ids": [
-      "FACT-43-39-5-003"
+      "FACT-43-39-7-001"
     ]
   },
   {
@@ -238,7 +230,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-17 restricts the use of the title 'psychologist' (or words implying licensure) strictly to individuals licensed under Title 43, Chapter 39, with limited statutory exceptions.",
     "fact_ids": [
-      "FACT-43-39-6-001"
+      "FACT-43-39-17-001"
     ]
   },
   {
@@ -256,8 +248,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-1(6) defines 'psychological testing' as the use of assessment instruments to measure mental abilities, personality, or neuropsychological functioning and to diagnose/evaluate mental disorders.",
     "fact_ids": [
-      "FACT-43-39-1-001",
-      "FACT-43-39-1-002"
+      "FACT-43-39-1-001"
     ]
   },
   {
@@ -275,8 +266,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-1(3) defines 'neuropsychological functioning' as the psychological manifestations of brain functioning.",
     "fact_ids": [
-      "FACT-43-39-1-003",
-      "FACT-43-39-1-004"
+      "FACT-43-39-1-002"
     ]
   },
   {
@@ -294,7 +284,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-1(2) defines 'mental abilities' as abilities that are psychological in nature and are related to the practice of psychology.",
     "fact_ids": [
-      "FACT-43-39-1-005"
+      "FACT-43-39-1-003"
     ]
   },
   {
@@ -312,7 +302,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-8(b)(2) requires a doctoral degree from a professional training program in applied psychology at an accredited institution recognized by the board. Rule 510-2-.04 adds that all applicants, with the exception of international and I/O applicants, must document graduation from an APA or CPA accredited program.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-43-39-8-001"
     ]
   },
   {
@@ -330,7 +320,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-8(b)(3) requires at least two years of experience in psychology of a type considered by the board to be qualifying in nature.",
     "fact_ids": [
-      "FACT-43-39-8-003"
+      "FACT-43-39-8-002"
     ]
   },
   {
@@ -348,7 +338,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-8 states that an applicant who has failed a board licensing examination within the preceding six months is ineligible for licensure at that time.",
     "fact_ids": [
-      "FACT-43-39-8-005"
+      "FACT-43-39-8-003"
     ]
   },
   {
@@ -366,7 +356,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-8 explicitly specifies good moral character as a mandatory statutory prerequisite for psychology licensure in Georgia.",
     "fact_ids": [
-      "FACT-43-39-8-001"
+      "FACT-43-39-8-004"
     ]
   },
   {
@@ -384,8 +374,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.05 requires a minimum of 1,500 hours of postdoctoral supervised work experience (SWE).",
     "fact_ids": [
-      "FACT-43-39-7-006",
-      "FACT-RULE-510-2-009"
+      "FACT-RULE-510-2-05-001"
     ]
   },
   {
@@ -403,7 +392,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.05 specifies that postdoctoral supervised work experience must be completed in no less than 11 months and no more than 24 months.",
     "fact_ids": [
-      "FACT-RULE-510-2-010"
+      "FACT-RULE-510-2-05-002"
     ]
   },
   {
@@ -421,7 +410,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.05(5)(a)4 requires that the postdoctoral SWE include a minimum of 500 hours of client/patient involvement, defined as including face to face client/patient contact, document review, test scoring, and note/report writing.",
     "fact_ids": [
-      "FACT-RULE-510-2-009"
+      "FACT-RULE-510-2-05-003"
     ]
   },
   {
@@ -439,7 +428,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.05 requires trainees to maintain a weekly log documenting activities, total hours, client/patient involvement hours, and individual supervision hours.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-004"
     ]
   },
   {
@@ -457,7 +446,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.05(4)(a) requires completion of an APA or CPA accredited or APPIC member internship of at least 2000 hours, or an equivalent internship of 2000 hours (an equivalent internship must be completed in no less than 11 and no more than 24 months; I/O internships within 48 months).",
     "fact_ids": [
-      "FACT-RULE-510-2-006"
+      "FACT-RULE-510-2-05-005"
     ]
   },
   {
@@ -475,7 +464,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.05 requires at least 500 hours of direct client contact during the predoctoral internship for clinical and counseling interns; I/O interns are exempt from this direct contact requirement.",
     "fact_ids": [
-      "FACT-RULE-510-2-007"
+      "FACT-RULE-510-2-05-006"
     ]
   },
   {
@@ -493,7 +482,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.05 mandates that at least 80% of internship supervision must be provided by licensed psychologists.",
     "fact_ids": [
-      "FACT-RULE-510-2-008"
+      "FACT-RULE-510-2-05-007"
     ]
   },
   {
@@ -511,7 +500,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(3)(b) provides that the internship/SWE supervisor shall not take primary supervisory responsibility for more than three interns or fellows concurrently without Board approval (I/O supervisors are not so limited).",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-008"
     ]
   },
   {
@@ -529,7 +518,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-14 and Rule 510-9-.01 establish that a temporary license is valid for 12 months from issuance and is non-renewable.",
     "fact_ids": [
-      "FACT-RULE-510-2-012"
+      "FACT-43-39-14-001"
     ]
   },
   {
@@ -547,7 +536,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-14 and Rule 510-9-.02 specify that a provisional license is valid for 24 months (unless an exception is granted by the Board) and is non-renewable.",
     "fact_ids": [
-      "FACT-RULE-510-2-013"
+      "FACT-43-39-14-002"
     ]
   },
   {
@@ -565,7 +554,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.01(1)(g)3 provides that a candidate who fails the subcommittee oral examination is scheduled for a Full Board Exam; a candidate who fails the Full Board oral examination may take a second Full Board Exam after the expiration of a six-month period; and a candidate who fails the second Full Board oral examination will be denied licensure.",
     "fact_ids": [
-      "FACT-RULE-510-2-014"
+      "FACT-RULE-510-2-01-005"
     ]
   },
   {
@@ -583,7 +572,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-7-.03 allows a licensee who will not use the title 'psychologist' in Georgia and will not practice psychology in Georgia to apply for Inactive Status, and provides that a licensee may not use his or her license in the State of Georgia while that license is on Inactive Status. To reactivate, the licensee applies for reinstatement under Rule 510-7-.02.",
     "fact_ids": [
-      "FACT-RULE-510-7-003"
+      "FACT-RULE-510-7-03-001"
     ]
   },
   {
@@ -601,7 +590,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-12 and Rule 510-7-.01 state that Georgia psychology licenses are renewed biennially (every two years).",
     "fact_ids": [
-      "FACT-RULE-510-7-001"
+      "FACT-43-39-12-001"
     ]
   },
   {
@@ -619,8 +608,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-7-.01 specifies that Georgia psychology licenses expire on December 31 of even-numbered years.",
     "fact_ids": [
-      "FACT-43-39-12-001",
-      "FACT-RULE-510-7-001"
+      "FACT-RULE-510-7-01-001"
     ]
   },
   {
@@ -638,7 +626,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-7-.01 provides a late renewal period of 31 days (January 1 through January 31 following expiration) during which a license may be renewed with a penalty fee.",
     "fact_ids": [
-      "FACT-RULE-510-7-001"
+      "FACT-RULE-510-7-01-002"
     ]
   },
   {
@@ -656,7 +644,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-7-.01 provides that a psychologist may not practice after December 31 of an even-numbered year unless the license is in active status; psychologists practicing with an expired license are subject to disciplinary action by the Board.",
     "fact_ids": [
-      "FACT-RULE-510-7-002"
+      "FACT-RULE-510-7-01-003"
     ]
   },
   {
@@ -674,7 +662,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-8-.01 requires 40 continuing education credits per biennium, including a minimum of 6 credits in professional ethics.",
     "fact_ids": [
-      "FACT-RULE-510-8-001"
+      "FACT-RULE-510-8-01-001"
     ]
   },
   {
@@ -692,7 +680,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-8-.01 mandates that the 6 ethics CE credits must be earned through in-person workshops or live synchronous interactive webinars.",
     "fact_ids": [
-      "FACT-RULE-510-8-001"
+      "FACT-RULE-510-8-01-002"
     ]
   },
   {
@@ -710,7 +698,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-8-.01 states that an individual licensed during the first year of the biennium must complete 20 CE credits, including 3 credits in ethics, for the initial renewal.",
     "fact_ids": [
-      "FACT-RULE-510-8-002"
+      "FACT-RULE-510-8-01-003"
     ]
   },
   {
@@ -728,7 +716,7 @@
     "correct_option": "D",
     "explanation": "Board Rule 510-8-.01(3) provides that psychologists licensed by examination or by endorsement during the second year of the biennium will not be required to complete any continuing education credits to renew the license for the first time.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-01-004"
     ]
   },
   {
@@ -746,7 +734,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-8-.03 requires licensees to maintain documentation of completed continuing education activities for four years.",
     "fact_ids": [
-      "FACT-RULE-510-8-004"
+      "FACT-RULE-510-8-03-001"
     ]
   },
   {
@@ -764,7 +752,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-8-.03(3)(a) provides that the licensee may obtain the required continuing education credits within thirty one (31) days; however, the license will not be renewed until the requirements have been met and approved by the Board.",
     "fact_ids": [
-      "FACT-RULE-510-8-004"
+      "FACT-RULE-510-8-03-002"
     ]
   },
   {
@@ -782,7 +770,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-7-.02 allows reinstatement of a lapsed license without re-examination if application is made within one year (12 months) of lapse.",
     "fact_ids": [
-      "FACT-43-39-12-002"
+      "FACT-RULE-510-7-02-001"
     ]
   },
   {
@@ -800,7 +788,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-7-.02 requires an application, documentation of 40 CE hours completed within the preceding two years, and payment of the penalty fee for reinstatement within one year of lapse.",
     "fact_ids": [
-      "FACT-43-39-12-002"
+      "FACT-RULE-510-7-02-002"
     ]
   },
   {
@@ -818,7 +806,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-7-.02 specifies that reinstatement more than 12 months after lapse requires an application, 40 CE hours, and re-examination on both the Georgia Jurisprudence and Oral examinations.",
     "fact_ids": [
-      "FACT-RULE-510-7-002"
+      "FACT-RULE-510-7-02-003"
     ]
   },
   {
@@ -854,7 +842,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-13 empowers the Board to require an impaired licensee to submit to a mental or physical examination by a Board-designated practitioner and to produce medical records.",
     "fact_ids": [
-      "FACT-43-39-13-001"
+      "FACT-43-39-13-002"
     ]
   },
   {
@@ -872,7 +860,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-13 authorizes the Board to summarily suspend a license if a licensee refuses a directed examination and public health, safety, or welfare requires emergency action.",
     "fact_ids": [
-      "FACT-43-39-13-002"
+      "FACT-43-39-13-003"
     ]
   },
   {
@@ -890,7 +878,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-13 provides that results of Board-ordered impairment examinations are admissible in Board disciplinary proceedings notwithstanding any claim of privilege.",
     "fact_ids": [
-      "FACT-43-39-13-003"
+      "FACT-43-39-13-004"
     ]
   },
   {
@@ -908,7 +896,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-27 (felony conviction) and O.C.G.A. § 16-13-111 (controlled substance or marijuana offense) each require the licensed individual to notify the appropriate licensing authority of the conviction within ten days of the conviction.",
     "fact_ids": [
-      "FACT-43-39-13-005"
+      "FACT-43-1-27-001"
     ]
   },
   {
@@ -926,7 +914,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 16-13-111 provides that a first conviction for a controlled substance or marijuana offense results in a license suspension of not less than three months.",
     "fact_ids": [
-      "FACT-16-13-110-001"
+      "FACT-16-13-111-001"
     ]
   },
   {
@@ -944,7 +932,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 16-13-111(b)(2) provides that upon a second or subsequent conviction the licensing authority shall revoke the license.",
     "fact_ids": [
-      "FACT-16-13-111-001"
+      "FACT-16-13-111-002"
     ]
   },
   {
@@ -962,7 +950,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 16-13-111 specifies that failure of a licensed individual to notify the licensing authority of a conviction within 10 days is itself independent grounds for revocation.",
     "fact_ids": [
-      "FACT-16-13-111-001"
+      "FACT-16-13-111-003"
     ]
   },
   {
@@ -980,7 +968,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-13-114 provides that Article 4 of Chapter 13 (licensed-person drug sanctions) applies to offenses committed on or after July 1, 1990.",
     "fact_ids": [
-      "FACT-43-39-1-005"
+      "FACT-16-13-114-001"
     ]
   },
   {
@@ -998,8 +986,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-19 authorizes professional licensing boards to discipline or revoke a license upon conviction of any felony or any crime involving moral turpitude.",
     "fact_ids": [
-      "FACT-43-1-19-001",
-      "FACT-RULE-510-5-015"
+      "FACT-43-1-19-001"
     ]
   },
   {
@@ -1035,7 +1022,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-19 and Rule 510-6-.02 require a finding by a majority of the entire Board to impose disciplinary sanctions.",
     "fact_ids": [
-      "FACT-43-39-13-005"
+      "FACT-43-1-19-003"
     ]
   },
   {
@@ -1053,7 +1040,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19 and § 43-39-13 list authorized administrative sanctions: refuse to grant or renew, suspend, revoke, publicly or privately reprimand, or place on probation.",
     "fact_ids": [
-      "FACT-43-39-1-001"
+      "FACT-43-1-19-004"
     ]
   },
   {
@@ -1071,7 +1058,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.11 requires a psychologist to report to the Board within thirty (30) days any sanctions or disciplinary actions by any other lawful authorities and any voluntary surrender of his/her license to practice psychology in another state.",
     "fact_ids": [
-      "FACT-RULE-510-5-015"
+      "FACT-RULE-510-5-11-001"
     ]
   },
   {
@@ -1107,8 +1094,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 24-5-501(a)(6) lists 'communications between licensed psychologist and patient as provided in Code Section 43-39-16' among the communications excluded from evidence on grounds of public policy. Paragraph (1) is husband and wife, (3) is grand jurors, and (5) is psychiatrist and patient.",
     "fact_ids": [
-      "FACT-24-5-501-001",
-      "FACT-43-39-16-001"
+      "FACT-24-5-501-001"
     ]
   },
   {
@@ -1126,8 +1112,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 24-5-501(a)(5) lists communications between psychiatrist and patient, and (a)(7) lists communications between a licensed clinical social worker, clinical nurse specialist in psychiatric/mental health, licensed marriage and family therapist, or licensed professional counselor and patient.",
     "fact_ids": [
-      "FACT-24-5-501-002",
-      "FACT-43-39-16-001"
+      "FACT-24-5-501-002"
     ]
   },
   {
@@ -1163,7 +1148,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-18 provides that the State Board of Examiners of Psychologists may bring an action to enjoin any person from engaging in the unlicensed practice of psychology.",
     "fact_ids": [
-      "FACT-43-39-15-001"
+      "FACT-43-39-18-001"
     ]
   },
   {
@@ -1181,7 +1166,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-18 provides that it shall not be necessary, in order to obtain the equitable relief described in that Code section, for the board to allege and prove there is no adequate remedy at law.",
     "fact_ids": [
-      "FACT-43-39-15-002"
+      "FACT-43-39-18-002"
     ]
   },
   {
@@ -1199,7 +1184,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-18 provides that the proceeding shall be filed in the county in which such person resides or in the county where the firm or corporation maintains a principal office.",
     "fact_ids": [
-      "FACT-43-39-15-002"
+      "FACT-43-39-18-003"
     ]
   },
   {
@@ -1217,7 +1202,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-10-.02 provides that a business entity may not use in its name any words, letters, titles, or figures that indicate or imply the practice of psychology unless at least one employee or officer of that entity holds a current psychology license.",
     "fact_ids": [
-      "FACT-43-39-19-001"
+      "FACT-RULE-510-10-02-001"
     ]
   },
   {
@@ -1235,7 +1220,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-7 sets forth explicit statutory exemptions: school psychologists in accredited schools (without private fees), university teaching/research (without direct services), grandfathered state employees, religious practitioners, and supervised postdoctoral trainees.",
     "fact_ids": [
-      "FACT-43-39-20-001"
+      "FACT-43-39-7-002"
     ]
   },
   {
@@ -1253,7 +1238,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-10-.01(b) provides that an unlicensed person may not offer direct psychological services or supervise psychological services, including for training purposes, regardless of fee or remuneration.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-001"
     ]
   },
   {
@@ -1271,7 +1256,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-10-.01(f) provides that an unlicensed person may not perform psychological services at the direction of a licensed psychologist as an independent contractor.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-002"
     ]
   },
   {
@@ -1325,7 +1310,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-3-.01 provides for licensure by endorsement for applicants licensed in other jurisdictions who meet Georgia statutory and rule equivalency standards.",
     "fact_ids": [
-      "FACT-RULE-510-3-001"
+      "FACT-RULE-510-3-01-001"
     ]
   },
   {
@@ -1343,7 +1328,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-3-.02(b) describes a Senior Psychologist as a person who has been licensed for 10 or more years; the applicant must have been licensed for 10 years in a jurisdiction of the United States or Canada.",
     "fact_ids": [
-      "FACT-RULE-510-3-001"
+      "FACT-RULE-510-3-02-001"
     ]
   },
   {
@@ -1361,7 +1346,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-3-.02 provides that holders of the ASPPB Certificate of Professional Qualification (CPQ) meet basic doctoral and experience requirements but must pass the Georgia Jurisprudence and Oral Examinations.",
     "fact_ids": [
-      "FACT-RULE-510-3-002"
+      "FACT-RULE-510-3-02-002"
     ]
   },
   {
@@ -1397,7 +1382,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 19-7-5 defines a 'child' as any person under 18 years of age.",
     "fact_ids": [
-      "FACT-19-7-5-010"
+      "FACT-19-7-5-002"
     ]
   },
   {
@@ -1415,7 +1400,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 19-7-5(b)(5) defines 'child abuse' to include (A) physical injury or death inflicted upon a child by a parent, guardian, legal custodian, or other person responsible for the care of such child by other than accidental means (physical forms of discipline may be used as long as there is no physical injury to the child); (B) neglect of a child by such a person; (C) emotional abuse of a child; (D) sexual abuse or sexual exploitation of a child; and the further categories the paragraph lists.",
     "fact_ids": [
-      "FACT-19-7-5-004"
+      "FACT-19-7-5-003"
     ]
   },
   {
@@ -1487,7 +1472,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-6-5.1 defines 'sexual contact' as any contact involving the intimate parts of either person for the purpose of sexual gratification.",
     "fact_ids": [
-      "FACT-16-6-5-1-001"
+      "FACT-16-6-5.1-001"
     ]
   },
   {
@@ -1505,7 +1490,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 16-6-5.1(a)(6) defines 'psychotherapy' as the professional treatment or counseling of a mental or emotional illness, symptom, or condition.",
     "fact_ids": [
-      "FACT-16-6-5-1-001"
+      "FACT-16-6-5.1-002"
     ]
   },
   {
@@ -1523,7 +1508,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 16-6-5.1 defines 'intimate parts' as the genital area, groin, inner thighs, buttocks, or breasts.",
     "fact_ids": [
-      "FACT-16-6-5-1-001"
+      "FACT-16-6-5.1-003"
     ]
   },
   {
@@ -1541,7 +1526,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 31-7-160 defines a 'health service provider psychologist' as a licensed psychologist meeting training and experience standards who provides direct preventive, assessment, or therapeutic services to impaired or at-risk individuals.",
     "fact_ids": [
-      "FACT-31-7-161-001"
+      "FACT-31-7-160-001"
     ]
   },
   {
@@ -1559,7 +1544,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 31-7-160(2) defines a 'psychologist's order' as an order issued by a health service provider psychologist for the care and treatment rendered to a person in a medical facility or institution, including admission and discharge. Such care and treatment does not include the ordering or prescribing of medications, nursing assessments or interventions, or medical procedures.",
     "fact_ids": [
-      "FACT-31-7-162-001"
+      "FACT-31-7-160-002"
     ]
   },
   {
@@ -1595,7 +1580,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 31-7-162 requires two supportive letters of recommendation from health service providers in psychology.",
     "fact_ids": [
-      "FACT-31-7-162-001"
+      "FACT-31-7-162-002"
     ]
   },
   {
@@ -1613,7 +1598,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 31-7-162 requires that a substantial portion of the qualifying health-service experience be completed in an inpatient facility setting.",
     "fact_ids": [
-      "FACT-31-7-162-001"
+      "FACT-31-7-162-003"
     ]
   },
   {
@@ -1649,7 +1634,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 31-7-161(b) authorizes a health service provider psychologist to issue a psychologist's order to a registered professional nurse or a licensed practical nurse, who shall have the authority to execute it and may confer with the psychologist prior to executing the order.",
     "fact_ids": [
-      "FACT-31-7-161-001"
+      "FACT-31-7-161-002"
     ]
   },
   {
@@ -1667,7 +1652,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 31-7-165 provides that when any health service provider psychologist is denied staff privileges or is removed from the medical or professional staff, such action shall be reported by the facility to the State Board of Examiners of Psychologists.",
     "fact_ids": [
-      "FACT-31-7-161-001"
+      "FACT-31-7-165-001"
     ]
   },
   {
@@ -1685,8 +1670,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 37-3-41 requires that a physician personally examine the individual within the 48 hours immediately preceding the execution of an involuntary admission certificate.",
     "fact_ids": [
-      "FACT-37-3-41-001",
-      "FACT-37-3-41-002"
+      "FACT-37-3-41-001"
     ]
   },
   {
@@ -1704,7 +1688,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 37-3-41 provides that a physician's involuntary admission certificate expires seven days after its date of execution.",
     "fact_ids": [
-      "FACT-37-3-41-003"
+      "FACT-37-3-41-002"
     ]
   },
   {
@@ -1722,7 +1706,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 37-3-41 requires a peace officer who receives a physician's certificate to take the person into custody within 72 hours.",
     "fact_ids": [
-      "FACT-37-3-41-004"
+      "FACT-37-3-41-003"
     ]
   },
   {
@@ -1740,7 +1724,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 37-3-41 provides that a court order for involuntary examination without a physician certificate requires affidavits from at least two persons.",
     "fact_ids": [
-      "FACT-37-3-41-005"
+      "FACT-37-3-41-004"
     ]
   },
   {
@@ -1758,7 +1742,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 37-3-41 requires that the affiants for a court order have personally observed the individual within the preceding 48 hours.",
     "fact_ids": [
-      "FACT-37-3-41-006"
+      "FACT-37-3-41-001"
     ]
   },
   {
@@ -1776,7 +1760,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 37-3-41(b) provides that the court order shall expire seven days after it is executed.",
     "fact_ids": [
-      "FACT-37-3-41-001"
+      "FACT-37-3-41-005"
     ]
   },
   {
@@ -1794,7 +1778,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 1.01 (adopted in Rule 510-4-.02) requires psychologists who learn of misuse or misrepresentation of their work to take reasonable steps to correct or minimize it.",
     "fact_ids": [
-      "FACT-RULE-510-4-001"
+      "FACT-APA-1-01-001"
     ]
   },
   {
@@ -1812,7 +1796,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 1.02 (Rule 510-4-.02) directs psychologists whose ethical responsibilities conflict with law to make known their commitment to the Ethics Code and take steps to resolve the conflict; if unresolvable, they may adhere to the requirements of the law.",
     "fact_ids": [
-      "FACT-RULE-510-4-002"
+      "FACT-APA-1-02-001"
     ]
   },
   {
@@ -1830,7 +1814,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 1.05 (Rule 510-4-.02) provides that if an apparent ethical violation has substantially harmed or is likely to substantially harm a person or organization and is not appropriate for informal resolution or is not resolved properly in that fashion, psychologists take further action appropriate to the situation. Such action might include referral to state or national committees on professional ethics, to state licensing boards, or to the appropriate institutional authorities.",
     "fact_ids": [
-      "FACT-RULE-510-4-001"
+      "FACT-APA-1-05-001"
     ]
   },
   {
@@ -1848,7 +1832,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 1.06 and Rule 510-5-.10 provide that failure to cooperate with an ethics investigation or Board inquiry is itself an independent ethical and regulatory violation.",
     "fact_ids": [
-      "FACT-RULE-510-4-002"
+      "FACT-APA-1-06-001"
     ]
   },
   {
@@ -1866,7 +1850,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 2.01 (Rule 510-4-.02) specifies that psychologists provide services within the boundaries of their competence based on education, training, supervised experience, consultation, study, or professional experience.",
     "fact_ids": [
-      "FACT-RULE-510-4-003"
+      "FACT-APA-2-01-001"
     ]
   },
   {
@@ -1884,7 +1868,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 2.02 (adopted by Rule 510-4-.02) provides that in emergencies, when psychologists provide services to individuals for whom other mental health services are not available and for which they have not obtained the necessary training, they may provide such services in order to ensure that services are not denied. The services are discontinued as soon as the emergency has ended or appropriate services are available.",
     "fact_ids": [
-      "FACT-RULE-510-4-004"
+      "FACT-APA-2-02-001"
     ]
   },
   {
@@ -1902,7 +1886,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 2.03 (Rule 510-4-.02) requires psychologists to undertake ongoing efforts to develop and maintain their professional competence.",
     "fact_ids": [
-      "FACT-RULE-510-4-005"
+      "FACT-APA-2-03-001"
     ]
   },
   {
@@ -1920,7 +1904,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 2.05 (Rule 510-4-.02) requires psychologists delegating work to avoid delegating to persons with multiple relationships and to authorize only services they are competent to perform.",
     "fact_ids": [
-      "FACT-RULE-510-4-006"
+      "FACT-APA-2-05-001"
     ]
   },
   {
@@ -1938,7 +1922,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 3.01 (Rule 510-4-.02) prohibits unfair discrimination based on age, gender, gender identity, race, ethnicity, culture, national origin, religion, sexual orientation, disability, socioeconomic status, or any basis proscribed by law.",
     "fact_ids": [
-      "FACT-RULE-510-4-007"
+      "FACT-APA-3-01-001"
     ]
   },
   {
@@ -1956,7 +1940,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 3.05 (Rule 510-4-.02) requires psychologists to refrain from entering multiple relationships that could reasonably be expected to impair objectivity, competence, or effectiveness, or cause exploitation or harm.",
     "fact_ids": [
-      "FACT-RULE-510-4-008"
+      "FACT-APA-3-05-001"
     ]
   },
   {
@@ -1974,7 +1958,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 3.07 (Rule 510-4-.02) requires psychologists providing third-party-requested services to clarify at the outset the nature of the relationship, who the client is, probable uses of findings, and limits of confidentiality.",
     "fact_ids": [
-      "FACT-RULE-510-4-009"
+      "FACT-APA-3-07-001"
     ]
   },
   {
@@ -1992,7 +1976,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 10.01(a) (adopted by Rule 510-4-.02) requires psychologists, when obtaining informed consent to therapy as required in Standard 3.10, to inform clients/patients as early as is feasible about the nature and anticipated course of therapy, fees, involvement of third parties, and limits of confidentiality, and to provide sufficient opportunity for the client/patient to ask questions and receive answers.",
     "fact_ids": [
-      "FACT-RULE-510-4-010"
+      "FACT-APA-10-01-001"
     ]
   },
   {
@@ -2010,7 +1994,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 3.12 (Rule 510-4-.02) requires psychologists to make reasonable efforts to facilitate service continuation in the event psychological services are interrupted by factors such as illness, death, unavailability, relocation, or financial limitations.",
     "fact_ids": [
-      "FACT-RULE-510-4-011"
+      "FACT-APA-3-12-001"
     ]
   },
   {
@@ -2028,7 +2012,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 4.01 (Rule 510-4-.02) provides that psychologists have a primary obligation and must take reasonable precautions to protect confidential information.",
     "fact_ids": [
-      "FACT-RULE-510-4-012"
+      "FACT-APA-4-01-001"
     ]
   },
   {
@@ -2046,7 +2030,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 4.02 (Rule 510-4-.02) requires psychologists to discuss the relevant limits of confidentiality at the outset of the relationship and thereafter as new circumstances warrant.",
     "fact_ids": [
-      "FACT-RULE-510-4-013"
+      "FACT-APA-4-02-001"
     ]
   },
   {
@@ -2064,7 +2048,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 4.03 (Rule 510-4-.02) requires psychologists to obtain permission from clients or their legal representatives prior to recording voices or images.",
     "fact_ids": [
-      "FACT-RULE-510-4-014"
+      "FACT-APA-4-03-001"
     ]
   },
   {
@@ -2082,7 +2066,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 4.05(b) (Rule 510-4-.02) permits disclosure of confidential information without consent only as mandated by law, or where permitted by law for a valid purpose such as to (1) provide needed professional services; (2) obtain appropriate professional consultations; (3) protect the client/patient, psychologist, or others from harm; or (4) obtain payment for services, in which instance disclosure is limited to the minimum that is necessary to achieve the purpose.",
     "fact_ids": [
-      "FACT-RULE-510-4-015"
+      "FACT-APA-4-05-001"
     ]
   },
   {
@@ -2100,7 +2084,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 4.06 (Rule 510-4-.02) requires that when consulting with colleagues, psychologists do not disclose confidential identifying information without prior consent and disclose information only to the extent necessary.",
     "fact_ids": [
-      "FACT-RULE-510-4-016"
+      "FACT-APA-4-06-001"
     ]
   },
   {
@@ -2118,7 +2102,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 5.02(c) (Rule 510-4-.02) provides that paid advertisements regarding psychologists' services must be identified or clearly recognizable as such.",
     "fact_ids": [
-      "FACT-RULE-510-4-017"
+      "FACT-APA-5-02-001"
     ]
   },
   {
@@ -2136,7 +2120,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 5.05 (Rule 510-4-.02) prohibits psychologists from soliciting testimonials from current therapy clients or other persons who because of particular circumstances are vulnerable to undue influence.",
     "fact_ids": [
-      "FACT-RULE-510-4-018"
+      "FACT-APA-5-05-001"
     ]
   },
   {
@@ -2154,7 +2138,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 5.06 (Rule 510-4-.02) prohibits uninvited in-person solicitation of business from actual or potential therapy clients, except for collateral contacts to implement therapy or disaster/community outreach.",
     "fact_ids": [
-      "FACT-RULE-510-4-019"
+      "FACT-APA-5-06-001"
     ]
   },
   {
@@ -2172,7 +2156,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 6.03 (Rule 510-4-.02) explicitly provides that psychologists may not withhold records under their control that are requested and needed for a client's emergency treatment solely because payment has not been received.",
     "fact_ids": [
-      "FACT-RULE-510-4-020"
+      "FACT-APA-6-03-001"
     ]
   },
   {
@@ -2190,7 +2174,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 6.04 (Rule 510-4-.02) requires that as early as feasible in a professional or scientific relationship, psychologists and recipients reach an agreement specifying compensation and billing arrangements.",
     "fact_ids": [
-      "FACT-RULE-510-4-021"
+      "FACT-APA-6-04-001"
     ]
   },
   {
@@ -2208,7 +2192,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 6.05 (Rule 510-4-.02) permits bartering with clients only if it is not clinically contraindicated and the resulting arrangement is not exploitative.",
     "fact_ids": [
-      "FACT-RULE-510-4-022"
+      "FACT-APA-6-05-001"
     ]
   },
   {
@@ -2226,7 +2210,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 6.06 (Rule 510-4-.02) requires reports to payers to accurately state the nature of the service provided, fees, identity of the provider, findings, and diagnosis.",
     "fact_ids": [
-      "FACT-RULE-510-4-023"
+      "FACT-APA-6-06-001"
     ]
   },
   {
@@ -2244,7 +2228,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 7.04 (Rule 510-4-.02) prohibits requiring students to disclose personal sexual history unless clearly identified in program admissions materials or necessary to evaluate an impaired student.",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-APA-7-04-001"
     ]
   },
   {
@@ -2262,7 +2246,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 7.05 (Rule 510-4-.02) prohibits faculty who are responsible for evaluating students' academic performance from personally providing mandatory psychotherapy to those students.",
     "fact_ids": [
-      "FACT-RULE-510-4-025"
+      "FACT-APA-7-05-001"
     ]
   },
   {
@@ -2280,7 +2264,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 7.07 (Rule 510-4-.02) strictly prohibits psychologists from engaging in sexual relationships with students or supervisees who are in their department, agency, or training center or over whom they have evaluative authority.",
     "fact_ids": [
-      "FACT-RULE-510-4-026"
+      "FACT-APA-7-07-001"
     ]
   },
   {
@@ -2298,7 +2282,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 8.05 (Rule 510-4-.02) permits dispensing with informed consent only where research would not reasonably be expected to create distress or harm (e.g. normal educational practices, anonymous questionnaires, naturalistic observation) or where permitted by law.",
     "fact_ids": [
-      "FACT-RULE-510-4-027"
+      "FACT-APA-8-05-001"
     ]
   },
   {
@@ -2316,7 +2300,7 @@
     "correct_option": "D",
     "explanation": "APA Ethics Code Standard 8.07 (Rule 510-4-.02) explicitly forbids deception in research that is reasonably expected to cause physical pain or severe emotional distress.",
     "fact_ids": [
-      "FACT-RULE-510-4-028"
+      "FACT-APA-8-07-001"
     ]
   },
   {
@@ -2334,7 +2318,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 8.07 (Rule 510-4-.02) requires psychologists to explain any deception as early as feasible (preferably at conclusion of participation, but no later than data collection conclusion) and permit participants to withdraw their data.",
     "fact_ids": [
-      "FACT-RULE-510-4-029"
+      "FACT-APA-8-07-002"
     ]
   },
   {
@@ -2352,7 +2336,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 8.11 (Rule 510-4-.02) provides that psychologists do not present portions of another's work or data as their own, even if the other work or data source is cited occasionally.",
     "fact_ids": [
-      "FACT-RULE-510-4-030"
+      "FACT-APA-8-11-001"
     ]
   },
   {
@@ -2370,7 +2354,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 8.12 (Rule 510-4-.02) provides that except under exceptional circumstances, a student is listed as principal author on any multiple-authored article substantially based on the student's doctoral dissertation.",
     "fact_ids": [
-      "FACT-RULE-510-4-031"
+      "FACT-APA-8-12-001"
     ]
   },
   {
@@ -2388,7 +2372,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 9.01 (Rule 510-4-.02) requires psychologists to base opinions contained in recommendations, reports, and evaluative statements on information and techniques sufficient to substantiate their findings.",
     "fact_ids": [
-      "FACT-RULE-510-4-032"
+      "FACT-APA-9-01-001"
     ]
   },
   {
@@ -2406,7 +2390,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 9.04 (Rule 510-4-.02) defines 'test data' as raw and scaled scores, client/patient responses to test questions or stimuli, and psychologists' notes and recordings concerning client statements and behavior during examination.",
     "fact_ids": [
-      "FACT-RULE-510-4-033"
+      "FACT-APA-9-04-001"
     ]
   },
   {
@@ -2424,7 +2408,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 9.04 (Rule 510-4-.02) provides that in the absence of a client/patient release, psychologists provide test data only as required by law or court order.",
     "fact_ids": [
-      "FACT-RULE-510-4-034"
+      "FACT-APA-9-04-002"
     ]
   },
   {
@@ -2442,7 +2426,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 9.02 (Rule 510-4-.02) requires assessment instruments to have established validity and reliability for the population tested; when validity/reliability is not established, psychologists describe strengths and limitations of test results.",
     "fact_ids": [
-      "FACT-RULE-510-4-035"
+      "FACT-APA-9-02-001"
     ]
   },
   {
@@ -2460,7 +2444,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 9.08 (Rule 510-4-.02) prohibits psychologists from basing assessment decisions, interventions, or recommendations on outdated tests or obsolete test data.",
     "fact_ids": [
-      "FACT-RULE-510-4-036"
+      "FACT-APA-9-08-001"
     ]
   },
   {
@@ -2478,7 +2462,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 9.11 (Rule 510-4-.02) defines 'test materials' as manuals, instruments, protocols, and test questions or stimuli, explicitly excluding test data as defined in Standard 9.04.",
     "fact_ids": [
-      "FACT-RULE-510-4-037"
+      "FACT-APA-9-11-001"
     ]
   },
   {
@@ -2496,7 +2480,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 9.11 (Rule 510-4-.02) requires psychologists to make reasonable efforts to maintain the integrity and security of test materials consistent with law and contractual obligations.",
     "fact_ids": [
-      "FACT-RULE-510-4-038"
+      "FACT-APA-9-11-002"
     ]
   },
   {
@@ -2514,7 +2498,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 9.07 (Rule 510-4-.02) prohibits psychologists from promoting the use of psychological assessment techniques by unqualified persons, except when conducted for training purposes with appropriate supervision.",
     "fact_ids": [
-      "FACT-RULE-510-4-033"
+      "FACT-APA-9-07-001"
     ]
   },
   {
@@ -2532,7 +2516,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 9.10 (Rule 510-4-.02) requires psychologists to take reasonable steps to ensure that explanations of results are given, unless the nature of the relationship precludes providing an explanation (e.g. employment screening) and this was clearly explained to the person in advance.",
     "fact_ids": [
-      "FACT-RULE-510-4-036"
+      "FACT-APA-9-10-001"
     ]
   },
   {
@@ -2550,7 +2534,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 10.01 (Rule 510-4-.02) mandates that informed consent to therapy inform clients about the nature and anticipated course of therapy, fees, involvement of third parties, and limits of confidentiality.",
     "fact_ids": [
-      "FACT-RULE-510-4-011"
+      "FACT-APA-10-01-002"
     ]
   },
   {
@@ -2568,7 +2552,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients.",
     "fact_ids": [
-      "FACT-RULE-510-5-003"
+      "FACT-APA-10-05-001"
     ]
   },
   {
@@ -2586,7 +2570,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 10.06 (Rule 510-4-.02) strictly prohibits sexual intimacies with individuals known to be close relatives, guardians, or significant others of current clients/patients.",
     "fact_ids": [
-      "FACT-RULE-510-4-026"
+      "FACT-APA-10-06-001"
     ]
   },
   {
@@ -2604,7 +2588,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 10.07 (Rule 510-4-.02) states that psychologists do not accept as therapy clients/patients persons with whom they have engaged in sexual intimacies.",
     "fact_ids": [
-      "FACT-RULE-510-4-027"
+      "FACT-APA-10-07-001"
     ]
   },
   {
@@ -2622,7 +2606,7 @@
     "correct_option": "A",
     "explanation": "APA Ethics Code Standard 10.08 (Rule 510-4-.02) prohibits sexual intimacies with former clients/patients for at least two years after cessation or termination of therapy.",
     "fact_ids": [
-      "FACT-RULE-510-4-028"
+      "FACT-APA-10-08-001"
     ]
   },
   {
@@ -2640,7 +2624,7 @@
     "correct_option": "B",
     "explanation": "APA Ethics Code Standard 10.08 (Rule 510-4-.02) explicitly places the burden on the psychologist to demonstrate that there has been no exploitation, in light of all relevant factors.",
     "fact_ids": [
-      "FACT-RULE-510-4-028"
+      "FACT-APA-10-08-002"
     ]
   },
   {
@@ -2658,7 +2642,7 @@
     "correct_option": "C",
     "explanation": "APA Ethics Code Standard 10.10 (Rule 510-4-.02) directs psychologists to terminate therapy when it becomes reasonably clear that the client no longer needs the service, is not likely to benefit, or is being harmed, and permits termination if threatened or endangered by the client.",
     "fact_ids": [
-      "FACT-RULE-510-4-030"
+      "FACT-APA-10-10-001"
     ]
   },
   {
@@ -2676,7 +2660,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.01 establishes that Chapter 510-4 (Code of Ethics) and Chapter 510-5 (Supplemental Code of Conduct) constitute the ethical standards and rules of conduct for Georgia psychologists.",
     "fact_ids": [
-      "FACT-RULE-510-4-001"
+      "FACT-RULE-510-5-01-001"
     ]
   },
   {
@@ -2694,7 +2678,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.01 provides that the Georgia Code of Ethics and Code of Conduct apply to all licensees and applicants for licensure, including conduct during education, training, and employment required for licensure.",
     "fact_ids": [
-      "FACT-RULE-510-4-001"
+      "FACT-RULE-510-5-01-002"
     ]
   },
   {
@@ -2712,7 +2696,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.02(1)(b) provides that the client is a corporate entity or other organization when the professional contract is to provide services of benefit primarily to the organization rather than to individuals, unless the contract specifies otherwise.",
     "fact_ids": [
-      "FACT-RULE-510-5-012"
+      "FACT-RULE-510-5-02-001"
     ]
   },
   {
@@ -2730,7 +2714,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.02(9) defines 'telepsychology' as the provision of psychological services using telecommunication technologies, which include but are not limited to telephone, mobile devices, interactive videoconferencing, e-mail, chat, text, and Internet.",
     "fact_ids": [
-      "FACT-RULE-510-5-013"
+      "FACT-RULE-510-5-02-002"
     ]
   },
   {
@@ -2748,7 +2732,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.07 requires any individual practicing telepsychology with clients located in Georgia to possess a current, active Georgia psychology license or valid PSYPACT authorization to practice interjurisdictional telepsychology (APIT).",
     "fact_ids": [
-      "FACT-RULE-510-5-008"
+      "FACT-RULE-510-5-07-001"
     ]
   },
   {
@@ -2766,7 +2750,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.07 specifies that telepsychology services must adhere to the exact same legal, ethical, and clinical practice standards as in-person psychological practice in Georgia.",
     "fact_ids": [
-      "FACT-RULE-510-5-009"
+      "FACT-RULE-510-5-07-002"
     ]
   },
   {
@@ -2784,7 +2768,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.07 and PSYPACT rules establish that interjurisdictional telepsychology requires an ASPPB E.Passport and Authority to Practice Interjurisdictional Telepsychology (APIT).",
     "fact_ids": [
-      "FACT-RULE-510-5-010"
+      "FACT-RULE-510-5-07-003"
     ]
   },
   {
@@ -2802,7 +2786,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-9-.03(2)(d) requires the items in (a) and (b) (the Interjurisdictional Practice Certificate and the Temporary Authorization to Practice) to be renewed annually to continue practice.",
     "fact_ids": [
-      "FACT-43-39-7-009"
+      "FACT-RULE-510-9-03-001"
     ]
   },
   {
@@ -2820,7 +2804,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.05 requires an impaired psychologist who is in an active professional relationship to terminate appropriately, notify the client in writing, and assist the client in finding alternative professional services.",
     "fact_ids": [
-      "FACT-43-39-7-010"
+      "FACT-RULE-510-5-05-001"
     ]
   },
   {
@@ -2838,7 +2822,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.05 authorizes the Board to require an impaired licensee to undergo physical/mental examination, produce records, refer to a Colleague Assistance Program, undergo rehabilitation, and accept practice restrictions.",
     "fact_ids": [
-      "FACT-43-39-13-002"
+      "FACT-RULE-510-5-05-002"
     ]
   },
   {
@@ -2856,7 +2840,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.05(2)(d) provides that if, at any point during the process of evaluation or rehabilitation, the licensee or applicant refuses or fails to comply with the procedure, such conduct may constitute the basis for the imposition of disciplinary sanctions.",
     "fact_ids": [
-      "FACT-43-39-13-002"
+      "FACT-RULE-510-5-05-003"
     ]
   },
   {
@@ -2874,7 +2858,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.04 requires psychological records for adult clients to be retained for a minimum of seven (7) years after the last date of professional service.",
     "fact_ids": [
-      "FACT-RULE-510-5-001"
+      "FACT-RULE-510-5-04-001"
     ]
   },
   {
@@ -2892,7 +2876,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.04(2) provides that for minors the record period is extended until three years after the age of majority, or at least for seven years after the last date of service delivery, whichever is later.",
     "fact_ids": [
-      "FACT-RULE-510-5-002"
+      "FACT-RULE-510-5-04-002"
     ]
   },
   {
@@ -2910,7 +2894,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.04 enumerates required record components: identifying and contact information, fee/billing records, informed consent, diagnosis/clinical basis, treatment plan, dates and nature of services, interventions, and assessment results.",
     "fact_ids": [
-      "FACT-RULE-510-5-003"
+      "FACT-RULE-510-5-04-003"
     ]
   },
   {
@@ -2928,7 +2912,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.06(2)(c) provides that psychologists shall continue to treat as confidential information regarding clients/patients after the professional relationship between the psychologist and the client/patient has ceased.",
     "fact_ids": [
-      "FACT-RULE-510-5-001"
+      "FACT-RULE-510-5-06-001"
     ]
   },
   {
@@ -2946,7 +2930,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.06(3)(a)5 requires the psychologist to provide a minimum of one hour of supervision for every 20 hours of face-to-face clinical contact.",
     "fact_ids": [
-      "FACT-RULE-510-5-002"
+      "FACT-RULE-510-5-06-002"
     ]
   },
   {
@@ -2964,7 +2948,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.06(3)(a)5 provides that the psychologist shall not take primary supervisory responsibility for more than three supervisees engaged in psychological services concurrently without Board approval.",
     "fact_ids": [
-      "FACT-RULE-510-5-003"
+      "FACT-RULE-510-5-06-003"
     ]
   },
   {
@@ -2982,7 +2966,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.06 mandates that the supervising psychologist personally determine and formulate all diagnoses for clients seen by a supervisee.",
     "fact_ids": [
-      "FACT-RULE-510-5-004"
+      "FACT-RULE-510-5-06-004"
     ]
   },
   {
@@ -3000,7 +2984,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.06 requires that the selection and interpretation of psychological tests remain the non-delegable responsibility of the supervising psychologist.",
     "fact_ids": [
-      "FACT-RULE-510-5-005"
+      "FACT-RULE-510-5-06-005"
     ]
   },
   {
@@ -3018,7 +3002,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.06(3)(a)4 requires the supervisee to fully inform the patient or client of his or her role as supervisee and of the right of the patient or client to confer with the supervising psychologist with regard to any aspect of the services, care, treatment, evaluation, or tests being performed.",
     "fact_ids": [
-      "FACT-RULE-510-5-006"
+      "FACT-RULE-510-5-06-006"
     ]
   },
   {
@@ -3036,7 +3020,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.06 provides that the supervising psychologist retains full, complete, and ultimate professional authority and legal responsibility for all acts and services rendered by a supervisee.",
     "fact_ids": [
-      "FACT-RULE-510-5-007"
+      "FACT-RULE-510-5-06-007"
     ]
   },
   {
@@ -3054,7 +3038,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.08 requires forensic psychologists to conduct a personal examination before testifying regarding psychological characteristics, unless examination is not feasible despite reasonable efforts, in which case they must clarify the impact and limit their conclusions.",
     "fact_ids": [
-      "FACT-RULE-510-4-037"
+      "FACT-RULE-510-5-08-001"
     ]
   },
   {
@@ -3072,7 +3056,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.08(6) provides that the definition of \"working in good faith\" shall be based on compliance with the APA's 2010 \"Guidelines for Child Custody Evaluations in Family Law Proceedings.\"",
     "fact_ids": [
-      "FACT-RULE-510-5-011"
+      "FACT-RULE-510-5-08-002"
     ]
   },
   {
@@ -3090,7 +3074,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.08 states that whether a court-appointed child custody evaluator acted in bad faith is determined exclusively by the judge presiding over the case.",
     "fact_ids": [
-      "FACT-RULE-510-5-011"
+      "FACT-RULE-510-5-08-003"
     ]
   },
   {
@@ -3108,7 +3092,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.10(1)(b)1 provides that a licensee may not supervise or employ in any capacity an individual who has voluntarily surrendered his/her license to practice psychology in this or any other state. Under (1)(c), the Board may waive or modify the restriction, in its discretion, upon a showing of extraordinary circumstances.",
     "fact_ids": [
-      "FACT-RULE-510-5-016"
+      "FACT-RULE-510-5-10-001"
     ]
   },
   {
@@ -3126,7 +3110,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.10(1)(b) provides that a licensee may not supervise or employ in any capacity an individual who has (1) voluntarily surrendered a license to practice psychology in this or any other state; (2) been disciplined by this Board pursuant to O.C.G.A. § 43-1-19 and/or § 43-39-13; (3) been disciplined by any other lawful licensing authority; or (4) been convicted of a felony, and/or is under criminal probation. Under (1)(c) the Board may waive or modify the rule upon a showing of extraordinary circumstances.",
     "fact_ids": [
-      "FACT-RULE-510-5-016"
+      "FACT-RULE-510-5-10-002"
     ]
   },
   {
@@ -3144,7 +3128,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-9-.03(1)(a) requires that, at least 5 days before the intended practice, the individual notifies the Board of their intent to practice in Georgia with dates, address, and nature of intended practice.",
     "fact_ids": [
-      "FACT-43-39-7-009"
+      "FACT-RULE-510-9-03-002"
     ]
   },
   {
@@ -3162,7 +3146,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-9-.03 limits temporary practice by an out-of-state licensee to a maximum of 30 days per calendar year.",
     "fact_ids": [
-      "FACT-43-39-7-009"
+      "FACT-RULE-510-9-03-003"
     ]
   },
   {
@@ -3180,7 +3164,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-9-.03(1)(c) exempts the activities and services of a nonresident who renders consulting or other psychological services in cooperation with the American Red Cross, the International Critical Incident Stress Foundation, or as a member of the Disaster Response Network of the American Psychological Association or the Georgia Psychological Association or other nationally recognized disaster response networks. The Board shall be informed prior, if possible, to the initiation of the services.",
     "fact_ids": [
-      "FACT-43-39-7-010"
+      "FACT-RULE-510-9-03-004"
     ]
   },
   {
@@ -3198,7 +3182,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-9-.03 provides that temporary in-person face-to-face practice under PSYPACT requires an ASPPB Interjurisdictional Practice Certificate (IPC) and PSYPACT Temporary Authorization to Practice (TAP).",
     "fact_ids": [
-      "FACT-RULE-510-9-001"
+      "FACT-RULE-510-9-03-005"
     ]
   },
   {
@@ -3216,7 +3200,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-9-.03 and PSYPACT compact rules allow psychologists holding TAP to practice in-person in a receiving compact state for up to 30 days per calendar year.",
     "fact_ids": [
-      "FACT-RULE-510-9-001"
+      "FACT-RULE-510-9-03-006"
     ]
   },
   {
@@ -3234,7 +3218,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-10-.01 prohibits an unlicensed individual from rendering psychological services for a fee or remuneration in Georgia.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-003"
     ]
   },
   {
@@ -3252,7 +3236,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-10-.04 provides that nothing in the chapter shall prohibit a person with a license issued by another professional board from engaging in any activity for which that person is currently authorized by state law to practice, and that persons practicing acts exempted under O.C.G.A. § 43-39-7 shall not be considered to be unlawfully practicing psychology.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-04-001"
     ]
   },
   {
@@ -3270,7 +3254,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-10-.01 prohibits an unlicensed person from using any title or description tending to convey the impression that they are licensed to practice psychology in Georgia.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-004"
     ]
   },
   {
@@ -3288,7 +3272,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-10-.03 provides that psychological tests are administered and interpreted by a currently licensed psychologist, and that students, trainees or assistants who satisfy the requisite statutory and rule requirements may administer and interpret psychological tests under the direct supervision of a currently licensed psychologist.",
     "fact_ids": [
-      "FACT-43-39-1-002"
+      "FACT-RULE-510-10-03-001"
     ]
   },
   {
@@ -3306,7 +3290,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.01 provides that after three failed EPPP attempts, an applicant must complete 3 semester hours of coursework or 15 CE hours before being permitted to retake the exam (attempts 4-6).",
     "fact_ids": [
-      "FACT-RULE-510-2-001"
+      "FACT-RULE-510-2-01-006"
     ]
   },
   {
@@ -3324,7 +3308,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.01 requires an applicant who fails the EPPP six times to complete 9 semester hours of graduate coursework before retaking the examination.",
     "fact_ids": [
-      "FACT-RULE-510-2-001"
+      "FACT-RULE-510-2-01-007"
     ]
   },
   {
@@ -3342,7 +3326,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.06 provides that an approved application for licensure remains valid for one year from the date of approval or one year from the date of completion of postdoctoral SWE.",
     "fact_ids": [
-      "FACT-RULE-510-2-016"
+      "FACT-RULE-510-2-06-001"
     ]
   },
   {
@@ -3360,7 +3344,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.01(1)(g)2 provides that a licensure candidate can be scheduled to take the Georgia Jurisprudence Examination after passing the two-part national licensing exam (EPPP) and while completing the postdoctoral supervised work experience (SWE).",
     "fact_ids": [
-      "FACT-RULE-510-2-001"
+      "FACT-RULE-510-2-01-008"
     ]
   },
   {
@@ -3378,7 +3362,7 @@
     "correct_option": "C",
     "explanation": "Under Rule 510-2-.01(1)(g)3, a candidate may be scheduled to take the oral examination after passing all prior examinations (EPPP and Jurisprudence) and when within 2 months of satisfactorily completing the postdoctoral supervised work experience (SWE).",
     "fact_ids": [
-      "FACT-RULE-510-2-003"
+      "FACT-RULE-510-2-01-009"
     ]
   },
   {
@@ -3396,7 +3380,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.01(1)(g)3(i) mandates that the candidate's work sample presented to the Board oral examination subcommittee must have been generated within 6 months preceding the oral examination or within 6 months of the candidate's most recent professional practice.",
     "fact_ids": [
-      "FACT-RULE-510-2-003"
+      "FACT-RULE-510-2-01-010"
     ]
   },
   {
@@ -3414,7 +3398,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-8-.02(7)(a) provides that a maximum of 20 continuing education credits per biennium may be earned through Area I (Academic, which encompasses graduate academic coursework, teaching/instruction, and scholarly publications).",
     "fact_ids": [
-      "FACT-RULE-510-8-002"
+      "FACT-RULE-510-8-02-001"
     ]
   },
   {
@@ -3432,7 +3416,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-8-.02(7)(b) establishes that if a psychologist claims CE credit in Area II (Ongoing Group Consultation), they must complete a minimum of 10 credits and may earn at most 20 credits per biennium.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-002"
     ]
   },
   {
@@ -3450,7 +3434,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-8-.02(7)(c) allows a licensee to earn up to all 40 required biennial continuing education credits through Area III (Approved Sponsored Continuing Education).",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-003"
     ]
   },
   {
@@ -3468,7 +3452,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-8-.02(7)(b) requires that an Area II group consultation group consist of a minimum of 3 psychologists (including the licensed leader) and up to a maximum of 8 licensed participants.",
     "fact_ids": [
-      "FACT-RULE-510-8-004"
+      "FACT-RULE-510-8-02-004"
     ]
   },
   {
@@ -3486,7 +3470,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-8-.02(6) provides that serving as a member of the GPA Ethics Committee or the State Board of Examiners of Psychologists for an entire biennium awards 6 ethics CE credits, fulfilling the full biennial ethics requirement.",
     "fact_ids": [
-      "FACT-RULE-510-8-002"
+      "FACT-RULE-510-8-02-005"
     ]
   },
   {
@@ -3504,7 +3488,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-8-.02(5) provides that successful completion of the board examination of the American Board of Professional Psychology (ABPP) satisfies all continuing education requirements in the biennium during which the examination is passed.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-006"
     ]
   },
   {
@@ -3522,7 +3506,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-20 authorizes a professional licensing board, the division director, or the appropriate prosecuting attorney to petition the superior court for an injunction restraining unlicensed practice.",
     "fact_ids": [
-      "FACT-43-39-15-001"
+      "FACT-43-1-20-001"
     ]
   },
   {
@@ -3540,7 +3524,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-20 specifies that an action to restrain and enjoin unlicensed practice must be brought in the superior court of the county where the unlicensed person resides.",
     "fact_ids": [
-      "FACT-43-39-15-001"
+      "FACT-43-1-20-002"
     ]
   },
   {
@@ -3558,7 +3542,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-21 authorizes the division director to provide information regarding past or pending investigations or disciplinary sanctions to any lawful licensing authority upon inquiry, notwithstanding general statutory confidentiality provisions.",
     "fact_ids": [
-      "FACT-43-1-25-001"
+      "FACT-43-1-21-001"
     ]
   },
   {
@@ -3576,7 +3560,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-21 clarifies that nothing in the statute or chapter prohibits or limits the authority of the division director to disclose to any person or entity information concerning the existence of an investigation for unlicensed practice.",
     "fact_ids": [
-      "FACT-43-1-25-001"
+      "FACT-43-1-21-002"
     ]
   },
   {
@@ -3594,7 +3578,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-23 expressly provides that no licensee of a professional licensing board shall be required to file or record their license with the clerk of the superior court.",
     "fact_ids": [
-      "FACT-43-1-19-001"
+      "FACT-43-1-23-001"
     ]
   },
   {
@@ -3630,7 +3614,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-25 explicitly provides that professional licensing boards may promulgate rules and regulations to implement the authority provided in Code Sections 43-1-16 through 43-1-24.",
     "fact_ids": [
-      "FACT-43-39-6-001"
+      "FACT-43-1-25-001"
     ]
   },
   {
@@ -3648,7 +3632,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-5(c) provides that the Board shall adopt a seal, which must be affixed to all licenses issued by the Board.",
     "fact_ids": [
-      "FACT-43-39-3-001"
+      "FACT-43-39-5-003"
     ]
   },
   {
@@ -3684,7 +3668,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-4 requires that immediately and before entering upon the duties of their office, Board members must take the constitutional oath of office and file it in the office of the Governor.",
     "fact_ids": [
-      "FACT-43-39-7-002"
+      "FACT-43-39-4-001"
     ]
   },
   {
@@ -3702,7 +3686,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-3(b) specifies that any board member may be removed after notice and hearing for incompetence, neglect of duty, malfeasance in office, or commission of a crime involving moral turpitude.",
     "fact_ids": [
-      "FACT-43-39-7-002"
+      "FACT-43-39-3-004"
     ]
   },
   {
@@ -3720,7 +3704,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-10 provides that the Board may grant a license by reciprocity to a psychologist licensed in another state whose standards are not lower than Georgia's, and the Board may require written or oral examinations.",
     "fact_ids": [
-      "FACT-43-39-7-003"
+      "FACT-43-39-10-001"
     ]
   },
   {
@@ -3738,7 +3722,7 @@
     "correct_option": "C",
     "explanation": "Board Rule 510-1-.05 provides that application fees are non-refundable, and Rule 510-2-.01(6)(a) provides that licensure application and processing fees are non-refundable. (Under Rule 510-1-.05, a refund of other fees must be requested in writing within one year.)",
     "fact_ids": [
-      "FACT-43-39-7-004"
+      "FACT-RULE-510-1-05-001"
     ]
   },
   {
@@ -3756,7 +3740,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-1-.05 states that any request for refund of fees other than application fees must be made in writing and must be received within one year of the date on which the fee was received by the Board.",
     "fact_ids": [
-      "FACT-43-39-7-005"
+      "FACT-RULE-510-1-05-002"
     ]
   },
   {
@@ -3774,7 +3758,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 19-7-5(a) explicitly provides that the child abuse reporting statute shall be liberally construed so as to carry out its protective purposes.",
     "fact_ids": [
-      "FACT-19-7-5-001"
+      "FACT-19-7-5-004"
     ]
   },
   {
@@ -3792,7 +3776,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 19-7-5(b)(1)(A)-(D) provides that parental abandonment may be evidenced by failure to communicate meaningfully, maintain regular visitation, provide support, or participate in a reunification plan for a period of at least six months.",
     "fact_ids": [
-      "FACT-19-7-5-002"
+      "FACT-19-7-5-005"
     ]
   },
   {
@@ -3810,7 +3794,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 19-7-5(b)(1)(E) provides that the intent to abandon may be evidenced where the identity of the parent cannot be ascertained despite diligent searching and a parent, guardian, or legal custodian has not come forward to claim such child within three months following the finding of such child.",
     "fact_ids": [
-      "FACT-19-7-5-003"
+      "FACT-19-7-5-006"
     ]
   },
   {
@@ -3828,7 +3812,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 30-5-4(a)(1)(A) mandates reporting when a covered professional has reasonable cause to believe that a disabled adult or elder person has been the victim of abuse other than by accidental means, or has been neglected or exploited.",
     "fact_ids": [
-      "FACT-30-5-4-001"
+      "FACT-30-5-4-004"
     ]
   },
   {
@@ -3846,7 +3830,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 30-5-4(a)(1)(A)(x) explicitly includes clergy members among the statutory mandatory reporters of abuse, neglect, or exploitation of disabled adults or elder persons.",
     "fact_ids": [
-      "FACT-30-5-4-002"
+      "FACT-30-5-4-005"
     ]
   },
   {
@@ -3864,7 +3848,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 30-5-4(a)(1)(B) requires financial institution and investment company employees to report suspected elder exploitation, but explicitly provides that this obligation does not apply while acting as a fiduciary for assets held in that capacity.",
     "fact_ids": [
-      "FACT-30-5-4-003"
+      "FACT-30-5-4-006"
     ]
   },
   {
@@ -3882,7 +3866,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 30-5-4(a)(1)(C) provides that a staff member in a hospital, social agency, or facility satisfies the reporting obligation by notifying the person in charge or their designee, who must then report or cause reports to be made.",
     "fact_ids": [
-      "FACT-30-5-4-004"
+      "FACT-30-5-4-007"
     ]
   },
   {
@@ -3900,7 +3884,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 31-7-160(2) defines a 'psychologist's order' for care and treatment in a medical facility and explicitly excludes the ordering or prescribing of medications.",
     "fact_ids": [
-      "FACT-31-7-161-001"
+      "FACT-31-7-160-003"
     ]
   },
   {
@@ -3918,7 +3902,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 31-7-160(2) specifies that a psychologist's order for care and treatment in a medical facility does not include ordering nursing assessments or interventions.",
     "fact_ids": [
-      "FACT-31-7-162-001"
+      "FACT-31-7-160-004"
     ]
   },
   {
@@ -3936,7 +3920,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 31-7-160(2) explicitly provides that care and treatment rendered under a psychologist's order in a medical facility does not include ordering medical procedures.",
     "fact_ids": [
-      "FACT-31-7-164-001"
+      "FACT-31-7-160-005"
     ]
   },
   {
@@ -3954,7 +3938,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 31-7-161 provides that health service provider psychologists appointed to a medical facility staff are eligible to hold membership and serve on committees of the medical or professional staff consistent with their licensure and competence.",
     "fact_ids": [
-      "FACT-31-7-161-001"
+      "FACT-31-7-161-003"
     ]
   },
   {
@@ -3972,7 +3956,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 31-7-163 is a grandfathering clause establishing that nothing in the health service provider psychologist article prohibits a psychologist currently on hospital staff or employed by a hospital from continuing to work in that capacity.",
     "fact_ids": [
-      "FACT-31-7-161-001"
+      "FACT-31-7-163-001"
     ]
   },
   {
@@ -4026,7 +4010,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 16-13-110(a)(3) defines a 'licensed individual' as any individual to whom any department, agency, board, bureau, or state entity has issued any license, permit, registration, certification, or authorization to conduct a licensed occupation.",
     "fact_ids": [
-      "FACT-16-13-110-001"
+      "FACT-16-13-110-002"
     ]
   },
   {
@@ -4044,7 +4028,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-13-110(b) explicitly establishes that the practice of law constitutes a licensed occupation for the drug-sanction statute, and the Supreme Court of Georgia is the licensing authority.",
     "fact_ids": [
-      "FACT-16-13-110-001"
+      "FACT-16-13-110-003"
     ]
   },
   {
@@ -4062,7 +4046,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.04(1) requires applicants in applied psychology to present official documentation of an earned doctoral degree from an APA- or CPA-accredited program at the time requirements were completed, with exceptions for I/O and international applicants.",
     "fact_ids": [
-      "FACT-43-39-8-002"
+      "FACT-RULE-510-2-04-001"
     ]
   },
   {
@@ -4080,7 +4064,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.04(4)(b)1 specifies that doctoral training must require a minimum of 3 full-time academic years of graduate study (or equivalent) plus an internship prior to receiving the doctoral degree.",
     "fact_ids": [
-      "FACT-RULE-510-2-004"
+      "FACT-RULE-510-2-04-002"
     ]
   },
   {
@@ -4098,7 +4082,7 @@
     "correct_option": "B",
     "explanation": "Board Rule 510-2-.04 requires that of the three academic training years of graduate study required for licensure, at least two academic training years must be completed within the doctoral degree-granting program.",
     "fact_ids": [
-      "FACT-RULE-510-2-005"
+      "FACT-RULE-510-2-04-003"
     ]
   },
   {
@@ -4116,7 +4100,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.04(4)(b)3 requires that at least 1 year of doctoral study must be completed in continuous full-time residence (or the equivalent thereof) at the degree-granting program.",
     "fact_ids": [
-      "FACT-RULE-510-2-004"
+      "FACT-RULE-510-2-04-004"
     ]
   },
   {
@@ -4134,7 +4118,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.04(4)(d) provides that programs seeking to satisfy the one-year full-time residency requirement based on 'the equivalent thereof' must demonstrate a minimum of 540 hours of in-person coursework.",
     "fact_ids": [
-      "FACT-RULE-510-2-005"
+      "FACT-RULE-510-2-04-005"
     ]
   },
   {
@@ -4152,7 +4136,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.04(9) derives the 540-hour 'equivalent thereof' requirement as a minimum course requirement of 12 hours per week times 15 weeks per semester (180 hours per semester), times 3 semesters (12 x 15 x 3 = 540 hours).",
     "fact_ids": [
-      "FACT-RULE-510-2-006"
+      "FACT-RULE-510-2-04-006"
     ]
   },
   {
@@ -4170,7 +4154,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.04(4)(b) explicitly states that the professional socialization, mentoring, and direct assessment obligations of residency cannot be met in programs that are substantially or completely online.",
     "fact_ids": [
-      "FACT-RULE-510-2-007"
+      "FACT-RULE-510-2-04-007"
     ]
   },
   {
@@ -4188,7 +4172,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.04(2)(a) enumerates the seven breadth-of-scientific-psychology knowledge areas: biological aspects, cognitive/affective aspects, social aspects, history and systems, psychological measurement, research methodology, and techniques of data analysis.",
     "fact_ids": [
-      "FACT-RULE-510-2-008"
+      "FACT-RULE-510-2-04-008"
     ]
   },
   {
@@ -4206,7 +4190,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.04(2)(b) identifies the four practice foundations: individual differences in behavior, human development, dysfunctional behavior or psychopathology, and ethics and professional standards.",
     "fact_ids": [
-      "FACT-RULE-510-2-009"
+      "FACT-RULE-510-2-04-009"
     ]
   },
   {
@@ -4224,7 +4208,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.04(2)(c) establishes the four intervention competency areas: theories and methods of assessment and diagnosis, effective treatment and intervention, consultation and supervision, and evaluating the efficacy of treatments and interventions.",
     "fact_ids": [
-      "FACT-RULE-510-2-010"
+      "FACT-RULE-510-2-04-010"
     ]
   },
   {
@@ -4242,7 +4226,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.04(7) requires a candidate pursuing the MR/DD specialty to complete at least 18 graduate semester hours in specialized MR/DD coursework in addition to the 50 core psychology semester hours.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-04-011"
     ]
   },
   {
@@ -4260,7 +4244,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.04(7) explicitly provides that neither internship, practicum, nor thesis courses will be considered as qualifying coursework hours toward the 18 required MR/DD specialty semester hours.",
     "fact_ids": [
-      "FACT-RULE-510-2-016"
+      "FACT-RULE-510-2-04-012"
     ]
   },
   {
@@ -4278,7 +4262,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.07(5)(c)5 provides that psychologists include in the informed consent the manner in which telecommunication will be used and the boundaries they will establish, and the procedures for responding to electronic communications.",
     "fact_ids": [
-      "FACT-RULE-510-5-008"
+      "FACT-RULE-510-5-07-004"
     ]
   },
   {
@@ -4296,7 +4280,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.07(5)(c) mandates that psychologists obtain and document written informed consent from clients specifically addressing the unique concerns relevant to telepsychology services.",
     "fact_ids": [
-      "FACT-RULE-510-5-009"
+      "FACT-RULE-510-5-07-005"
     ]
   },
   {
@@ -4314,7 +4298,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.07(5)(a)3 requires psychologists providing telepsychology to identify and learn how to access relevant and appropriate emergency resources in the client's local area, such as emergency response contacts.",
     "fact_ids": [
-      "FACT-RULE-510-5-010"
+      "FACT-RULE-510-5-07-006"
     ]
   },
   {
@@ -4332,7 +4316,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.07(5)(e)2 provides that when keeping records of e-mail, online messaging, and other work using telecommunication technologies, psychologists are cognizant that preserving the actual communication may be preferable to summarization.",
     "fact_ids": [
-      "FACT-RULE-510-5-008"
+      "FACT-RULE-510-5-07-007"
     ]
   },
   {
@@ -4350,7 +4334,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.07(5)(g)3 provides that psychologists are encouraged to ensure that the integrity of the psychometric properties of the test or assessment procedure and the conditions of administration indicated in the test manual are preserved.",
     "fact_ids": [
-      "FACT-RULE-510-5-008"
+      "FACT-RULE-510-5-07-008"
     ]
   },
   {
@@ -4368,7 +4352,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.07(5)(e)2 provides that when keeping records of email, online messaging, and other work using telecommunication technologies, psychologists are cognizant that preserving the actual communication may be preferable to summarization.",
     "fact_ids": [
-      "FACT-RULE-510-5-010"
+      "FACT-RULE-510-5-07-009"
     ]
   },
   {
@@ -4386,7 +4370,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.08(1) requires that forensic assessments, recommendations, and reports be based on information and techniques (including personal interviews of the individual, when appropriate) sufficient to provide appropriate substantiation for findings.",
     "fact_ids": [
-      "FACT-RULE-510-5-011"
+      "FACT-RULE-510-5-08-004"
     ]
   },
   {
@@ -4404,7 +4388,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.08(2) specifies that when an examination is not feasible despite reasonable efforts, psychologists must clarify the impact of their limited information on the reliability and validity of their reports and testimony, and appropriately limit the nature and extent of their conclusions.",
     "fact_ids": [
-      "FACT-RULE-510-5-011"
+      "FACT-RULE-510-5-08-005"
     ]
   },
   {
@@ -4422,7 +4406,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.08(3) mandates that in forensic testimony and reports, psychologists testify truthfully, honestly, and candidly and describe fairly the basis for their testimony and conclusions.",
     "fact_ids": [
-      "FACT-RULE-510-5-011"
+      "FACT-RULE-510-5-08-006"
     ]
   },
   {
@@ -4440,7 +4424,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.08(5) requires psychologists to avoid multiple and potentially conflicting roles in forensic matters, and when serving in more than one role is unavoidable, to clarify role expectations and the extent of confidentiality in advance.",
     "fact_ids": [
-      "FACT-RULE-510-5-011"
+      "FACT-RULE-510-5-08-007"
     ]
   },
   {
@@ -4458,7 +4442,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.09(1)(a) provides that psychologists have an obligation to be familiar with applicable ethics codes, and lack of awareness or misunderstanding of a standard is not itself a defense to a charge of unprofessional conduct.",
     "fact_ids": [
-      "FACT-RULE-510-4-005"
+      "FACT-RULE-510-5-09-001"
     ]
   },
   {
@@ -4476,7 +4460,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.09(1)(b) mandates that when a psychologist is uncertain whether an action violates the codes, they must consult with colleagues knowledgeable about ethics, state or national psychology ethics committees, or appropriate authorities.",
     "fact_ids": [
-      "FACT-RULE-510-4-005"
+      "FACT-RULE-510-5-09-002"
     ]
   },
   {
@@ -4494,7 +4478,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.09(2) broadly prohibits fraud, misrepresentation, or deception in obtaining a license, passing exams, assisting another, billing, providing services, reporting evaluation results, or conducting any activity related to practice.",
     "fact_ids": [
-      "FACT-RULE-510-4-005"
+      "FACT-RULE-510-5-09-003"
     ]
   },
   {
@@ -4512,7 +4496,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(l) provides that the voluntary surrender of a license or the failure to renew a license by the end of an established penalty period shall have the same effect as a revocation of such license, subject to reinstatement in the discretion of a board.",
     "fact_ids": [
-      "FACT-RULE-510-5-016"
+      "FACT-43-1-19-005"
     ]
   },
   {
@@ -4530,7 +4514,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.10(1)(b)3 and (c) prohibit a licensee from supervising or employing in any capacity anyone who has been disciplined by any other lawful licensing authority, absent a Board waiver based on extraordinary circumstances.",
     "fact_ids": [
-      "FACT-RULE-510-5-016"
+      "FACT-RULE-510-5-10-003"
     ]
   },
   {
@@ -4548,7 +4532,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.10(1)(b)4 and (c) prohibit a licensee from supervising or employing in any capacity an individual convicted of a felony or under criminal probation, unless waived or modified by the Board upon a showing of extraordinary circumstances.",
     "fact_ids": [
-      "FACT-RULE-510-5-016"
+      "FACT-RULE-510-5-10-003"
     ]
   },
   {
@@ -4566,7 +4550,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-6-.01 expressly adopts by reference Chapter 295-3 through 295-13 of the Rules and Regulations of the Office of Joint Secretary, State Examining Boards, relating to procedures for hearings.",
     "fact_ids": [
-      "FACT-43-39-13-005"
+      "FACT-RULE-510-6-01-001"
     ]
   },
   {
@@ -4584,7 +4568,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-6-.02(1) provides that the Board has authority to refuse to grant a license or to revoke or discipline a licensee upon a finding by a majority of the Board that a violation of O.C.G.A. § 43-1-19 and/or § 43-39-13 has occurred.",
     "fact_ids": [
-      "FACT-43-39-13-005"
+      "FACT-RULE-510-6-02-001"
     ]
   },
   {
@@ -4602,7 +4586,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-6-.02(2) specifies that behaviors constituting unprofessional conduct under O.C.G.A. § 43-1-19(a)(6) include any act or practice violating the Board's Code of Ethics or Code of Conduct, explicitly applying to the psychologist and anyone under their supervision.",
     "fact_ids": [
-      "FACT-43-39-13-005"
+      "FACT-RULE-510-6-02-002"
     ]
   },
   {
@@ -4620,7 +4604,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-9-.04(a) provides that a license by consent order for volunteer service may be granted to persons who are retired from practice or hold an inactive license, are not currently practicing, and maintained full licensure in good standing prior to retirement or inactive status.",
     "fact_ids": [
-      "FACT-RULE-510-9-002"
+      "FACT-RULE-510-9-04-001"
     ]
   },
   {
@@ -4638,7 +4622,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-9-.04(b) restricts volunteer practice strictly to the non-compensated employ of public or nonprofit agencies providing services to indigent patients in underserved or critical need areas, where neither psychologist nor agency receives compensation.",
     "fact_ids": [
-      "FACT-RULE-510-9-002"
+      "FACT-RULE-510-9-04-002"
     ]
   },
   {
@@ -4656,7 +4640,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-9-.04(c) explicitly provides that examinations by the Board, application fees, and all licensure and renewal fees are waived for a license for volunteer service.",
     "fact_ids": [
-      "FACT-RULE-510-9-002"
+      "FACT-RULE-510-9-04-003"
     ]
   },
   {
@@ -4674,7 +4658,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-9-.04(e)(2) mandates proof of meeting 20 hours of continuing education requirements for licensure renewal in the two years immediately prior to application for a volunteer service license.",
     "fact_ids": [
-      "FACT-RULE-510-9-002"
+      "FACT-RULE-510-9-04-004"
     ]
   },
   {
@@ -4692,7 +4676,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-9-.04(e)(2) provides that if continuing education requirements are not complete at application, the applicant may be granted a non-renewable 6-month temporary license by consent order to satisfy the requirements.",
     "fact_ids": [
-      "FACT-RULE-510-9-002"
+      "FACT-RULE-510-9-04-005"
     ]
   },
   {
@@ -4710,7 +4694,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-9-.04(e)(3) requires a notarized statement from the agency attesting that the psychologist will not be compensated, the agency will not bill for services, and the agency will provide malpractice insurance coverage for the volunteer psychologist.",
     "fact_ids": [
-      "FACT-RULE-510-9-002"
+      "FACT-RULE-510-9-04-006"
     ]
   },
   {
@@ -4728,7 +4712,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 2.06(b) (Rule 510-4-.02) specifies that when psychologists become aware of personal problems that may interfere with performing duties, they take appropriate measures, such as obtaining professional consultation or assistance, and determine whether they should limit, suspend, or terminate duties.",
     "fact_ids": [
-      "FACT-RULE-510-4-006"
+      "FACT-APA-2-06-001"
     ]
   },
   {
@@ -4746,7 +4730,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 3.02 defines sexual harassment as sexual solicitation, physical advances, or verbal or nonverbal conduct that is sexual in nature, occurring in connection with professional roles, that either is unwelcome, offensive, or creates a hostile workplace or educational environment, or is sufficiently severe to be abusive.",
     "fact_ids": [
-      "FACT-RULE-510-4-008"
+      "FACT-APA-3-02-001"
     ]
   },
   {
@@ -4764,7 +4748,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 3.08 provides that psychologists do not exploit persons over whom they have supervisory, evaluative, or other authority such as clients/patients, students, supervisees, research participants, and employees.",
     "fact_ids": [
-      "FACT-RULE-510-4-010"
+      "FACT-APA-3-08-001"
     ]
   },
   {
@@ -4782,7 +4766,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 4.04(a) mandates that in order to minimize intrusions on privacy, psychologists include in written and oral reports and consultations only information germane to the purpose for which the communication is made.",
     "fact_ids": [
-      "FACT-RULE-510-4-014"
+      "FACT-APA-4-04-001"
     ]
   },
   {
@@ -4800,7 +4784,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 4.07 provides that psychologists do not disclose confidential, personally identifiable client information in writings, lectures, or public media unless they take reasonable steps to disguise the person or organization, obtain written consent, or have legal authorization.",
     "fact_ids": [
-      "FACT-RULE-510-4-015"
+      "FACT-APA-4-07-001"
     ]
   },
   {
@@ -4818,7 +4802,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 5.01(c) specifies that psychologists claim degrees as credentials for their health services only if those degrees (1) were earned from a regionally accredited educational institution or (2) were the basis for psychology licensure by the state in which they practice.",
     "fact_ids": [
-      "FACT-RULE-510-5-012"
+      "FACT-APA-5-01-001"
     ]
   },
   {
@@ -4836,7 +4820,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 5.02(a) provides that psychologists who engage others to create or place public statements that promote their professional practice, products, or activities retain professional responsibility for such statements.",
     "fact_ids": [
-      "FACT-RULE-510-5-012"
+      "FACT-APA-5-02-002"
     ]
   },
   {
@@ -4854,7 +4838,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 5.03 requires psychologists responsible for announcements or advertisements describing workshops or non-degree programs to ensure they accurately describe the intended audience, educational objectives, presenters, and fees involved.",
     "fact_ids": [
-      "FACT-RULE-510-5-012"
+      "FACT-APA-5-03-001"
     ]
   },
   {
@@ -4872,7 +4856,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 5.04 requires that when psychologists provide public advice or comment via media, statements must be based on professional knowledge/practice, consistent with the Ethics Code, and not indicate that a professional relationship has been established.",
     "fact_ids": [
-      "FACT-RULE-510-5-012"
+      "FACT-APA-5-04-001"
     ]
   },
   {
@@ -4890,7 +4874,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 6.01 specifies that psychologists create and maintain records to facilitate provision of services later, allow replication of research, meet institutional requirements, ensure accuracy of billing/payments, and ensure compliance with law.",
     "fact_ids": [
-      "FACT-RULE-510-4-017"
+      "FACT-APA-6-01-001"
     ]
   },
   {
@@ -4908,7 +4892,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 6.02(b) provides that if confidential information concerning service recipients is entered into databases accessible to persons whose access has not been consented to, psychologists use coding or other techniques to avoid personal identifiers.",
     "fact_ids": [
-      "FACT-RULE-510-4-018"
+      "FACT-APA-6-02-001"
     ]
   },
   {
@@ -4926,7 +4910,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 6.02(c) requires psychologists to make plans in advance to facilitate the appropriate transfer and to protect the confidentiality of records and data in the event of their withdrawal from positions or practice.",
     "fact_ids": [
-      "FACT-RULE-510-4-018"
+      "FACT-APA-6-02-002"
     ]
   },
   {
@@ -4944,7 +4928,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 6.04(a),(d) specifies that as early as is feasible in a professional or scientific relationship, psychologists reach an agreement specifying compensation and billing arrangements, and discuss anticipated limitations to services due to financing.",
     "fact_ids": [
-      "FACT-RULE-510-4-020"
+      "FACT-APA-6-04-002"
     ]
   },
   {
@@ -4962,7 +4946,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 6.04(e) provides that if psychologists intend to use collection agencies or legal measures to collect unpaid fees, they first inform the person that such measures will be taken and provide that person an opportunity to make prompt payment.",
     "fact_ids": [
-      "FACT-RULE-510-4-020"
+      "FACT-APA-6-04-003"
     ]
   },
   {
@@ -4980,7 +4964,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 7.02 mandates that psychologists responsible for education and training programs ensure current and accurate descriptions of program content, training goals and objectives, stipends and benefits, and requirements for completion.",
     "fact_ids": [
-      "FACT-RULE-510-4-022"
+      "FACT-APA-7-02-001"
     ]
   },
   {
@@ -4998,7 +4982,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 7.05(a) requires that when individual or group therapy is a program or course requirement, psychologists allow students the option of selecting such therapy from practitioners unaffiliated with the program.",
     "fact_ids": [
-      "FACT-RULE-510-4-022"
+      "FACT-APA-7-05-002"
     ]
   },
   {
@@ -5016,7 +5000,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 7.06(b) mandates that psychologists evaluate students and supervisees on the basis of their actual performance on relevant and established program requirements.",
     "fact_ids": [
-      "FACT-RULE-510-4-022"
+      "FACT-APA-7-06-001"
     ]
   },
   {
@@ -5034,7 +5018,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 8.02(a) enumerates the required elements of research informed consent: purpose, expected duration, procedures, right to decline/withdraw, consequences of declining, risks/discomforts, prospective benefits, limits of confidentiality, incentives, and contact information.",
     "fact_ids": [
-      "FACT-RULE-510-4-023"
+      "FACT-APA-8-02-001"
     ]
   },
   {
@@ -5052,7 +5036,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 8.02(b) requires psychologists conducting intervention research to clarify the experimental nature of treatment, services available to control groups, assignment methods, available alternatives if withdrawing, and compensation or monetary costs.",
     "fact_ids": [
-      "FACT-RULE-510-4-023"
+      "FACT-APA-8-02-002"
     ]
   },
   {
@@ -5070,7 +5054,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 8.03 permits recording without prior consent only when research consists solely of naturalistic public observations not anticipated to cause identification or harm, or when the design involves deception and consent is obtained during debriefing.",
     "fact_ids": [
-      "FACT-RULE-510-4-023"
+      "FACT-APA-8-03-001"
     ]
   },
   {
@@ -5088,7 +5072,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 8.04(b) provides that when research participation is a course requirement or opportunity for extra credit, prospective participants must be given the choice of equitable alternative activities.",
     "fact_ids": [
-      "FACT-RULE-510-4-023"
+      "FACT-APA-8-04-001"
     ]
   },
   {
@@ -5106,7 +5090,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 8.10(a) states unequivocally: 'Psychologists do not fabricate data.'",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-APA-8-10-001"
     ]
   },
   {
@@ -5124,7 +5108,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 8.10(b) mandates that if psychologists discover significant errors in their published data, they take reasonable steps to correct such errors in a correction, retraction, erratum, or other appropriate publication means.",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-APA-8-10-002"
     ]
   },
   {
@@ -5142,7 +5126,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 8.13 provides that psychologists do not publish, as original data, data that have been previously published; this does not preclude republishing data when accompanied by proper acknowledgment.",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-APA-8-13-001"
     ]
   },
   {
@@ -5160,7 +5144,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 8.14(a) mandates that after research results are published, psychologists do not withhold data from other competent professionals seeking reanalysis, provided confidentiality and proprietary rights are protected.",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-APA-8-14-001"
     ]
   },
   {
@@ -5178,7 +5162,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 8.15 requires psychologists who review material submitted for presentation, publication, grant, or research proposal review to respect the confidentiality of and proprietary rights in such information.",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-APA-8-15-001"
     ]
   },
   {
@@ -5196,7 +5180,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 9.06 mandates that when interpreting assessment results (including automated interpretations), psychologists consider assessment purpose, test factors, test-taking abilities, and situational, personal, linguistic, and cultural differences.",
     "fact_ids": [
-      "FACT-RULE-510-4-034"
+      "FACT-APA-9-06-001"
     ]
   },
   {
@@ -5214,7 +5198,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 9.09(a) requires psychologists offering assessment or scoring services to other professionals to accurately describe the purpose, norms, validity, reliability, applications, and special qualifications applicable to their use.",
     "fact_ids": [
-      "FACT-RULE-510-4-035"
+      "FACT-APA-9-09-001"
     ]
   },
   {
@@ -5232,7 +5216,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 9.09(c) explicitly establishes that psychologists retain responsibility for the appropriate application, interpretation, and use of assessment instruments, whether they score and interpret tests themselves or use automated or other services.",
     "fact_ids": [
-      "FACT-RULE-510-4-035"
+      "FACT-APA-9-09-002"
     ]
   },
   {
@@ -5250,7 +5234,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.05(5)(b)2 requires the fellow to meet with the supervisor individually at least one hour for each 30 hours of SWE, during the week the fellow provides the services or during the following week. Supervision must be individual and may be in person or by real time, face to face video teleconferencing. I/O fellows are exempt.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-009"
     ]
   },
   {
@@ -5268,7 +5252,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(5)(b)2 provides that supervision must be individual, and may be accomplished through in person meetings or real time, face to face video teleconferencing.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-010"
     ]
   },
   {
@@ -5286,7 +5270,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.05(5)(b)2 sets the one-hour-per-30-hours individual supervision requirement and states that I/O Fellows are exempt from this requirement; I/O SWE supervision is governed by (5)(b)4.",
     "fact_ids": [
-      "FACT-RULE-510-2-009"
+      "FACT-RULE-510-2-05-011"
     ]
   },
   {
@@ -5304,7 +5288,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.05(5)(b)4 allows supervision of the postdoctoral I/O work experience by private arrangement with a qualified psychologist employed elsewhere so long as the supervisor and fellow meet face-to-face at least twice a month for a minimum of four hours per month.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-012"
     ]
   },
   {
@@ -5322,7 +5306,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.05(5)(b)4 requires that at least one half of the SWE hours must be spent in professional psychological activities with or on behalf of a client (person or organization).",
     "fact_ids": [
-      "FACT-RULE-510-2-009"
+      "FACT-RULE-510-2-05-013"
     ]
   },
   {
@@ -5340,7 +5324,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(5)(b)1 provides that the contract must specify the work experience goals, its content and the criteria for ensuring the quality and quantity of the fellow's work.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-014"
     ]
   },
   {
@@ -5358,7 +5342,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.05(5)(b)1 states that it is not necessary that the supervisor be on site for the supervisee's clinical work.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-2-05-015"
     ]
   },
   {
@@ -5376,7 +5360,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.05(2)(f) defines the supervisor as a psychologist who (1) holds current licensure in Georgia or current licensure issued by a psychology board in another jurisdiction whose standards are not lower than those of Georgia; and (2) is not currently under the terms of a disciplinary order.",
     "fact_ids": [
-      "FACT-RULE-510-2-008"
+      "FACT-RULE-510-2-05-016"
     ]
   },
   {
@@ -5394,7 +5378,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.05(2)(j) defines a Secondary Supervisor as a person who oversees no more than 20% of an internship or SWE.",
     "fact_ids": [
-      "FACT-RULE-510-2-008"
+      "FACT-RULE-510-2-05-017"
     ]
   },
   {
@@ -5412,7 +5396,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(2)(j)1 requires a secondary supervisor to hold current licensure by the State of Georgia or by a licensing board in another jurisdiction in Psychology or Medicine (Psychiatry, Neurology, or other relevant medical field).",
     "fact_ids": [
-      "FACT-RULE-510-2-008"
+      "FACT-RULE-510-2-05-018"
     ]
   },
   {
@@ -5430,7 +5414,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.05(3)(a) provides that the internship/SWE supervisor may not be an employee of an agency which is headed by the supervisee, nor be employed by an entity in which the supervisee has an interest.",
     "fact_ids": [
-      "FACT-RULE-510-2-013"
+      "FACT-RULE-510-2-05-019"
     ]
   },
   {
@@ -5448,7 +5432,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.05(3)(c) requires the supervisor to (1) co-sign all written reports of interns or unlicensed fellows and (2) co-sign insurance claims with the intern or unlicensed fellow.",
     "fact_ids": [
-      "FACT-RULE-510-2-008"
+      "FACT-RULE-510-2-05-020"
     ]
   },
   {
@@ -5466,7 +5450,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.05(4)(b)2 requires the internship supervisor to require the intern to maintain a file on each client; the intern must update each file no less than once each month with a current summary of client contacts and a rationale for the procedures used.",
     "fact_ids": [
-      "FACT-RULE-510-2-006"
+      "FACT-RULE-510-2-05-021"
     ]
   },
   {
@@ -5484,7 +5468,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(4)(a)2(ix) requires that the intern use a title which identifies a trainee status, i.e., 'intern', or 'resident'.",
     "fact_ids": [
-      "FACT-RULE-510-2-006"
+      "FACT-RULE-510-2-05-022"
     ]
   },
   {
@@ -5502,7 +5486,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-3-.02(a)7(i) treats as equivalent work experience three years of full-time practice (at least 30 hours per week for 50 weeks per year), in an organized setting where supervision and collaboration were provided.",
     "fact_ids": [
-      "FACT-43-39-10-001"
+      "FACT-RULE-510-3-02-003"
     ]
   },
   {
@@ -5520,7 +5504,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-3-.02(a)7(ii) treats licensure as a psychologist in another jurisdiction for at least five years as equivalent work experience.",
     "fact_ids": [
-      "FACT-43-39-11-001"
+      "FACT-RULE-510-3-02-004"
     ]
   },
   {
@@ -5538,7 +5522,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-3-.02(a)4 provides that applicants licensed in another state or jurisdiction on or after November 1, 2020, are required to have passed both the EPPP Part I (Knowledge) and the EPPP Part II (Skills).",
     "fact_ids": [
-      "FACT-RULE-510-3-001"
+      "FACT-RULE-510-3-02-005"
     ]
   },
   {
@@ -5556,7 +5540,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-3-.02(e) provides that a service member, transitioning service member, or military spouse may qualify for an expedited license by endorsement where the applicant holds a license in good standing from another state and meets the other listed conditions, including documentation of status as defined in O.C.G.A. § 43-1-34.",
     "fact_ids": [
-      "FACT-RULE-510-4-001"
+      "FACT-RULE-510-3-02-006"
     ]
   },
   {
@@ -5574,7 +5558,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-3-.02(e)1(iv) defines a transitioning service member as a member of the military on active duty status or on separation leave who is within 24 months of retirement or 12 months of separation.",
     "fact_ids": [
-      "FACT-RULE-510-4-002"
+      "FACT-RULE-510-3-02-007"
     ]
   },
   {
@@ -5592,7 +5576,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 1.01 (Rule 510-4-.02) specifies that if psychologists learn of misuse or misrepresentation of their work, they take reasonable steps to correct or minimize the misuse or misrepresentation.",
     "fact_ids": [
-      "FACT-RULE-510-4-003"
+      "FACT-APA-1-01-002"
     ]
   },
   {
@@ -5610,7 +5594,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 1.04 provides that when psychologists believe that there may have been an ethical violation by another psychologist, they attempt to resolve the issue by bringing it to the attention of that individual, if an informal resolution appears appropriate and confidentiality rights are not violated.",
     "fact_ids": [
-      "FACT-RULE-510-4-004"
+      "FACT-APA-1-04-001"
     ]
   },
   {
@@ -5628,7 +5612,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 1.07 provides that psychologists do not file or encourage the filing of ethics complaints that are made with reckless disregard for or willful ignorance of facts that would disprove the allegation.",
     "fact_ids": [
-      "FACT-RULE-510-4-005"
+      "FACT-APA-1-07-001"
     ]
   },
   {
@@ -5646,7 +5630,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 1.08 provides that psychologists do not deny persons employment, advancement, admissions, or tenure based solely upon their having made or their being the subject of an ethics complaint.",
     "fact_ids": [
-      "FACT-RULE-510-4-006"
+      "FACT-APA-1-08-001"
     ]
   },
   {
@@ -5664,7 +5648,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 2.01(f) requires that when assuming forensic roles, psychologists are or become reasonably familiar with the judicial or administrative rules governing their roles.",
     "fact_ids": [
-      "FACT-RULE-510-4-007"
+      "FACT-APA-2-01-002"
     ]
   },
   {
@@ -5682,7 +5666,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 2.04 mandates that psychologists' work is based upon established scientific and professional knowledge of the discipline.",
     "fact_ids": [
-      "FACT-RULE-510-4-008"
+      "FACT-APA-2-04-001"
     ]
   },
   {
@@ -5700,7 +5684,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 2.06(a) requires psychologists to refrain from initiating an activity when they know or should know that there is a substantial likelihood that their personal problems will prevent them from performing work-related activities in a competent manner.",
     "fact_ids": [
-      "FACT-RULE-510-4-009"
+      "FACT-APA-2-06-002"
     ]
   },
   {
@@ -5718,7 +5702,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 3.03 provides that psychologists do not knowingly engage in behavior that is harassing or demeaning to persons with whom they interact in their work based on factors such as those persons' age, gender, gender identity, race, ethnicity, culture, national origin, religion, sexual orientation, disability, language, or socioeconomic status. (Unfair discrimination is addressed separately in Standard 3.01.)",
     "fact_ids": [
-      "FACT-RULE-510-4-010"
+      "FACT-APA-3-03-001"
     ]
   },
   {
@@ -5736,7 +5720,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 3.06 mandates that psychologists refrain from taking on a professional role when personal, scientific, professional, legal, financial, or other interests or relationships could reasonably be expected to impair their objectivity, competence, or effectiveness, or expose the person or organization to harm or exploitation.",
     "fact_ids": [
-      "FACT-RULE-510-4-011"
+      "FACT-APA-3-06-001"
     ]
   },
   {
@@ -5754,7 +5738,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 3.09 provides that when indicated and professionally appropriate, psychologists cooperate with other professionals in order to serve their clients/patients effectively and appropriately.",
     "fact_ids": [
-      "FACT-RULE-510-4-012"
+      "FACT-APA-3-09-001"
     ]
   },
   {
@@ -5772,7 +5756,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 3.10(b) requires that for persons who are legally incapable of giving informed consent, psychologists nonetheless provide an appropriate explanation, seek the individual's assent, consider such persons' preferences and best interests, and obtain appropriate permission from a legally authorized person if permitted by law.",
     "fact_ids": [
-      "FACT-RULE-510-4-013"
+      "FACT-APA-3-10-001"
     ]
   },
   {
@@ -5790,7 +5774,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 3.10(c) specifies that when psychological services are court ordered or otherwise mandated, psychologists inform the individual of the nature of the anticipated services, including whether the services are court ordered or mandated and any limits of confidentiality, before proceeding.",
     "fact_ids": [
-      "FACT-RULE-510-4-014"
+      "FACT-APA-3-10-002"
     ]
   },
   {
@@ -5808,7 +5792,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 3.10(d) establishes that psychologists appropriately document written or oral consent, permission, and assent.",
     "fact_ids": [
-      "FACT-RULE-510-4-015"
+      "FACT-APA-3-10-003"
     ]
   },
   {
@@ -5826,7 +5810,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 3.11(a) mandates providing advance information about the nature/objectives of services, intended recipients, which individuals are clients, the relationship with each person and the organization, probable uses of information, who will have access to info, and limits of confidentiality.",
     "fact_ids": [
-      "FACT-RULE-510-4-016"
+      "FACT-APA-3-11-001"
     ]
   },
   {
@@ -5844,7 +5828,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 3.11(b) requires that if psychologists are precluded by law or organizational roles from providing information to particular individuals or groups, they so inform those individuals or groups at the outset of the service.",
     "fact_ids": [
-      "FACT-RULE-510-4-017"
+      "FACT-APA-3-11-002"
     ]
   },
   {
@@ -5862,7 +5846,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 4.02(a) provides that psychologists discuss the relevant limits of confidentiality and the foreseeable uses of information; Standard 4.02(b) provides that, unless it is not feasible or is contraindicated, the discussion occurs at the outset of the relationship and thereafter as new circumstances may warrant.",
     "fact_ids": [
-      "FACT-RULE-510-4-018"
+      "FACT-APA-4-02-002"
     ]
   },
   {
@@ -5880,8 +5864,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 4.02(c) requires psychologists who offer services, products, or information via electronic transmission to inform clients/patients of the risks to privacy and limits of confidentiality.",
     "fact_ids": [
-      "FACT-RULE-510-2-015",
-      "FACT-RULE-510-4-020"
+      "FACT-APA-4-02-003"
     ]
   },
   {
@@ -5899,7 +5882,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 4.04(b) provides that psychologists discuss confidential information obtained in their work only for appropriate scientific or professional purposes and only with persons clearly concerned with such matters.",
     "fact_ids": [
-      "FACT-RULE-510-4-021"
+      "FACT-APA-4-04-002"
     ]
   },
   {
@@ -5917,7 +5900,7 @@
     "correct_option": "D",
     "explanation": "APA Standard 4.05(b) allows disclosure without consent only as mandated by law, or where permitted by law for a valid purpose such as to: (1) provide needed professional services; (2) obtain appropriate professional consultations; (3) protect the client/patient, psychologist, or others from harm; or (4) obtain payment for services (in which instance disclosure is limited to the minimum necessary).",
     "fact_ids": [
-      "FACT-RULE-510-4-022"
+      "FACT-APA-4-05-002"
     ]
   },
   {
@@ -5935,7 +5918,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 4.05(b)(4) specifies that when disclosing confidential information to obtain payment for services, disclosure is limited to the minimum that is necessary to achieve the purpose.",
     "fact_ids": [
-      "FACT-RULE-510-4-023"
+      "FACT-APA-4-05-003"
     ]
   },
   {
@@ -5953,7 +5936,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.03 requires that psychologists maintain competence in their areas of practice and undertake new areas of practice only after obtaining appropriate education, training, and professional consultation to ensure competence.",
     "fact_ids": [
-      "FACT-RULE-510-4-024"
+      "FACT-RULE-510-5-03-001"
     ]
   },
   {
@@ -5971,7 +5954,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.03(2) requires psychologists to maintain competency through continuing education, consultation, and/or other procedures, in conformance with current standards of scientific or professional knowledge.",
     "fact_ids": [
-      "FACT-RULE-510-4-025"
+      "FACT-RULE-510-5-03-002"
     ]
   },
   {
@@ -5989,7 +5972,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.06 provides that psychologists arrange for appropriate consultations and referrals based principally on the best interests of their clients/patients, with appropriate consent and subject to other relevant considerations.",
     "fact_ids": [
-      "FACT-RULE-510-4-026"
+      "FACT-RULE-510-5-06-008"
     ]
   },
   {
@@ -6007,7 +5990,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.06 requires that psychologists make reasonable arrangements for another appropriate professional to deal with the emergency needs of clients/patients during foreseeable absences from practice.",
     "fact_ids": [
-      "FACT-RULE-510-4-027"
+      "FACT-RULE-510-5-06-009"
     ]
   },
   {
@@ -6025,8 +6008,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.02(5) defines a professional relationship as a mutually agreed upon relationship between a psychologist and patients, clients, students, supervisees, employees, contractors, or other mental health providers.",
     "fact_ids": [
-      "FACT-RULE-510-4-028",
-      "FACT-RULE-510-5-012"
+      "FACT-RULE-510-5-02-003"
     ]
   },
   {
@@ -6044,8 +6026,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.02 distinguishes an employee from an independent contractor based on control: an employer controls and directs the time, manner, and method of an employee's work, whereas an independent contractor retains control over those aspects.",
     "fact_ids": [
-      "FACT-RULE-510-4-029",
-      "FACT-RULE-510-5-013"
+      "FACT-RULE-510-5-02-004"
     ]
   },
   {
@@ -6063,8 +6044,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.02 clarifies that an independent contractor provides psychological services under their own license and authority, rather than in an employer-directed or delegated supervisory relationship.",
     "fact_ids": [
-      "FACT-RULE-510-4-030",
-      "FACT-RULE-510-5-014"
+      "FACT-RULE-510-5-02-005"
     ]
   },
   {
@@ -6082,7 +6062,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-5-.02(10), defining 'employee', notes that an employee generally receives a year end IRS W-2 tax form.",
     "fact_ids": [
-      "FACT-43-39-1-002"
+      "FACT-RULE-510-5-02-006"
     ]
   },
   {
@@ -6100,7 +6080,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-5-.02(11), defining 'independent contractor', notes that an independent contractor generally receives a year end IRS 1099 tax form.",
     "fact_ids": [
-      "FACT-43-39-1-002"
+      "FACT-RULE-510-5-02-007"
     ]
   },
   {
@@ -6118,7 +6098,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-2 establishes the official title of the regulatory entity as the 'State Board of Examiners of Psychologists.'",
     "fact_ids": [
-      "FACT-43-39-1-003"
+      "FACT-43-39-2-002"
     ]
   },
   {
@@ -6136,7 +6116,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-6 provides that a license issued under the article shall give absolute authority to the person to whom it is issued to practice psychology in this state.",
     "fact_ids": [
-      "FACT-43-39-6-001"
+      "FACT-43-39-6-002"
     ]
   },
   {
@@ -6154,7 +6134,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-6 specifies that licenses issued by the Board shall be attested by the division director under the official seal of the Board.",
     "fact_ids": [
-      "FACT-43-39-6-002"
+      "FACT-43-39-6-003"
     ]
   },
   {
@@ -6172,7 +6152,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-6 establishes that it is the duty of the division director to aid the prosecuting attorneys of the state in the enforcement of Chapter 39 and in the prosecution of any persons violating its provisions.",
     "fact_ids": [
-      "FACT-43-39-6-002"
+      "FACT-43-39-6-004"
     ]
   },
   {
@@ -6190,7 +6170,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-8 mandates that any person wishing to practice psychology in Georgia must apply to the Board, meet all statutory requirements, pass required examinations, and obtain a license.",
     "fact_ids": [
-      "FACT-43-39-8-003"
+      "FACT-43-39-8-005"
     ]
   },
   {
@@ -6226,7 +6206,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-11 was repealed by Ga. L. 1986 and is designated as 'Reserved' in the Official Code of Georgia Annotated.",
     "fact_ids": [
-      "FACT-43-39-1-001"
+      "FACT-43-39-11-001"
     ]
   },
   {
@@ -6244,7 +6224,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-15 authorizes the Board to waive continuing education requirements in cases of hardship, disability, illness, or under such other circumstances as the Board deems appropriate.",
     "fact_ids": [
-      "FACT-43-39-13-006"
+      "FACT-43-39-15-001"
     ]
   },
   {
@@ -6262,7 +6242,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-15 provides that rules and regulations concerning accreditation of continuing education programs and the assignment of credit must be promulgated by the Board at least one year prior to implementation of continuing education requirements for renewal of licensure.",
     "fact_ids": [
-      "FACT-43-39-13-006"
+      "FACT-43-39-15-002"
     ]
   },
   {
@@ -6280,7 +6260,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-17 explicitly makes it unlawful for any person not licensed under Chapter 39 to use the title 'psychologist' or offer psychological services, subject only to specific statutory exemptions in § 43-39-7.",
     "fact_ids": [
-      "FACT-43-39-14-001"
+      "FACT-43-39-17-002"
     ]
   },
   {
@@ -6298,7 +6278,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-18 provides that the practice of psychology without a license is declared to be a menace and a nuisance and to be dangerous to public health, safety, and welfare, and may be enjoined by the Board.",
     "fact_ids": [
-      "FACT-43-39-15-001"
+      "FACT-43-39-18-004"
     ]
   },
   {
@@ -6316,8 +6296,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(a),(d) authorizes licensing boards to refuse to grant or renew a license, administer a reprimand, suspend, revoke, restrict, place on probation, or impose civil fines up to $500 per violation.",
     "fact_ids": [
-      "FACT-43-1-19-001",
-      "FACT-RULE-510-5-015"
+      "FACT-43-1-19-006"
     ]
   },
   {
@@ -6335,7 +6314,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-19(a)(1) provides that if the board is not satisfied as to the applicant's qualifications, it may deny a license without a prior hearing; provided, however, that the applicant shall be allowed to appear before the board if he or she so desires.",
     "fact_ids": [
-      "FACT-43-1-19-002"
+      "FACT-43-1-19-007"
     ]
   },
   {
@@ -6353,7 +6332,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(a)(2) establishes that knowingly making misleading, deceptive, or fraudulent representations in the practice of a business or profession is grounds for board disciplinary action.",
     "fact_ids": [
-      "FACT-43-1-19-002"
+      "FACT-43-1-19-008"
     ]
   },
   {
@@ -6371,7 +6350,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-19(a)(4)(A)(iii) lists, as a ground, having been arrested, charged, and sentenced for a felony or crime involving moral turpitude when the sentence was imposed as a result of a plea of nolo contendere. Under § 43-1-19(q), a board may not refuse or revoke a license on that basis unless the offense directly relates to the occupation.",
     "fact_ids": [
-      "FACT-43-1-19-001"
+      "FACT-43-1-19-009"
     ]
   },
   {
@@ -6389,7 +6368,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(a)(4)(A) lists, as grounds, having been arrested, charged, and sentenced for a felony or crime involving moral turpitude when the sentence was imposed under first offender laws ((i)) or when an adjudication of guilt or sentence was otherwise withheld or not entered ((iv)). Under § 43-1-19(q), a board may not refuse or revoke a license on that basis unless the offense directly relates to the occupation.",
     "fact_ids": [
-      "FACT-24-5-501-003"
+      "FACT-43-1-19-010"
     ]
   },
   {
@@ -6407,8 +6386,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 24-5-501(a)(1) lists communications between husband and wife among the admissions and communications excluded from evidence on grounds of public policy.",
     "fact_ids": [
-      "FACT-24-5-501-001",
-      "FACT-43-39-16-001"
+      "FACT-24-5-501-003"
     ]
   },
   {
@@ -6426,7 +6404,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 24-5-501(b)(1) defines 'psychotherapy' as the employment of psychotherapeutic techniques, and (b)(2) gives 'psychotherapeutic techniques' the same meaning as provided in Code Section 43-10A-3.",
     "fact_ids": [
-      "FACT-24-5-501-002"
+      "FACT-24-5-501-004"
     ]
   },
   {
@@ -6444,7 +6422,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 16-13-111 establishes mandatory professional license sanctions upon conviction of any felony or misdemeanor offense involving the manufacture, distribution, trafficking, sale, or possession of controlled substances or marijuana.",
     "fact_ids": [
-      "FACT-16-13-110-001"
+      "FACT-16-13-111-004"
     ]
   },
   {
@@ -6462,7 +6440,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-13-111(d) provides that the individual may be entitled to reinstatement of his or her license upon successful completion of a drug abuse treatment and education program approved by the licensing authority.",
     "fact_ids": [
-      "FACT-16-13-111-001"
+      "FACT-16-13-111-005"
     ]
   },
   {
@@ -6480,7 +6458,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 16-13-111 specifies that statutory sanctions for drug convictions are minimum standards; licensing boards retain full authority to impose more stringent sanctions or additional conditions.",
     "fact_ids": [
-      "FACT-16-13-111-001"
+      "FACT-16-13-111-006"
     ]
   },
   {
@@ -6498,7 +6476,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 16-13-113 provides that nothing in the drug sanction article shall be construed to limit or restrict the authority of any licensing authority to take other disciplinary action; the article is supplemental to existing authority.",
     "fact_ids": [
-      "FACT-16-13-111-001"
+      "FACT-16-13-113-001"
     ]
   },
   {
@@ -6516,7 +6494,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 16-13-112 provides that the implementation and enforcement of sanctions under this article shall be governed by the administrative procedures established by law for each respective licensing authority.",
     "fact_ids": [
-      "FACT-16-13-111-001"
+      "FACT-16-13-112-001"
     ]
   },
   {
@@ -6534,7 +6512,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 30-5-4(a)(2) provides that any other person having a reasonable cause to believe that a disabled adult or elder person is in need of protective services or has been the victim of abuse, neglect, or exploitation may report such information.",
     "fact_ids": [
-      "FACT-30-5-4-001"
+      "FACT-30-5-4-008"
     ]
   },
   {
@@ -6552,7 +6530,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.01(1)(g)1 specifies that the national licensing examination (EPPP) is developed and owned by the Association of State and Provincial Psychology Boards (ASPPB).",
     "fact_ids": [
-      "FACT-RULE-510-2-002"
+      "FACT-RULE-510-2-01-011"
     ]
   },
   {
@@ -6570,7 +6548,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.01(1)(g)1 provides that the Georgia Board will accept the standard passing score set by ASPPB for each administration of the EPPP.",
     "fact_ids": [
-      "FACT-RULE-510-2-002"
+      "FACT-RULE-510-2-01-012"
     ]
   },
   {
@@ -6588,7 +6566,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.01(1)(g)1 specifies that EPPP Part 1 (Knowledge) may be taken after all coursework has been completed, prior to internship and postdoctoral supervised work experience.",
     "fact_ids": [
-      "FACT-RULE-510-2-002"
+      "FACT-RULE-510-2-01-013"
     ]
   },
   {
@@ -6606,7 +6584,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.01(1)(g)1 provides that EPPP Part 2 (Skills) may be taken after all requirements for the doctoral degree including the internship have been completed.",
     "fact_ids": [
-      "FACT-RULE-510-2-002"
+      "FACT-RULE-510-2-01-014"
     ]
   },
   {
@@ -6624,7 +6602,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.01(1)(g)1(i) states that after three unsuccessful attempts, the applicant must earn in person a minimum of 3 semester hours of Board-approved graduate coursework or 15 hours of Board-approved CE prior to each retake for the fourth, fifth, or sixth exam.",
     "fact_ids": [
-      "FACT-RULE-510-2-001"
+      "FACT-RULE-510-2-01-015"
     ]
   },
   {
@@ -6642,7 +6620,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-2-.01(1)(g)1(ii) specifies that after six unsuccessful attempts, the applicant must earn in person a minimum of 9 semester hours of Board-approved graduate coursework or 45 hours of approved CE prior to each retake starting with the seventh attempt.",
     "fact_ids": [
-      "FACT-RULE-510-5-001"
+      "FACT-RULE-510-2-01-016"
     ]
   },
   {
@@ -6660,7 +6638,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-2-.01(1)(g)1(i)-(ii) mandates that documentation of attendance must be by letter from the instructor or by official APA, CPA, or GPA certificate.",
     "fact_ids": [
-      "FACT-RULE-510-5-002"
+      "FACT-RULE-510-2-01-017"
     ]
   },
   {
@@ -6678,7 +6656,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-2-.01(1)(g)3(ii) specifies that a licensure candidate who fails the subcommittee-administered oral examination will be scheduled for a Full Board Exam.",
     "fact_ids": [
-      "FACT-RULE-510-5-003"
+      "FACT-RULE-510-2-01-018"
     ]
   },
   {
@@ -6696,7 +6674,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-2-.01(1)(g)3(ii) defines a Full Board oral examination as an oral exam in which the majority of Board members are present.",
     "fact_ids": [
-      "FACT-RULE-510-5-004"
+      "FACT-RULE-510-2-01-019"
     ]
   },
   {
@@ -6714,8 +6692,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-7-.01 states that licenses may be renewed within thirty-one (31) days after expiration upon payment of a late renewal penalty fee in addition to the renewal fee.",
     "fact_ids": [
-      "FACT-43-39-12-001",
-      "FACT-RULE-510-7-001"
+      "FACT-RULE-510-7-01-004"
     ]
   },
   {
@@ -6733,7 +6710,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-7-.01 provides that failure to renew a license within thirty-one (31) days of its expiration causes the license to be considered lapsed; reinstatement is at the sole discretion of the Board.",
     "fact_ids": [
-      "FACT-RULE-510-7-001"
+      "FACT-RULE-510-7-01-005"
     ]
   },
   {
@@ -6751,7 +6728,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-7-.03(1)(a) specifies that a licensee may not practice psychology or use the title 'psychologist' in Georgia while on Inactive Status.",
     "fact_ids": [
-      "FACT-RULE-510-7-003"
+      "FACT-RULE-510-7-03-002"
     ]
   },
   {
@@ -6769,7 +6746,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-7-.03(1)(b) mandates that a licensee who wishes to reactivate an inactive license shall submit an application for reinstatement in accordance with Board Rule 510-7-.02.",
     "fact_ids": [
-      "FACT-RULE-510-7-003"
+      "FACT-RULE-510-7-03-003"
     ]
   },
   {
@@ -6787,7 +6764,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-8-.02(3) explicitly defines 'synchronous activities' as live online interactive video conferences in real time.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-007"
     ]
   },
   {
@@ -6805,7 +6782,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-8-.02(4) defines 'asynchronous activities' as online courses or recordings of previously held programs that one can access on one's own schedule.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-008"
     ]
   },
   {
@@ -6823,7 +6800,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-8-.02(7)(a)3 allows a maximum of 5 CE credits per article for first or second authoring, for a total of up to 10 CE credits per biennium.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-009"
     ]
   },
   {
@@ -6841,7 +6818,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-8-.02(7)(a)2 allows a maximum of 10 CE credits per course for first-time teaching of a semester-long course, with a maximum of 20 CE credits per biennium.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-010"
     ]
   },
   {
@@ -6859,7 +6836,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-8-.02(7)(a)2 provides that each hour of first-time approved workshop presentation counts for 1 hour of CE, with a maximum of 12 CE credits per biennium allowed for two 6-hour workshops.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-011"
     ]
   },
   {
@@ -6877,7 +6854,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-8-.02(7)(a)2 provides that a maximum of 6 CE credits each biennium is allowed for presenting two 3-hour workshops for the first time.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-012"
     ]
   },
   {
@@ -6895,7 +6872,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-8-.02(7)(a)1 specifies that taking and passing graduate-level psychology courses allows a maximum of 20 CE credits per biennium.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-013"
     ]
   },
   {
@@ -6913,7 +6890,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-8-.02(7)(b) provides that if a licensee claims Area II ongoing group consultation, they must earn a minimum of 10 and can earn a maximum of 20 CE credits per biennium.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-013"
     ]
   },
   {
@@ -6931,7 +6908,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-8-.02(6) provides that a psychologist serving on a Board oral examination subcommittee will be awarded 3 ethics CE credits for each day of service, up to a maximum of 6 CE credits per biennium.",
     "fact_ids": [
-      "FACT-RULE-510-8-002"
+      "FACT-RULE-510-8-02-014"
     ]
   },
   {
@@ -6949,7 +6926,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-8-.02(6) states that a psychologist who serves as a peer reviewer for the Board regarding an alleged violation earns 3 ethics CE credits for the current biennium upon Board acknowledgment and submission of a written report.",
     "fact_ids": [
-      "FACT-RULE-510-8-002"
+      "FACT-RULE-510-8-02-015"
     ]
   },
   {
@@ -6967,7 +6944,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-8-.02(7)(c) mandates that required documentation for Area III is an official certificate of attendance/participation issued by the CE presenter/sponsoring organization including date, title, location, and hours.",
     "fact_ids": [
-      "FACT-RULE-510-8-003"
+      "FACT-RULE-510-8-02-016"
     ]
   },
   {
@@ -6985,7 +6962,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-9-.01 explicitly provides that a temporary license is available only to applicants for licensure by endorsement.",
     "fact_ids": [
-      "FACT-RULE-510-3-001"
+      "FACT-RULE-510-9-01-001"
     ]
   },
   {
@@ -7003,7 +6980,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-9-.01(b) requires that the endorsement applicant must have passed both the EPPP and the Georgia Jurisprudence examination and the Board has determined eligibility to sit for the required oral examination.",
     "fact_ids": [
-      "FACT-RULE-510-3-001"
+      "FACT-RULE-510-9-01-002"
     ]
   },
   {
@@ -7021,7 +6998,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-9-.01(c) states that the Temporary License will be in effect for a maximum of 12 months, after which the holder must have obtained full endorsement licensure.",
     "fact_ids": [
-      "FACT-RULE-510-3-001"
+      "FACT-RULE-510-9-01-003"
     ]
   },
   {
@@ -7039,7 +7016,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-9-.02(1) provides that a provisional license may be granted to an individual who has passed all written examinations and completed all requirements for permanent licensure except for the postdoctoral supervised work experience and oral exam.",
     "fact_ids": [
-      "FACT-43-39-11-001"
+      "FACT-RULE-510-9-02-001"
     ]
   },
   {
@@ -7057,7 +7034,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-9-.02(2) states that individuals holding a provisional license are restricted to the stipulations of the supervised work experience requirement. Rule 510-2-.01(4)(c) adds that a provisional license carries all the weight and privileges of licensure except for the requirement of continued supervision for all professional activities throughout the experience.",
     "fact_ids": [
-      "FACT-43-39-11-001"
+      "FACT-RULE-510-9-02-002"
     ]
   },
   {
@@ -7075,7 +7052,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-9-.02(3) specifies that revocation of a provisional license shall not be considered a contested case within the meaning of Chapter 13 of Title 50 (APA), but the holder has the right to appear before the Board.",
     "fact_ids": [
-      "FACT-43-39-11-001"
+      "FACT-RULE-510-9-02-003"
     ]
   },
   {
@@ -7093,7 +7070,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-9-.03(1)(a) requires notice to the Board at least 5 days prior with practice dates, address, and nature of practice, along with a verification form from the licensing jurisdiction indicating no history of disciplinary action.",
     "fact_ids": [
-      "FACT-RULE-510-9-001"
+      "FACT-RULE-510-9-03-007"
     ]
   },
   {
@@ -7111,7 +7088,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-10-.01(a) prohibits rendering or offering to render for a fee or remuneration any service involving the application of psychological principles, including diagnosing mental disorders, psychotherapy, and psychological testing.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-005"
     ]
   },
   {
@@ -7129,7 +7106,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-10-.01(c) explicitly provides that an unlicensed individual may not advertise that he or she is licensed by the Board.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-006"
     ]
   },
   {
@@ -7147,7 +7124,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-10-.01(d)-(e) strictly prohibits unlicensed individuals from using any words, letters, titles, or figures indicating or implying that they are licensed by the Board or are practicing psychology.",
     "fact_ids": [
-      "FACT-43-39-7-001"
+      "FACT-RULE-510-10-01-007"
     ]
   },
   {
@@ -7165,7 +7142,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-10-.03(2) provides that students, trainees, or assistants satisfying statutory and rule requirements may administer and interpret psychological tests under the direct supervision of a currently licensed psychologist.",
     "fact_ids": [
-      "FACT-43-39-1-002"
+      "FACT-RULE-510-10-03-002"
     ]
   },
   {
@@ -7183,7 +7160,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-10-.03(2)(b) explicitly provides that educational and vocational tests, interest inventories, and academic achievement tests are not entirely within the domain of the profession of psychology alone.",
     "fact_ids": [
-      "FACT-43-39-1-002"
+      "FACT-RULE-510-10-03-003"
     ]
   },
   {
@@ -7201,7 +7178,7 @@
     "correct_option": "A",
     "explanation": "Rule 510-1-.03 provides that the Board shall be administered by the Division Director, Professional Licensing Boards Division of the Office of the Secretary of State.",
     "fact_ids": [
-      "FACT-RULE-510-1-001"
+      "FACT-RULE-510-1-03-001"
     ]
   },
   {
@@ -7219,7 +7196,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 19-7-5(e)(2) mandates that an oral report by telephone or written report shall be made immediately, but in no case later than 24 hours from when there is reasonable cause to believe child abuse has occurred.",
     "fact_ids": [
-      "FACT-19-7-5-003"
+      "FACT-19-7-5-007"
     ]
   },
   {
@@ -7237,7 +7214,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 19-7-5(e)(2) provides for reports to a child welfare agency providing protective services, as designated by the Division of Family and Children Services of the Department of Human Services, or, in the absence of such agency, to an appropriate police authority or district attorney.",
     "fact_ids": [
-      "FACT-19-7-5-005"
+      "FACT-19-7-5-008"
     ]
   },
   {
@@ -7255,7 +7232,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 19-7-5(g) explicitly mandates that child abuse must be reported notwithstanding that the reasonable cause is based upon communication otherwise privileged by law (with a narrow exception solely for clergy confession).",
     "fact_ids": [
-      "FACT-19-7-5-006"
+      "FACT-19-7-5-009"
     ]
   },
   {
@@ -7273,7 +7250,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 19-7-5(h) specifies that any mandated reporter who knowingly and willfully fails to report suspected child abuse is guilty of a misdemeanor.",
     "fact_ids": [
-      "FACT-19-7-5-008"
+      "FACT-19-7-5-010"
     ]
   },
   {
@@ -7291,7 +7268,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 19-7-5(f) provides that any person participating in making a child abuse report in good faith shall be immune from any civil or criminal liability that might otherwise be incurred or imposed.",
     "fact_ids": [
-      "FACT-19-7-5-007"
+      "FACT-19-7-5-011"
     ]
   },
   {
@@ -7309,7 +7286,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 37-3-41(d) provides that any psychologist, clinical social worker, licensed professional counselor, marriage and family therapist, or clinical nurse specialist in psychiatric/mental health may perform any act specified by the Code section to be performed by a physician, which includes executing the certificate under subsection (a).",
     "fact_ids": [
-      "FACT-37-3-41-001"
+      "FACT-37-3-41-006"
     ]
   },
   {
@@ -7327,7 +7304,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 37-3-41(c) mandates that any peace officer taking a person into custody shall execute a written report detailing the circumstances, which along with the certificate or court order becomes part of the patient's clinical record.",
     "fact_ids": [
-      "FACT-37-3-41-003"
+      "FACT-37-3-41-007"
     ]
   },
   {
@@ -7345,7 +7322,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 37-3-41(a) mandates that any peace officer, within 72 hours after receiving such certificate, shall make diligent efforts to take into custody the person named and deliver them forthwith to the nearest emergency receiving facility.",
     "fact_ids": [
-      "FACT-37-3-41-002"
+      "FACT-37-3-41-008"
     ]
   },
   {
@@ -7363,7 +7340,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-6-5.1(d) explicitly provides that consent of the victim shall not be a defense to prosecution under this Code section.",
     "fact_ids": [
-      "FACT-16-6-5-1-002"
+      "FACT-16-6-5.1-004"
     ]
   },
   {
@@ -7381,7 +7358,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 16-6-5.1(b)(6) establishes that improper sexual contact in the first degree occurs when an employee or agent knowingly engages in sexually explicit conduct with a person who is the subject of actual or purported psychotherapy treatment or counseling.",
     "fact_ids": [
-      "FACT-16-6-5-1-001"
+      "FACT-16-6-5.1-005"
     ]
   },
   {
@@ -7399,7 +7376,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 16-6-5.1(f) provides that improper sexual contact in the first degree is punishable by 1 to 25 years imprisonment and a fine up to $100,000 (and 10 to 30 years imprisonment if the victim is under 16).",
     "fact_ids": [
-      "FACT-16-6-5-1-003"
+      "FACT-16-6-5.1-006"
     ]
   },
   {
@@ -7417,7 +7394,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 16-6-5.1(c)(6),(g) defines second-degree improper sexual contact as engaging in sexual contact excluding sexually explicit conduct with a client; it is punished as a misdemeanor of a high and aggravated nature, and as a felony (1 to 5 years) upon second conviction.",
     "fact_ids": [
-      "FACT-16-6-5-1-004"
+      "FACT-16-6-5.1-007"
     ]
   },
   {
@@ -7435,7 +7412,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-6-5.1(a)(5.1) defines a 'person in a position of trust' as an individual with whom a parent, guardian, or person in loco parentis has entered into an agreement entrusting education and supervision of the minor.",
     "fact_ids": [
-      "FACT-16-6-5-1-004"
+      "FACT-16-6-5.1-008"
     ]
   },
   {
@@ -7453,7 +7430,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 30-5-4(d) provides that suspected abuse, neglect, or exploitation must be reported notwithstanding that the communication is otherwise made privileged or confidential by law (excepting solely clergy confessions).",
     "fact_ids": [
-      "FACT-30-5-4-003"
+      "FACT-30-5-4-009"
     ]
   },
   {
@@ -7471,7 +7448,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 30-5-4(b)(2) explicitly authorizes that reporting of suspected abuse, neglect, or exploitation of a disabled adult or elder person may be made by oral or written communication.",
     "fact_ids": [
-      "FACT-30-5-4-002"
+      "FACT-30-5-4-010"
     ]
   },
   {
@@ -7489,7 +7466,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 30-5-4(b)(3) provides that when a report is originally made to a law enforcement agency, it shall be forwarded to the director or designee within 24 hours of receipt.",
     "fact_ids": [
-      "FACT-30-5-4-002"
+      "FACT-30-5-4-011"
     ]
   },
   {
@@ -7507,7 +7484,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-7(8) and Rule 510-9-.03 permit an out-of-state licensed psychologist to practice in Georgia for no more than 30 days per calendar year, upon giving 5 days advance notice and submitting verification of no disciplinary history.",
     "fact_ids": [
-      "FACT-RULE-510-9-001"
+      "FACT-43-39-7-003"
     ]
   },
   {
@@ -7525,7 +7502,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-7(9) explicitly excludes from the Georgia licensure requirement any individual practicing pursuant to the Psychology Interjurisdictional Compact (PSYPACT).",
     "fact_ids": [
-      "FACT-43-39-7-010"
+      "FACT-43-39-7-004"
     ]
   },
   {
@@ -7543,7 +7520,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-7(7) exempts students, trainees, and assistants from licensure provided they are under the direct supervision and responsibility of a licensed psychologist and do not use the title 'psychologist'.",
     "fact_ids": [
-      "FACT-43-39-7-008"
+      "FACT-43-39-7-005"
     ]
   },
   {
@@ -7561,7 +7538,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-7(10) specifies that the Georgia Composite Board of Professional Counselors, Social Workers, and Marriage and Family Therapists has sole authority to regulate assessment and testing performed by its licensees.",
     "fact_ids": [
-      "FACT-43-39-7-011"
+      "FACT-43-39-7-006"
     ]
   },
   {
@@ -7579,7 +7556,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-1(7) explicitly provides that nothing in this paragraph shall be construed as permitting the administration or prescription of drugs or in any way infringing upon or restricting the practice of medicine.",
     "fact_ids": [
-      "FACT-43-39-1-005"
+      "FACT-43-39-1-004"
     ]
   },
   {
@@ -7597,7 +7574,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-1(7) states that while psychologists may describe assessments as psychological in nature, 'any such description or labeling shall not be construed to alter the meaning of psychological testing as defined in paragraph (6)'.",
     "fact_ids": [
-      "FACT-43-39-1-002"
+      "FACT-43-39-1-005"
     ]
   },
   {
@@ -7651,7 +7628,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-13(c) provides that 'if the findings of the board are supported by any evidence, then such findings shall be accepted by the court'.",
     "fact_ids": [
-      "FACT-43-39-13-006"
+      "FACT-43-39-13-007"
     ]
   },
   {
@@ -7669,7 +7646,7 @@
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-19(d)(7) authorizes the Board to impose a fine not to exceed $500.00 for each violation of a law, rule, or regulation relating to the licensed profession.",
     "fact_ids": [
-      "FACT-43-1-19-002"
+      "FACT-43-1-19-011"
     ]
   },
   {
@@ -7687,7 +7664,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(c) allows the Board to obtain through subpoena by the division director, upon reasonable grounds, records relating to mental or physical condition, which shall be admissible in Board hearings.",
     "fact_ids": [
-      "FACT-43-1-19-001"
+      "FACT-43-1-19-012"
     ]
   },
   {
@@ -7705,7 +7682,7 @@
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-19(a)(9) provides that an adjudication of mental incompetence automatically suspends the license and prevents renewal for as long as the adjudication remains in effect.",
     "fact_ids": [
-      "FACT-43-1-19-001"
+      "FACT-43-1-19-013"
     ]
   },
   {
@@ -7723,7 +7700,7 @@
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(a)(4)(B) provides that an order entered pursuant to subsection (a) or (c) of Code Section 16-13-2, Article 3 of Chapter 8 of Title 42, or another state's first offender treatment order shall be conclusive evidence of an arrest and sentencing for such offense.",
     "fact_ids": [
-      "FACT-43-1-19-001"
+      "FACT-43-1-19-014"
     ]
   },
   {
@@ -7741,7 +7718,7 @@
     "correct_option": "C",
     "explanation": "Rule 510-5-.06(3)(a)5 provides that the psychologist shall not take primary supervisory responsibility for more than three supervisees engaged in psychological services concurrently without Board approval. Rule 510-2-.05(3)(b) sets the same limit of three interns or fellows for internship/SWE supervisors (I/O supervisors excepted).",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-5-06-010"
     ]
   },
   {
@@ -7759,7 +7736,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.06(3)(a)4 requires the supervisee to fully inform the patient or client of his or her role as supervisee and of the right of the patient or client to confer with the supervising psychologist with regard to any aspect of the services, care, treatment, evaluation, or tests being performed.",
     "fact_ids": [
-      "FACT-RULE-510-2-011"
+      "FACT-RULE-510-5-06-011"
     ]
   },
   {
@@ -7777,7 +7754,7 @@
     "correct_option": "A",
     "explanation": "APA Standard 6.03 (Rule 510-4-.02) explicitly states that psychologists may not withhold records under their control that are requested and needed for a client's/patient's emergency treatment solely because payment has not been received.",
     "fact_ids": [
-      "FACT-RULE-510-5-003"
+      "FACT-RULE-510-4-02-001"
     ]
   },
   {
@@ -7795,7 +7772,7 @@
     "correct_option": "B",
     "explanation": "APA Standard 6.05 (Rule 510-4-.02) specifies that psychologists may barter only if (1) it is not clinically contraindicated, and (2) the resulting arrangement is not exploitative.",
     "fact_ids": [
-      "FACT-RULE-510-4-001"
+      "FACT-RULE-510-4-02-002"
     ]
   },
   {
@@ -7813,7 +7790,7 @@
     "correct_option": "C",
     "explanation": "APA Standard 4.03 (Rule 510-4-.02) requires psychologists to obtain permission from all clients/patients or their legal representatives prior to recording their voices or images.",
     "fact_ids": [
-      "FACT-RULE-510-4-013"
+      "FACT-RULE-510-4-02-003"
     ]
   },
   {
@@ -7831,7 +7808,7 @@
     "correct_option": "D",
     "explanation": "APA Standards 9.04 and 9.11 distinguish between test data (raw and scaled scores, client responses, and notes) and test materials (manuals, instruments, protocols, and test questions, which psychologists must maintain secure).",
     "fact_ids": [
-      "FACT-RULE-510-4-032"
+      "FACT-RULE-510-4-02-004"
     ]
   },
   {
@@ -7849,7 +7826,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-5-.07 provides that the practice of telepsychology is subject to the same standard of care and professional, legal, and ethical responsibilities as in-person psychological practice.",
     "fact_ids": [
-      "FACT-RULE-510-5-008"
+      "FACT-RULE-510-5-07-010"
     ]
   },
   {
@@ -7921,7 +7898,7 @@
     "correct_option": "D",
     "explanation": "Under O.C.G.A. § 43-39-13(a)(1)-(2) and the Administrative Procedure Act, if a psychologist refuses to submit to a compelled physical or mental examination, the Board may summarily suspend the license pending hearing upon finding that public health, safety, or welfare imperatively requires emergency action.",
     "fact_ids": [
-      "FACT-43-39-13-004"
+      "FACT-43-39-13-008"
     ]
   },
   {
@@ -7939,7 +7916,7 @@
     "correct_option": "B",
     "explanation": "Rule 510-1-.04 states that the public may obtain information from the Board or make submissions to the Board by writing the Board at 237 Coliseum Drive, Macon, Georgia 31217 or visiting the website.",
     "fact_ids": [
-      "FACT-RULE-510-1-003"
+      "FACT-RULE-510-1-04-001"
     ]
   },
   {
@@ -7957,7 +7934,7 @@
     "correct_option": "D",
     "explanation": "Rule 510-1-.05 provides that application fees are non-refundable, and that any request for refund of other fees must be made in writing and must be received within one year of the date on which the fee was received by the Board.",
     "fact_ids": [
-      "FACT-RULE-510-1-004"
+      "FACT-RULE-510-1-05-003"
     ]
   },
   {
@@ -7975,7 +7952,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 19-7-5(b)(17) defines 'sexual abuse' as a person's employing, using, persuading, inducing, enticing, or coercing any minor who is not such person's spouse to engage in any act which involves one of the listed acts (subparagraphs (A) through (J)). It includes consensual sex acts between minors if any individual is less than 14 years of age, but not consensual sex acts between a minor and an adult who is not more than four years older than the minor.",
     "fact_ids": [
-      "FACT-19-7-5-009"
+      "FACT-19-7-5-012"
     ]
   },
   {
@@ -7993,7 +7970,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 19-7-5(c)(2) requires such a person to notify the person in charge of the hospital, school, agency, or facility, or the designated delegate, and the person so notified shall report or cause a report to be made. An employee or volunteer who makes a report to the person designated 'shall be deemed to have fully complied with this subsection.' The person in charge may not exercise any control, restraint, or modification or make any other change to the information provided by the reporter.",
     "fact_ids": [
-      "FACT-19-7-5-011"
+      "FACT-19-7-5-013"
     ]
   },
   {
@@ -8281,7 +8258,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 30-5-8(a)(1) makes it unlawful for any person or official required by § 30-5-4(a)(1) to report a case of disabled adult or elder person abuse to fail knowingly and willfully to make such report, and § 30-5-8(a)(2) provides that a violation is a misdemeanor.",
     "fact_ids": [
-      "FACT-30-5-4-005"
+      "FACT-30-5-8-001"
     ]
   },
   {
@@ -8299,7 +8276,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 24-5-501(a)(8) excludes from evidence communications between or among any psychiatrist, psychologist, licensed clinical social worker, clinical nurse specialist in psychiatric/mental health, licensed marriage and family therapist, and licensed professional counselor who are rendering psychotherapy or have rendered psychotherapy to a patient, regarding that patient's communications which are otherwise privileged by paragraph (5), (6), or (7).",
     "fact_ids": [
-      "FACT-24-5-501-004"
+      "FACT-24-5-501-005"
     ]
   },
   {
@@ -8317,7 +8294,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 24-5-501(a)(8) excludes from evidence communications between or among any psychiatrist, psychologist, licensed clinical social worker, clinical nurse specialist in psychiatric/mental health, licensed marriage and family therapist, and licensed professional counselor who are rendering psychotherapy or have rendered psychotherapy to a patient, regarding that patient's communications which are otherwise privileged by paragraph (5), (6), or (7).",
     "fact_ids": [
-      "FACT-24-5-501-005"
+      "FACT-24-5-501-006"
     ]
   },
   {
@@ -8335,7 +8312,7 @@
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-8(b)(6) requires a candidate to furnish satisfactory evidence that the candidate has satisfactory results from a fingerprint record check report conducted by the Georgia Crime Information Center and the Federal Bureau of Investigation, as determined by the Board. Applying constitutes express consent to a criminal background check, and the applicant is responsible for all associated fees. (O.C.G.A. § 43-1-27, by contrast, is the 10-day felony-conviction notice requirement.)",
     "fact_ids": [
-      "FACT-43-1-27-001"
+      "FACT-43-39-8-006"
     ]
   },
   {
@@ -8425,7 +8402,7 @@
     "correct_option": "B",
     "explanation": "The PSI Candidate Information Bulletin specifies that the examination fee is $85 for each examination attempt (initial examination or re-examination), which is non-refundable and non-transferable.",
     "fact_ids": [
-      "FACT-PSI-006"
+      "FACT-PSI-005"
     ]
   },
   {
@@ -8443,7 +8420,7 @@
     "correct_option": "D",
     "explanation": "The PSI Candidate Information Bulletin states that candidates submitting registrations by fax should allow 4 business days to process the registration; after 4 business days, they may call PSI to schedule the examination.",
     "fact_ids": [
-      "FACT-PSI-007"
+      "FACT-PSI-006"
     ]
   },
   {
@@ -8461,7 +8438,7 @@
     "correct_option": "D",
     "explanation": "The PSI Candidate Information Bulletin specifies that any personal items left behind at the testing center that remain unclaimed after 30 days will be disposed of or donated at PSI's discretion.",
     "fact_ids": [
-      "FACT-PSI-008"
+      "FACT-PSI-007"
     ]
   },
   {
@@ -8479,7 +8456,7 @@
     "correct_option": "B",
     "explanation": "The PSI Candidate Information Bulletin content outline distributes the 50 scored questions as follows: Professional Relationships (14), Licensure and Regulations (13), Competence (9), Assessment (6), Privacy and Confidentiality (5), and Recordkeeping and Fees (3). Professional Relationships has the highest single question quota (14 items).",
     "fact_ids": [
-      "FACT-PSI-009"
+      "FACT-PSI-008"
     ]
   },
   {
@@ -8497,7 +8474,7 @@
     "correct_option": "B",
     "explanation": "The PSI Candidate Information Bulletin mandates that candidates present two forms of signature-bearing identification: a primary government-issued ID with photograph and signature, and a secondary ID displaying the candidate's pre-printed legal name.",
     "fact_ids": [
-      "FACT-PSI-010"
+      "FACT-PSI-009"
     ]
   },
   {
@@ -8515,7 +8492,7 @@
     "correct_option": "C",
     "explanation": "The PSI Candidate Information Bulletin explicitly provides that the Georgia Psychology Jurisprudence Examination is closed book; no reference books, legal codes, notes, or outside study aids are permitted in the testing room.",
     "fact_ids": [
-      "FACT-PSI-012"
+      "FACT-PSI-010"
     ]
   },
   {
@@ -8532,7 +8509,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-39-6 gives the Board authority to administer and participate in the 'Psychology Interjurisdictional Compact (Psypact)' set out in Article 2 of the chapter and to recognize and permit the authority to practice interjurisdictional telepsychology and temporary practice in Georgia as established by the compact.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-6-005"
+    ]
   },
   {
     "id": 474,
@@ -8548,7 +8527,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-39-6 authorizes the Board to conduct national background checks by the submission of fingerprints to the Federal Bureau of Investigation through the Georgia Crime Information Center; provided, however, that reports from such record background checks shall not be shared with entities outside of this state.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-6-006"
+    ]
   },
   {
     "id": 475,
@@ -8564,7 +8545,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-39-5(b) provides that the board shall hold at least one regular meeting each year and that called meetings may be held at the discretion of the president or at the written request of any two members of the board.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-5-004"
+    ]
   },
   {
     "id": 476,
@@ -8580,7 +8563,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-39-14(a) provides that a temporary license expires 12 months from the date of its issuance and is not renewable, and that upon a finding by the board that the applicant has failed either the written or oral examination, the board shall revoke such temporary license.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-14-003"
+    ]
   },
   {
     "id": 477,
@@ -8596,7 +8581,9 @@
     },
     "correct_option": "A",
     "explanation": "Article I of the compact (O.C.G.A. § 43-39-22) states that it is intended to regulate the day to day practice of telepsychology by psychologists across state boundaries and the temporary in-person, face-to-face practice of psychology by psychologists across state boundaries for 30 days within a calendar year.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-22-001"
+    ]
   },
   {
     "id": 478,
@@ -8612,7 +8599,9 @@
     },
     "correct_option": "B",
     "explanation": "The compact defines 'E.Passport' as a certificate issued by the Association of State and Provincial Psychology Boards (ASPPB) that promotes the standardization in the criteria of interjurisdictional telepsychology practice and facilitates the process for licensed psychologists to provide telepsychological services across state lines. (The Interjurisdictional Practice Certificate, by contrast, relates to temporary in-person practice.)",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-22-002"
+    ]
   },
   {
     "id": 479,
@@ -8628,7 +8617,9 @@
     },
     "correct_option": "C",
     "explanation": "The compact defines 'Interjurisdictional Practice Certificate (IPC)' as a certificate issued by ASPPB that grants temporary authority to practice based on notification to the State Psychology Regulatory Authority of intention to practice temporarily, and verification of one's qualifications for such practice.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-39-22-003"
+    ]
   },
   {
     "id": 480,
@@ -8644,7 +8635,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(a)(7) makes it a ground for discipline to have knowingly performed any act which in any way aids, assists, procures, advises, or encourages any unlicensed person, or any licensee whose license has been suspended or revoked, to practice a licensed business or profession or to practice outside the scope of any disciplinary limitation placed upon the licensee.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-015"
+    ]
   },
   {
     "id": 481,
@@ -8660,7 +8653,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-19(a)(10) makes it a ground for board action that the licensee or applicant displayed an inability to practice with reasonable skill and safety to the public or has become unable to practice with reasonable skill and safety by reason of illness or use of alcohol, drugs, narcotics, chemicals, or any other type of material.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-016"
+    ]
   },
   {
     "id": 482,
@@ -8676,7 +8671,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(d)(2) authorizes a board to administer a public or private reprimand, but a private reprimand shall not be disclosed to any person except the licensee.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-017"
+    ]
   },
   {
     "id": 483,
@@ -8692,7 +8689,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-19(d)(8) authorizes a board to impose on a licensee or applicant fees or charges in an amount necessary to reimburse the professional licensing board for the administrative and legal costs incurred by the board in conducting an investigative or disciplinary proceeding. (The fine under (d)(7) may not exceed $500.00 for each violation.)",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-018"
+    ]
   },
   {
     "id": 484,
@@ -8708,7 +8707,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(f) provides that initial judicial review of a final decision of a professional licensing board shall be had solely in the superior court of the county of domicile of the board.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-019"
+    ]
   },
   {
     "id": 485,
@@ -8724,7 +8725,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-19(h)(3) provides that all records relating to any person who receives services rendered by the licensee shall be admissible at any hearing held to determine whether a violation has taken place, regardless of any statutory privilege; provided, however, that any documentary evidence relating to a person who received those services shall be reviewed in camera and shall not be disclosed to the public.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-020"
+    ]
   },
   {
     "id": 486,
@@ -8740,7 +8743,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(h)(5) requires the board or the division director to notify the complainant of the disposition of the complaint within 30 days after the conclusion of the investigation, including whether any action was taken and the nature of such action.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-021"
+    ]
   },
   {
     "id": 487,
@@ -8756,7 +8761,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-19(i) provides that a person, firm, corporation, association, authority, or other entity shall be immune from civil and criminal liability for reporting or investigating the acts or omissions of a licensee or applicant, or for initiating or conducting proceedings, if such report is made or action is taken in good faith, without fraud or malice.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-022"
+    ]
   },
   {
     "id": 488,
@@ -8772,7 +8779,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(j) provides that a board may resolve a pending action by the issuance of a letter of concern, which shall not be considered a disciplinary action or a contested case under the Georgia Administrative Procedure Act and shall not be disclosed to any person except the licensee or applicant.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-023"
+    ]
   },
   {
     "id": 489,
@@ -8788,7 +8797,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-19(k) provides that if any licensee or applicant after reasonable notice fails to appear at any hearing of the board, the board may proceed to hear the evidence against such licensee or applicant and take action as if such licensee or applicant had been present.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-024"
+    ]
   },
   {
     "id": 490,
@@ -8804,7 +8815,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-19(p)(1) provides that in that situation a board shall issue the applicant a probationary license under the terms and conditions deemed appropriate by such board. Under (p)(2), this does not supersede the board's consideration of other prior criminal history or later arrests or convictions.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-025"
+    ]
   },
   {
     "id": 491,
@@ -8820,7 +8833,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-19(q)(1) provides that, unless a felony or crime involving moral turpitude directly relates to the occupation for which the license is sought or held, no board shall refuse to grant or shall revoke a license due solely or in part to the conviction, arrest and sentence, first offender or nolo contendere sentence, withheld adjudication, or supervision status listed in the paragraph.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-026"
+    ]
   },
   {
     "id": 492,
@@ -8836,7 +8851,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(q)(2) lists five considerations: (A) the nature and seriousness of the offense and its relationship to the occupation; (B) the age of the individual at the time; (C) the length of time elapsed; (D) all circumstances, including mitigating circumstances or social conditions; and (E) evidence of rehabilitation and present fitness to perform the duties of the occupation.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-027"
+    ]
   },
   {
     "id": 493,
@@ -8852,7 +8869,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 43-1-22 provides that the division director may provide for inactive status licenses for the various professional licensing boards.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-22-001"
+    ]
   },
   {
     "id": 494,
@@ -8868,7 +8887,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 43-1-26 provides that, notwithstanding any provision of Title 43 to the contrary, the power of each professional licensing board to promulgate rules and regulations shall be limited to rules and regulations that are designed to protect the health, safety, and welfare of the public regarding the particular profession, business, or trade regulated by such board.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-26-001"
+    ]
   },
   {
     "id": 495,
@@ -8884,7 +8905,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 43-1-17 provides that the Governor may remove from office any member of a professional licensing board for (1) inability or neglect to perform the duties required of members; (2) incompetence; or (3) dishonest conduct.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-17-001"
+    ]
   },
   {
     "id": 496,
@@ -8900,7 +8923,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 16-13-111(b)(1) requires suspension for not less than three months upon the first conviction; provided, however, that in the case of a first conviction for a misdemeanor the licensing authority shall be authorized to impose a lesser sanction or no sanction upon the licensed individual.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-16-13-111-007"
+    ]
   },
   {
     "id": 497,
@@ -8916,7 +8941,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 19-7-5(e)(2) provides that such reports shall contain the names and addresses of the child and the child's parents or caretakers, if known, the child's age, the nature and extent of the child's injuries, including any evidence of previous injuries, and any other information that the reporting person believes might be helpful in establishing the cause of the injuries and the identity of the perpetrator.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-19-7-5-014"
+    ]
   },
   {
     "id": 498,
@@ -8932,7 +8959,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 19-7-5(b)(4) defines 'child' as any person under 18 years of age.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-19-7-5-002"
+    ]
   },
   {
     "id": 499,
@@ -8948,7 +8977,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 30-5-3(5) defines 'disabled adult' as a person 18 years of age or older who is not a resident and who meets the listed disability criteria, and § 30-5-3(6) defines 'elder person' as a person 65 years of age or older who is not a resident.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-30-5-3-001"
+    ]
   },
   {
     "id": 500,
@@ -8964,7 +8995,9 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 30-5-4(c) provides that anyone who makes a report, testifies in a judicial proceeding arising from the report, provides protective services, or participates in a required investigation shall be immune from any civil liability or criminal prosecution on account of such report, testimony, or participation, unless such person acted in bad faith, with a malicious purpose, or was a party to such crime or fraud.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-30-5-4-012"
+    ]
   },
   {
     "id": 501,
@@ -8980,7 +9013,9 @@
     },
     "correct_option": "A",
     "explanation": "O.C.G.A. § 16-6-5.1(e)(1) provides that the Code section shall not apply to sexually explicit conduct or sexual contact between individuals lawfully married to each other. (Under subsection (d), consent of the victim is not a defense.)",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-16-6-5.1-009"
+    ]
   },
   {
     "id": 502,
@@ -8996,7 +9031,9 @@
     },
     "correct_option": "B",
     "explanation": "O.C.G.A. § 16-6-5.1(c)(6) makes it improper sexual contact in the second degree for an employee or agent to knowingly engage in sexual contact, excluding sexually explicit conduct, with a person who is the subject of the employee or agent's actual or purported psychotherapy treatment or counseling. Under subsection (g), the second degree offense is punished as for a misdemeanor of a high and aggravated nature (with higher penalties where the victim is under 16).",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-16-6-5.1-010"
+    ]
   },
   {
     "id": 503,
@@ -9012,7 +9049,9 @@
     },
     "correct_option": "C",
     "explanation": "O.C.G.A. § 37-3-42(b) provides that any psychologist may perform any act specified by that Code section to be performed by a physician, and that any reference to a physician acting under the Code section shall be deemed to refer equally to a psychologist (a person authorized under Georgia law to practice as a licensed psychologist).",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-37-3-42-001"
+    ]
   },
   {
     "id": 504,
@@ -9028,7 +9067,9 @@
     },
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(4)(a)2(iv) requires that the intern must have completed a minimum of 60 semester hours of graduate course work in psychology prior to the inception of an internship.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-2-05-023"
+    ]
   },
   {
     "id": 505,
@@ -9044,7 +9085,9 @@
     },
     "correct_option": "A",
     "explanation": "Rule 510-2-.05(4)(c)1(iii) requires that the internship site have two or more psychologists on its staff, at least one of whom satisfies the definition of an internship supervisor, and (iv) requires a minimum of two psychology interns during the internship (the Board may make exceptions in cases of hardship).",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-2-05-024"
+    ]
   },
   {
     "id": 506,
@@ -9060,7 +9103,9 @@
     },
     "correct_option": "B",
     "explanation": "Rule 510-2-.05(4)(a)2(i) requires that an internship be completed in no less than 11 months and no more than 24 months after its inception, and that I/O internships must be completed in 48 months.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-2-05-025"
+    ]
   },
   {
     "id": 507,
@@ -9076,7 +9121,9 @@
     },
     "correct_option": "C",
     "explanation": "Rule 510-2-.05(3)(b) provides that I/O supervisors are not limited to three interns or fellows, but for each intern or fellow the I/O supervisor must spend a minimum of two supervision hours for each 40 hours the intern or fellow works.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-2-05-026"
+    ]
   },
   {
     "id": 508,
@@ -9092,7 +9139,9 @@
     },
     "correct_option": "D",
     "explanation": "Rule 510-2-.05(5)(a)6 provides that SWE conducted in academic settings meets the non-client/patient involvement hours requirement through activities that transmit psychological knowledge or application of psychological principles in the work setting (e.g., teaching, research, university and professional service and governance, and administration).",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-2-05-027"
+    ]
   },
   {
     "id": 509,
@@ -9108,7 +9157,9 @@
     },
     "correct_option": "A",
     "explanation": "Rule 510-2-.05(3)(a) provides that the internship/SWE supervisor may not be an employee of an agency which is headed by the supervisee, nor be employed by an entity in which the supervisee has an interest.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-2-05-028"
+    ]
   },
   {
     "id": 510,
@@ -9124,7 +9175,9 @@
     },
     "correct_option": "B",
     "explanation": "Rule 510-3-.02(c) requires that the applicant have five years of practiced Industrial/Organizational psychology and submit three references from psychologists attesting to the nature of the applicant's expertise, work experience, and quality of work, at least one of which must be from a licensed psychologist.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-3-02-008"
+    ]
   },
   {
     "id": 511,
@@ -9140,7 +9193,9 @@
     },
     "correct_option": "C",
     "explanation": "Rule 510-3-.02(f) provides that the Board may in its discretion deny licensure to an applicant who has had disciplinary action taken against him or her by any licensing authority or professional organization, or whose record reflects any other matter that puts in question his or her competency to practice.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-3-02-009"
+    ]
   },
   {
     "id": 512,
@@ -9156,7 +9211,9 @@
     },
     "correct_option": "D",
     "explanation": "Rule 510-3-.02(a)7 deems equivalent work experience to be (i) three years of full-time practice (at least 30 hours per week for 50 weeks per year) in an organized setting where supervision and collaboration were provided; or (ii) licensure as a psychologist in another jurisdiction for at least five years.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-3-02-010"
+    ]
   },
   {
     "id": 513,
@@ -9172,7 +9229,9 @@
     },
     "correct_option": "A",
     "explanation": "Rule 510-5-.02(1)(c) provides that the legal guardian shall be the client for decision-making purposes, except that the individual receiving services shall be the patient or client for (1) issues directly affecting the physical or emotional safety of the individual, such as sexual or other exploitative dual relationships; and (2) issues specifically reserved to the individual and agreed to by the guardian prior to rendering of services, such as confidential communication in a therapy relationship.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-5-02-008"
+    ]
   },
   {
     "id": 514,
@@ -9188,7 +9247,9 @@
     },
     "correct_option": "B",
     "explanation": "Rule 510-5-.02(4) defines a court order as an action taken by a judge that compels disclosure unless appealed, in contrast to a subpoena which compels only a response and may be issued by an attorney.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-5-02-009"
+    ]
   },
   {
     "id": 515,
@@ -9204,7 +9265,9 @@
     },
     "correct_option": "C",
     "explanation": "Rule 510-5-.04(3) requires the psychologist to store and dispose of written, electronic, and other records of patients and clients in such a manner as to ensure their confidentiality.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-5-04-004"
+    ]
   },
   {
     "id": 516,
@@ -9220,7 +9283,9 @@
     },
     "correct_option": "D",
     "explanation": "Rule 510-5-.06(3)(a)6 provides that the selection and interpretation of psychological tests shall only be made by the psychologist, and that in any written report the psychologist must approve and sign the report. A supervisee who only administers or scores tests need not sign but must be listed as having participated in the collection of the data; when the supervisee participates in writing the report, both must sign.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-5-06-012"
+    ]
   },
   {
     "id": 517,
@@ -9236,7 +9301,9 @@
     },
     "correct_option": "A",
     "explanation": "Rule 510-8-.02(7)(b) provides that an Area II group shall consist of a minimum of three (3) psychologists and up to a maximum of eight (8) licensed participants, with a psychologist group leader holding an unencumbered Georgia license. A psychologist who takes credit from this area must have a minimum of 10 and a maximum of 20 CE credits from it.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-8-02-017"
+    ]
   },
   {
     "id": 518,
@@ -9252,7 +9319,9 @@
     },
     "correct_option": "B",
     "explanation": "Rule 510-9-.04(e)(2) requires proof of 20 hours of continuing education in the two years immediately prior to application. If the requirement is not complete at the time of application, the applicant may be granted a non-renewable 6 month temporary license by consent order, provided the personal interview with the Board has been successfully completed and with the understanding that all continuing education requirements shall be met within 6 months.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-RULE-510-9-04-007"
+    ]
   },
   {
     "id": 519,
@@ -9268,7 +9337,9 @@
     },
     "correct_option": "C",
     "explanation": "Standard 1.03 provides that if the demands of an organization with which psychologists are affiliated or for whom they are working conflict with the Ethics Code, psychologists clarify the nature of the conflict, make known their commitment to the Ethics Code, and to the extent feasible, resolve the conflict in a way that permits adherence to the Ethics Code.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-1-03-001"
+    ]
   },
   {
     "id": 520,
@@ -9284,7 +9355,9 @@
     },
     "correct_option": "D",
     "explanation": "Standard 3.04 provides that psychologists take reasonable steps to avoid harming their clients/patients, students, supervisees, research participants, organizational clients, and others with whom they work, and to minimize harm where it is foreseeable and unavoidable.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-3-04-001"
+    ]
   },
   {
     "id": 521,
@@ -9300,7 +9373,9 @@
     },
     "correct_option": "A",
     "explanation": "Standard 6.07 provides that when psychologists pay, receive payment from, or divide fees with another professional, other than in an employer-employee relationship, the payment to each is based on the services provided (clinical, consultative, administrative, or other) and is not based on the referral itself.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-6-07-001"
+    ]
   },
   {
     "id": 522,
@@ -9316,7 +9391,9 @@
     },
     "correct_option": "B",
     "explanation": "Standard 7.01 provides that psychologists responsible for education and training programs take reasonable steps to ensure that the programs are designed to provide the appropriate knowledge and proper experiences, and to meet the requirements for licensure, certification, or other goals for which claims are made by the program.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-7-01-001"
+    ]
   },
   {
     "id": 523,
@@ -9332,7 +9409,9 @@
     },
     "correct_option": "C",
     "explanation": "Standard 7.03(a) requires reasonable steps to ensure that course syllabi are accurate regarding the subject matter to be covered, bases for evaluating progress, and the nature of course experiences, but does not preclude an instructor from modifying course content or requirements when the instructor considers it pedagogically necessary or desirable, so long as students are made aware of these modifications in a manner that enables them to fulfill course requirements.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-7-03-001"
+    ]
   },
   {
     "id": 524,
@@ -9348,7 +9427,9 @@
     },
     "correct_option": "D",
     "explanation": "Standard 8.01 provides that when institutional approval is required, psychologists provide accurate information about their research proposals and obtain approval prior to conducting the research, and they conduct the research in accordance with the approved research protocol.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-8-01-001"
+    ]
   },
   {
     "id": 525,
@@ -9364,7 +9445,9 @@
     },
     "correct_option": "A",
     "explanation": "Standard 8.06(a) provides that psychologists make reasonable efforts to avoid offering excessive or inappropriate financial or other inducements for research participation when such inducements are likely to coerce participation. Under 8.06(b), when offering professional services as an inducement, psychologists clarify the nature of the services, as well as the risks, obligations, and limitations.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-8-06-001"
+    ]
   },
   {
     "id": 526,
@@ -9380,7 +9463,9 @@
     },
     "correct_option": "B",
     "explanation": "Standard 8.08(a) provides that psychologists provide a prompt opportunity for participants to obtain appropriate information about the nature, results, and conclusions of the research, and take reasonable steps to correct any misconceptions that participants may have of which the psychologists are aware. Under (c), when psychologists become aware that research procedures have harmed a participant, they take reasonable steps to minimize the harm.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-8-08-001"
+    ]
   },
   {
     "id": 527,
@@ -9396,7 +9481,9 @@
     },
     "correct_option": "C",
     "explanation": "Standard 8.09(e) provides that psychologists use a procedure subjecting animals to pain, stress, or privation only when an alternative procedure is unavailable and the goal is justified by its prospective scientific, educational, or applied value.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-8-09-001"
+    ]
   },
   {
     "id": 528,
@@ -9412,7 +9499,9 @@
     },
     "correct_option": "D",
     "explanation": "Standard 9.03(a) requires informed consent for assessments, evaluations, or diagnostic services except when (1) testing is mandated by law or governmental regulations; (2) informed consent is implied because testing is conducted as a routine educational, institutional, or organizational activity; or (3) one purpose of the testing is to evaluate decisional capacity. Informed consent includes an explanation of the nature and purpose of the assessment, fees, involvement of third parties, and limits of confidentiality.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-9-03-001"
+    ]
   },
   {
     "id": 529,
@@ -9428,7 +9517,9 @@
     },
     "correct_option": "A",
     "explanation": "Standard 9.03(c) provides that psychologists using the services of an interpreter obtain informed consent from the client/patient to use that interpreter, ensure that confidentiality of test results and test security are maintained, and include in their recommendations, reports, and diagnostic or evaluative statements, including forensic testimony, discussion of any limitations on the data obtained.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-9-03-002"
+    ]
   },
   {
     "id": 530,
@@ -9444,7 +9535,9 @@
     },
     "correct_option": "B",
     "explanation": "Standard 9.05 provides that psychologists who develop tests and other assessment techniques use appropriate psychometric procedures and current scientific or professional knowledge for test design, standardization, validation, reduction or elimination of bias, and recommendations for use.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-9-05-001"
+    ]
   },
   {
     "id": 531,
@@ -9460,7 +9553,9 @@
     },
     "correct_option": "C",
     "explanation": "Standard 10.02(a) provides that when psychologists agree to provide services to several persons who have a relationship, they take reasonable steps to clarify at the outset (1) which of the individuals are clients/patients and (2) the relationship the psychologist will have with each person, including the psychologist's role and the probable uses of the services provided or the information obtained.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-10-02-001"
+    ]
   },
   {
     "id": 532,
@@ -9476,7 +9571,9 @@
     },
     "correct_option": "D",
     "explanation": "Standard 10.03 provides that when psychologists provide services to several persons in a group setting, they describe at the outset the roles and responsibilities of all parties and the limits of confidentiality.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-10-03-001"
+    ]
   },
   {
     "id": 533,
@@ -9492,7 +9589,9 @@
     },
     "correct_option": "A",
     "explanation": "Standard 10.04 provides that in deciding whether to offer or provide services to those already receiving mental health services elsewhere, psychologists carefully consider the treatment issues and the potential client's/patient's welfare; discuss these issues with the client/patient or another legally authorized person in order to minimize the risk of confusion and conflict; consult with the other service providers when appropriate; and proceed with caution and sensitivity to the therapeutic issues.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-10-04-001"
+    ]
   },
   {
     "id": 534,
@@ -9508,7 +9607,9 @@
     },
     "correct_option": "B",
     "explanation": "Standard 10.09 provides that when entering into employment or contractual relationships, psychologists make reasonable efforts to provide for orderly and appropriate resolution of responsibility for client/patient care in the event that the employment or contractual relationship ends, with paramount consideration given to the welfare of the client/patient.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-APA-10-09-001"
+    ]
   },
   {
     "id": 535,
@@ -9524,6 +9625,8 @@
     },
     "correct_option": "D",
     "explanation": "O.C.G.A. § 43-1-19(a)(11) lists failure to comply with an order for child support as defined by Code Section 19-11-9.3; the applicant or licensee must supply a notice of release from the child support agency showing compliance so that a license may be issued or granted if all other conditions are met.",
-    "fact_ids": []
+    "fact_ids": [
+      "FACT-43-1-19-028"
+    ]
   }
 ]
