@@ -41,11 +41,13 @@ No version number, tag or release has been assigned yet.
 - Cards 92 and 391 now ask and answer the same point as their questions. (ANS-017)
 - Added 63 questions and cards (Q473–Q535) for provisions that had none, including the 15 APA standards with no question. (COV-004, COV-005)
 - A second, independent read of all 535 items against the sources led to 72 further corrections of detail, citation and card wording; a third read of the items changed in that pass led to 4 more (Q79, Q237, Q300, Q331).
-- Pool: 535 questions, 535 cards; card *n* is the card for question *n*.
+- A further sweep of every held source file, provision by provision, for testable facts with no question led to 246 more questions and cards (Q536–Q781). They cover the five remaining procedural gaps (O.C.G.A. § 43-39-5(e), § 43-39-21, Rules 510-1-.06, 510-1-.07, 510-3-.03, and Rule 510-6-.02 in detail) and, among others, the working rules of the Psychology Interjurisdictional Compact (§ 43-39-22), the grounds and procedure of § 43-1-19, the licensing exemptions of § 43-39-7, the involuntary-treatment definitions and hearing rights of § 37-3-1, child and adult abuse definitions, continuing education documentation, supervision rules and further APA standards. Each new item was written from the held text and then checked against it by a second reader; 49 were corrected in that check. (COV-004)
+- Q81 (immunity under § 30-5-4(c)) and Q136 (APA 9.08) reworded to the source's terms.
+- Pool: 781 questions, 781 cards; card *n* is the card for question *n*.
 
 ### Fact inventory
 
-- Rebuilt `data/fact_inventory.json`: 529 facts, one per tested point, each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
+- Rebuilt `data/fact_inventory.json`: 775 facts, one per tested point, each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
 - Validation now fails if a fact links to a question or card that cites a different provision, or if any question is unlinked. (COV-003)
 
 ### Categories
@@ -55,7 +57,7 @@ No version number, tag or release has been assigned yet.
 - Sex-offence statutes (§§ 16-6-3, 16-6-4, 16-6-5) grouped with § 16-6-5.1 under Professional Relationships. (CAT-003)
 - The ten PSI exam-logistics items are tagged `exam-logistics`: kept for study, never drawn into simulated exams or printed forms. (CAT-004)
 - Six scattered items moved; every `subtopic` now names the item's source family. (CAT-005)
-- Items per domain: Professional Relationships 82, Licensure 284, Competence 87, Assessment 32, Privacy 26, Recordkeeping 24. (CAT-006, partly)
+- Items per domain: Professional Relationships 104, Licensure 425, Competence 146, Assessment 44, Privacy 35, Recordkeeping 27. (CAT-006, partly)
 
 ### Generators and practice forms
 

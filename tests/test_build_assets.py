@@ -187,7 +187,7 @@ def test_generate_compendium(tmp_path: Path):
     assert "http://johnbflemingphd.com" in q_text
     assert "Q1." in q_text
     assert "Q435." in q_text
-    assert "Q535." in q_text
+    assert "Q781." in q_text
     # Questions section must NOT reveal the correct option
     assert "Correct Option:" not in q_text
 
@@ -199,7 +199,7 @@ def test_generate_compendium(tmp_path: Path):
     assert "http://johnbflemingphd.com" in k_text
     assert "Q1" in k_text
     assert "Q435" in k_text
-    assert "Q535" in k_text
+    assert "Q781" in k_text
 
     html_text = html_path.read_text(encoding="utf-8")
     assert "John B. Fleming, PhD" in html_text
@@ -398,7 +398,7 @@ def test_generate_web_quizzer(tmp_path: Path):
     # Check that all questions are serialized
     assert '"id": 1' in content
     assert '"id": 435' in content
-    assert '"id": 535' in content
+    assert '"id": 781' in content
     assert "localStorage" in content
     assert 'id="stats-modal"' in content
     assert "gamb_stats" in content

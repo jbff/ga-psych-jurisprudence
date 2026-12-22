@@ -56,7 +56,7 @@ def get_pool_metadata() -> dict[str, Any]:
     return {
         "version": QUESTION_POOL_VERSION,
         "date": QUESTION_POOL_DATE,
-        "total_questions": 535,
+        "total_questions": 781,
         "description": "Georgia Psychology Jurisprudence Examination curated question bank",
     }
 
