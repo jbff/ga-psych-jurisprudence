@@ -15,11 +15,11 @@
 
 | Timeframe | Statutory / Regulatory Rule | Legal Authority |
 | :--- | :--- | :--- |
-| **24 Hours** | **Child abuse reporting deadline**: Psychologists must report suspected child abuse immediately and in no case later than **24 Hours** after forming reasonable cause. | O.C.G.A. § 19-7-5(e) |
-| **24 Hours** | **Elder & disabled adult abuse report forwarding**: Law enforcement agency receiving elder/disabled adult abuse report must forward it within **24 Hours** to Adult Protective Services (APS) and prosecuting attorney. | O.C.G.A. § 30-5-4(e) |
-| **48 Hours** | **Form 1013 involuntary examination certificate**: Psychologist must have personally examined the individual within the preceding **48 Hours** before issuing certificate. | O.C.G.A. § 37-3-41(a) |
-| **48 Hours** | **Court apprehension order petition**: Two affiants must have personally observed the individual's condition within the preceding **48 Hours** before filing affidavit with probate court. | O.C.G.A. § 37-3-41(b) |
-| **72 Hours** | **Form 1013 peace officer custody execution**: Peace officer receiving Form 1013 certificate must execute apprehension and transport to an emergency receiving facility within **72 Hours**. | O.C.G.A. § 37-3-41(a) |
+| **24 Hours** | **Child abuse report**: immediately, and in no case later than 24 hours from the time there is reasonable cause to believe abuse has occurred. | O.C.G.A. § 19-7-5(e) |
+| **24 Hours** | **Elder / disabled adult abuse report forwarding**: a law enforcement agency that receives a report forwards it to the director or designee within 24 hours of receipt. | O.C.G.A. § 30-5-4(b)(3) |
+| **48 Hours** | **Emergency examination certificate**: based on personal examination within the preceding 48 hours. | O.C.G.A. § 37-3-41(a) |
+| **48 Hours** | **Court order for examination**: affidavits of at least two persons who saw the person within the preceding 48 hours. | O.C.G.A. § 37-3-41(b) |
+| **72 Hours** | **Peace officer custody**: within 72 hours after receiving the certificate, diligent efforts to take the person into custody. | O.C.G.A. § 37-3-41(a) |
 
 ---
 
@@ -27,20 +27,20 @@
 
 | Timeframe | Statutory / Regulatory Rule | Legal Authority |
 | :--- | :--- | :--- |
-| **5 Days** | **Out-of-state temporary practice notice**: Non-resident licensed psychologists must provide at least **5 Days** prior written notice to the Board before commencing practice (max 30 days/calendar year). | Rule 510-9-.03; O.C.G.A. § 43-39-7(8) |
-| **7 Days** | **Form 1013 certificate validity**: Form 1013 involuntary examination certificate expires and is valid for no more than **7 Days** from date of execution. | O.C.G.A. § 37-3-41(a) |
-| **7 Days** | **Court apprehension order validity**: Probate court order authorizing peace officer custody for evaluation expires **7 Days** after issuance if unexecuted. | O.C.G.A. § 37-3-41(b) |
-| **10 Days** | **Felony conviction reporting**: Licensees must notify the Board in writing within **10 Days** of any felony conviction or guilty/nolo plea. | O.C.G.A. § 43-1-27 |
-| **10 Days** | **Controlled substance conviction reporting**: Mandatory written notification to Board within **10 Days** of conviction for any violation under Georgia Controlled Substances Act. | O.C.G.A. § 16-13-111 |
-| **30 Days** | **GAMB re-examination waiting period**: Applicants who fail the Georgia Jurisprudence Exam must wait a minimum of **30 Days** before re-examination. | Rule 510-2-.01 |
-| **30 Days** | **Out-of-state temporary practice limit**: Non-resident licensed psychologists permitted temporary practice in Georgia up to **30 Days** per calendar year. | O.C.G.A. § 43-39-7(8); Rule 510-9-.03 |
-| **30 Days** | **PSYPACT IPC temporary practice limit**: In-person practice under Interjurisdictional Practice Certificate permitted up to **30 Days** per calendar year per member state. | O.C.G.A. § 43-39-20 |
-| **30 Days** | **Application deficiency response**: Applicant must respond within **30 Days** to Board requests for supplementary application materials. | Rule 510-2-.01 |
-| **30 Days** | **Out-of-state disciplinary notification**: Licensee must report any disciplinary action or license surrender in another jurisdiction within **30 Days**. | Rule 510-3-.01 |
-| **31 Days** | **Biennial license late renewal penalty period**: Licenses expire Dec 31 of even years; late renewal period with penalty fee runs for **31 Days** (January 1–31). | Rule 510-7-.01 |
-| **31 Days** | **CE audit compliance cure window**: Licensees selected for CE audit have **31 Days** from notice to submit compliance documentation or cure deficiencies. | Rule 510-8-.03 |
-| **60 Days** | **Petition for reconsideration after license denial**: Applicant denied provisional license or endorsement has **60 Days** from notification letter date to petition Board. | Rule 510-2-.01 |
-| **120 Days** | **Emergency Board rules duration**: Emergency rules adopted by the Board to address imminent peril to public health/safety remain effective for up to **120 Days**. | O.C.G.A. § 50-13-4(b) |
+| **5 Days** | **Limited practice notice**: an out-of-state psychologist notifies the Board at least 5 days before the intended practice. | Rule 510-9-.03(1)(a) |
+| **7 Days** | **Certificate validity**: a physician's (or psychologist's) certificate expires seven days after it is executed. | O.C.G.A. § 37-3-41(a) |
+| **7 Days** | **Court order validity**: the order expires seven days after it is executed. | O.C.G.A. § 37-3-41(b) |
+| **10 Days** | **Felony conviction**: notify the licensing authority within ten days of the conviction. | O.C.G.A. § 43-1-27 |
+| **10 Days** | **Controlled substance conviction**: notify the licensing authority within ten days of the conviction. | O.C.G.A. § 16-13-111 |
+| **30 Days** | **Jurisprudence exam retake**: wait 30 days before registering to retake. | Rule 510-2-.01 |
+| **30 Days** | **Limited practice**: out-of-state psychologists may practice in Georgia no more than 30 days per calendar year. | O.C.G.A. § 43-39-7(8); Rule 510-9-.03(1)(b) |
+| **30 Days** | **PSYPACT temporary practice**: in-person, face-to-face practice for 30 days within a calendar year. | O.C.G.A. § 43-39-22 |
+| **30 Days** | **Request for more information**: the applicant has 30 days to respond to the Board. | Rule 510-2-.01(5)(b) |
+| **30 Days** | **Reporting of sanctions**: report sanctions by other authorities or surrender of a license in another state within 30 days. | Rule 510-5-.11 |
+| **31 Days** | **Late renewal**: a license may be renewed within 31 days after expiration, with a late fee; after that it is lapsed. | Rule 510-7-.01 |
+| **31 Days** | **CE audit**: the licensee may obtain the required credits within 31 days. | Rule 510-8-.03(3)(a) |
+| **60 Days** | **Provisional license denial**: petition the Board to reconsider within 60 days of the date of the denial letter. | Rule 510-2-.01(4)(b)1 |
+| **120 Days** | **Emergency rules**: an emergency rule is in effect for 120 days or until a permanent rule supersedes it. | Rules of the Board, Administrative History note |
 
 ---
 
@@ -48,22 +48,23 @@
 
 | Timeframe | Statutory / Regulatory Rule | Legal Authority |
 | :--- | :--- | :--- |
-| **6 Months** | **Work sample age for oral examination**: Clinical work samples submitted for the Board oral examination must be no older than **6 Months**. | Rule 510-2-.01 |
-| **6 Months** | **Volunteer license validity**: Temporary volunteer license issued for pro bono/charitable services remains valid for up to **6 Months**. | Rule 510-9-.02 |
-| **11 to 24 Months** | **Postdoctoral SWE completion window**: The 1,500 hours of postdoctoral Supervised Work Experience must be completed within a period of **11 to 24 Months**. | Rule 510-2-.05 |
-| **11 to 24 Months** | **Pre-doctoral internship completion window**: The 1,500 hours of pre-doctoral internship must be completed in no less than 11 months and no more than 24 months. | Rule 510-2-.04 |
-| **12 Months / 1 Year** | **Doctoral residency requirement**: Completion of minimum 1 year (12 months) full-time continuous residency on campus (or 540 hours coursework). | Rule 510-2-.04 |
-| **12 Months / 1 Year** | **Temporary license validity**: Temporary license issued pending full licensure or examination is valid for up to **12 Months** (1 year). | O.C.G.A. § 43-39-14 |
-| **12 Months / 1 Year** | **Lapsed license reinstatement window**: A lapsed license may be reinstated within **12 Months** upon payment of penalty fees and documentation of 40 CE hours. | Rule 510-7-.03 |
-| **12 Months / 1 Year** | **Unlicensed practice maximum imprisonment**: Misdemeanor unlicensed practice carries penalty of up to **12 Months** imprisonment. | O.C.G.A. § 43-39-17, § 43-39-19 |
-| **24 Months / 2 Years** | **Provisional psychology license validity**: Provisional license is valid for up to **24 Months** (2 years) while completing SWE. | Rule 510-2-.05 |
-| **24 Months / 2 Years** | **Biennial license renewal cycle**: Psychology licenses renew every **24 Months** (2 years) on December 31 of even years. | Rule 510-7-.01 |
-| **24 Months / 2 Years** | **Former client sexual intimacies moratorium**: Prohibited from sexual intimacies with former clients for at least **24 Months** (2 years) post-termination. | Rule 510-4-.02; APA Standard 10.08 |
-| **3 Years** | **Senior psychologist practice equivalency**: **3 Years** of continuous full-time practice (min 30 hrs/wk, 50 wks/yr) accepted in lieu of formal SWE. | Rule 510-3-.02 |
-| **5 Years** | **Georgia Board member term**: Members of the State Board of Examiners of Psychologists are appointed by the Governor to serve a **5 Years** term. | O.C.G.A. § 43-39-2 |
-| **7 Years / Age 25** | **Adult clinical record retention**: Clinical records for adult patients must be retained for at least **7 Years** from last date of service. | APA Standard 6.01; Rule 510-4 |
-| **7 Years / Age 25** | **Minor clinical record retention**: Clinical records for minor patients must be retained for at least **7 Years** past the age of majority (18 + 7 = **Age 25**). | APA Standard 6.01; Rule 510-4 |
-| **10 Years** | **Senior Psychologist endorsement qualification**: Minimum **10 Years** of continuous, unblemished licensure required for senior psychologist endorsement. | Rule 510-3-.02 |
+| **6 Months** | **Oral exam work sample**: generated within six months preceding the oral examination or within six months of the most recent professional practice. | Rule 510-2-.01 |
+| **6 Months** | **Volunteer license**: a non-renewable 6 month temporary license by consent order may be granted while CE is completed. | Rule 510-9-.04 |
+| **11 to 24 Months** | **Postdoctoral SWE**: completed in no less than 11 months and no more than 24 months after its inception. | Rule 510-2-.05(5)(a)3 |
+| **11 to 24 Months** | **Equivalent internship**: completed in no less than 11 and no more than 24 months (I/O internships within 48 months). | Rule 510-2-.05(4)(a)2(i) |
+| **12 Months / 1 Year** | **Doctoral residency**: one year of full-time residency, or the equivalent (540 hours of in-person course work). | Rule 510-2-.04 |
+| **12 Months / 1 Year** | **Temporary license**: expires 12 months from the date of issuance and is not renewable. | O.C.G.A. § 43-39-14(a) |
+| **12 Months / 1 Year** | **Lapsed license**: may be reinstated within one year with 40 CE hours and a penalty fee; after 12 months the jurisprudence and oral exams are also required. | Rule 510-7-.02 |
+| **12 Months / 1 Year** | **Violation of the licensing law**: imprisonment for a term not to exceed 12 months. | O.C.G.A. § 43-39-19 |
+| **24 Months / 2 Years** | **Provisional license**: expires in 24 months unless the Board grants an exception; not renewable. | Rule 510-9-.02(2) |
+| **24 Months / 2 Years** | **Renewal cycle**: licenses expire December 31 of even-numbered years and are renewable for two years. | Rule 510-7-.01 |
+| **24 Months / 2 Years** | **Former clients**: no sexual intimacies for at least two years after cessation or termination of therapy. | Rule 510-4-.02; APA Standard 10.08 |
+| **3 Years** | **Endorsement equivalent experience**: three years of full-time practice (at least 30 hours per week for 50 weeks per year) in an organized setting. | Rule 510-3-.02(a)7(i) |
+| **3 Years** | **Minor records**: kept until three years after the age of majority, or seven years after the last service, whichever is later. | Rule 510-5-.04(2) |
+| **4 Years** | **CE records**: each licensee maintains CE records for four years. | Rule 510-8-.03(1) |
+| **5 Years** | **Board member term**: all six members serve terms of five years. | O.C.G.A. § 43-39-3(b) |
+| **7 Years** | **Adult records**: kept at least seven years after the last date of service delivery. | Rule 510-5-.04(2) |
+| **10 Years** | **Senior psychologist endorsement**: licensed for 10 years in a jurisdiction of the United States or Canada. | Rule 510-3-.02(b) |
 
 ---
 
@@ -71,20 +72,20 @@
 
 | Category / Parameter | Statutory / Regulatory Requirement | Legal Authority |
 | :--- | :--- | :--- |
-| **Supervision: SWE Ratio** | Minimum 1 hour of individual face-to-face supervision per 30 hours of Supervised Work Experience (**1:30**). | Rule 510-5-.06; Rule 510-2-.05 |
-| **Supervision: Clinical Ratio** | Minimum 1 hour of supervision per 20 hours of direct face-to-face clinical service (**1:20**). | Rule 510-5-.06 |
-| **Supervision: Max Supervisees** | Maximum of **3 supervisees** concurrently without prior Board approval. | Rule 510-5-.06 |
-| **CE: Total Biennial Hours** | **40 hours** of approved continuing education every 2-year biennium. | Rule 510-8-.01 |
-| **CE: Ethics Requirement** | Minimum **6 hours** in professional ethics (Area I, live/synchronous). | Rule 510-8-.01 |
-| **CE: Area I (Live/Interactive)** | Minimum **20 hours** required; all 40 hours may be taken in Area I. | Rule 510-8-.02 |
-| **CE: Area II (Self-Study)** | Maximum **16 hours** allowed per biennium. | Rule 510-8-.02 |
-| **Training: Pre-Doc Internship** | Minimum **1,500 hours** in an organized doctoral internship program. | Rule 510-2-.04 |
-| **Training: Post-Doc SWE** | Minimum **1,500 hours** of postdoctoral supervised work experience (or 2,000 hrs prior to conferral). | Rule 510-2-.05 |
-| **Training: Direct Client Contact** | Minimum **500 hours** direct client contact during internship and minimum **500 hours** during postdoc SWE. | Rule 510-2-.04; Rule 510-2-.05 |
-| **Residency Coursework Hours** | Minimum **540 hours** of in-person coursework (12 hrs/wk x 15 wks x 3 semesters) or 1 full-time year. | Rule 510-2-.04 |
-| **EPPP Remediation: 3 Attempts** | 3 EPPP failures require **3 semester hours** or **15 CE hours** in weak areas before retaking. | Rule 510-2-.01 |
-| **EPPP Remediation: 6 Attempts** | 6 EPPP failures require **9 semester hours** or **45 CE hours** in weak areas before retaking. | Rule 510-2-.01 |
-| **Board Composition & Members** | **6 Board Members** (5 licensed psychologists + 1 consumer member appointed by Governor; 5-yr term). | O.C.G.A. § 43-39-2 |
-| **Board Quorum** | **Quorum 4** members required to conduct official Board business. | O.C.G.A. § 43-39-4 |
-| **Passing Scores** | **75%** passing score on GAMB Jurisprudence; **75%** on Board Oral Exam; scaled score 500 on EPPP Part 1 & 2. | Rule 510-2-.01 |
-| **Board Civil Fines** | Maximum civil penalty up to **$500 Max Civil Fine** per violation. | O.C.G.A. § 43-1-19(d)(7) |
+| **Supervision: SWE Ratio** | At least one hour of individual supervision for each 30 hours of SWE (**1:30**); I/O fellows are exempt. | Rule 510-2-.05(5)(b)2 |
+| **Supervision: Employment Settings** | A minimum of one hour of supervision for every 20 hours of face-to-face clinical contact (**1:20**). | Rule 510-5-.06(3)(a)5 |
+| **Supervision: Max Supervisees** | No more than **3** interns, fellows or supervisees concurrently without Board approval. | Rule 510-2-.05(3)(b); Rule 510-5-.06(3)(a)5 |
+| **CE: Total Biennial Credits** | **40 credits** every biennium. | Rule 510-8-.01(1) |
+| **CE: Ethics** | **6 credits** in professional ethics, in person or by synchronous webinar. | Rule 510-8-.02(6) |
+| **CE: Area I (Academic)** | Maximum **20 credits** per biennium. | Rule 510-8-.02(7)(a) |
+| **CE: Area II (Group Consultation)** | If used, minimum **10** and maximum **20 credits**. | Rule 510-8-.02(7)(b) |
+| **CE: Area III (Approved Sponsors)** | Maximum **40 credits** per biennium. | Rule 510-8-.02(7)(c) |
+| **Training: Internship** | At least **2,000 hours**. | Rule 510-2-.05(4)(a) |
+| **Training: Post-Doc SWE** | **1,500 hours** of individually supervised experience after the internship and the doctoral degree. | Rule 510-2-.05(2)(e) |
+| **Training: Client Hours** | Equivalent internship: at least **500 hours** in direct contact with clients/patients. SWE: minimum **500 hours** of client/patient involvement. | Rule 510-2-.05(4)(a)2(iii), (5)(a)4 |
+| **Residency Coursework Hours** | Equivalent of one year of residency: minimum **540 hours** of in-person course work (12 hrs/wk x 15 wks x 3 semesters). | Rule 510-2-.04 |
+| **EPPP Remediation: After 3 Attempts** | **3 semester hours** or **15 CE hours** before each of the fourth, fifth and sixth attempts. | Rule 510-2-.01 |
+| **EPPP Remediation: After 6 Attempts** | **9 semester hours** or **45 CE hours** before each retake starting with the seventh attempt. | Rule 510-2-.01 |
+| **Board Composition** | **6 members**: five licensed psychologists and one consumer member, appointed by the Governor. | O.C.G.A. § 43-39-3(a) |
+| **Passing Scores** | Jurisprudence exam: **38 out of 50** (PSI bulletin; the Board sets the passing score). EPPP: the standard passing score set by ASPPB. | Rule 510-2-.01; PSI Bulletin |
+| **Board Fines** | Not to exceed **$500** for each violation. | O.C.G.A. § 43-1-19(d)(7) |
