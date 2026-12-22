@@ -227,55 +227,105 @@ def test_exam_never_draws_study_only_items(tmp_path: Path):
     finally:
         conn.close()
     assert tagged >= 1, "pool should contain study-only exam-logistics items"
-    conn = get_connection(tmp_db)
-    try:
-        compact = conn.execute(
-            "SELECT count(*) FROM questions WHERE subtopic = 'study-only-compact'"
-        ).fetchone()[0]
-    finally:
-        conn.close()
-    assert compact >= 1, "pool should carry the compact housekeeping tag"
-    assert "exam-logistics" in NON_EXAM_SUBTOPICS
+    assert NON_EXAM_SUBTOPICS == frozenset({"exam-logistics"})
     for seed in range(40):
         questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
         assert all(q["subtopic"] not in NON_EXAM_SUBTOPICS for q in questions)
 
 
-def test_study_only_compact_items_are_housekeeping_only():
-    """Only § 43-39-22 items carry the compact study-only tag, and the practice articles stay eligible."""
+def _pool() -> list[dict]:
     import json
-    from gamb_exam.generator import DOMAIN_QUOTAS, NON_EXAM_SUBTOPICS, is_exam_eligible
 
     pool_path = Path(__file__).resolve().parent.parent / "gamb_exam" / "question_pool.json"
-    pool = json.loads(pool_path.read_text(encoding="utf-8"))
-    tagged = [q for q in pool if q["subtopic"] == "study-only-compact"]
-    assert tagged
-    for q in tagged:
-        assert "43-39-22" in q["source_citation"], q["id"]
-        assert is_exam_eligible(q) == ("study-only-compact" not in NON_EXAM_SUBTOPICS)
-        # Articles III-VIII (licensure, telepsychology, temporary practice, adverse actions) stay eligible
-        assert not any(
-            f"Art. {art}(" in q["source_citation"] for art in ("III", "IV", "V", "VI", "VII", "VIII")
-        ), q["id"]
-    # Every domain keeps at least three times its quota of eligible items (three disjoint forms)
+    return json.loads(pool_path.read_text(encoding="utf-8"))
+
+
+def test_every_item_has_tier_and_outline_topic():
+    """Each pool item carries a tier (1-3) and an outline topic; no old study-only compact tag."""
+    pool = _pool()
+    for q in pool:
+        assert q.get("tier") in (1, 2, 3), q["id"]
+        assert isinstance(q.get("topic"), str) and q["topic"].strip(), q["id"]
+        assert q["subtopic"] != "study-only-compact", q["id"]
+    # Every domain can fill three disjoint forms from tier 1 and tier 2 items alone
     for domain, quota in DOMAIN_QUOTAS.items():
-        eligible = sum(1 for q in pool if q["domain"] == domain and is_exam_eligible(q))
-        assert eligible >= 3 * quota, (domain, eligible)
+        strong = sum(
+            1 for q in pool if q["domain"] == domain and q["tier"] < 3 and q["subtopic"] != "exam-logistics"
+        )
+        assert strong >= 3 * quota, (domain, strong)
 
 
-def test_compact_tag_can_be_switched_on(tmp_path: Path, monkeypatch):
-    """With the compact tag added to NON_EXAM_SUBTOPICS, tagged items are never drawn and quotas hold."""
-    import gamb_exam.generator as generator
-
-    monkeypatch.setattr(
-        generator, "NON_EXAM_SUBTOPICS", frozenset({"exam-logistics", "study-only-compact"})
+def test_exam_sampling_caps_and_tier_weights(tmp_path: Path):
+    """Quotas exact; at most one compact item, five tier 3 items and three items per source;
+    core items are drawn far more often than their share of the pool."""
+    from gamb_exam.generator import (
+        MAX_COMPACT_PER_EXAM,
+        MAX_PER_SOURCE,
+        MAX_TIER3_PER_EXAM,
+        TIER3_ALLOWANCE,
+        is_compact_item,
+        is_exam_eligible,
+        item_source,
     )
-    tmp_db = tmp_path / "compact.db"
+
+    by_id = {q["id"]: q for q in _pool()}
+    tmp_db = tmp_path / "caps.db"
     seed_database(db_path=tmp_db)
-    for seed in range(40):
+    tier_counts = {1: 0, 2: 0, 3: 0}
+    runs = 300
+    for seed in range(runs):
         questions = generate_exam_questions(db_path=tmp_db, rng=random.Random(seed))
-        assert len(questions) == sum(generator.DOMAIN_QUOTAS.values())
-        assert all(q["subtopic"] not in ("exam-logistics", "study-only-compact") for q in questions)
+        items = [by_id[q["id"]] for q in questions]
+        assert len({q["id"] for q in items}) == 50
+        for domain, quota in DOMAIN_QUOTAS.items():
+            in_domain = [q for q in items if q["domain"] == domain]
+            assert len(in_domain) == quota
+            assert sum(q["tier"] == 3 for q in in_domain) <= TIER3_ALLOWANCE[domain]
+        assert sum(is_compact_item(q) for q in items) <= MAX_COMPACT_PER_EXAM
+        assert sum(q["tier"] == 3 for q in items) <= MAX_TIER3_PER_EXAM
+        sources: dict[str, int] = {}
+        for q in items:
+            sources[item_source(q)] = sources.get(item_source(q), 0) + 1
+            tier_counts[q["tier"]] += 1
+        assert max(sources.values()) <= MAX_PER_SOURCE
+    eligible = [q for q in by_id.values() if is_exam_eligible(q)]
+    pool_share_t1 = sum(q["tier"] == 1 for q in eligible) / len(eligible)
+    pool_share_t3 = sum(q["tier"] == 3 for q in eligible) / len(eligible)
+    drawn = runs * 50
+    assert tier_counts[1] / drawn >= 0.5 > pool_share_t1
+    assert tier_counts[3] / drawn <= 0.10 < pool_share_t3
+
+
+def test_select_domain_items_relaxes_caps_only_when_pool_is_too_small():
+    """A pool of tier 3 compact items still fills the quota (caps relax) instead of failing."""
+    from gamb_exam.generator import select_domain_items
+
+    tiny = [
+        {
+            "id": i,
+            "domain": "licensure",
+            "subtopic": "43-39",
+            "source_citation": "O.C.G.A. § 43-39-22, Art. X",
+            "tier": 3,
+            "topic": "PSYPACT Practice",
+        }
+        for i in range(1, 6)
+    ]
+    picked = select_domain_items(tiny, "licensure", 4, random.Random(0), {})
+    assert len({q["id"] for q in picked}) == 4
+
+
+def test_consolidation_id_map_covers_every_old_item():
+    """Every id of the 1,336-item pool maps to an item of this pool (no fact dropped silently)."""
+    import json
+
+    root = Path(__file__).resolve().parent.parent
+    data = json.loads((root / "data" / "consolidation_id_map.json").read_text(encoding="utf-8"))
+    ids = {q["id"] for q in _pool()}
+    assert set(data["map"]) == {str(i) for i in range(1, 1337)}
+    assert set(data["map"].values()) <= ids
+    for old, info in data["retired"].items():
+        assert data["map"][old] == info["covered_by"]
 
 
 def test_existing_database_is_updated_when_pool_changes(tmp_path: Path):

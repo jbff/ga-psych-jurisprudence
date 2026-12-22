@@ -16,6 +16,13 @@ from gamb_exam.generator import (
     DOMAIN_QUOTAS,
     NON_EXAM_SUBTOPICS,
     is_exam_eligible,
+    select_domain_items,
+    TIER_WEIGHTS,
+    TIER3_ALLOWANCE,
+    MAX_COMPACT_PER_EXAM,
+    MAX_PER_SOURCE,
+    MAX_TIER3_PER_EXAM,
+    COMPACT_CITATION_MARK,
     LEGAL_DISCLAIMER,
     LEGAL_DISCLAIMER_HTML,
 )
@@ -760,6 +767,9 @@ def generate_practice_forms(
         rng = random.Random(seed)
         sampled_qs: list[dict[str, Any]] = []
 
+        # Same sampling rule as the simulated exams: exact domain quotas, spread
+        # across outline topics, tier-weighted, compact and tier-3 caps.
+        state: dict[str, Any] = {}
         for domain in OFFICIAL_DOMAIN_ORDER:
             quota = DOMAIN_QUOTAS.get(domain, 0)
             eligible = [q for q in questions_by_domain.get(domain, []) if is_exam_eligible(q)]
@@ -768,11 +778,7 @@ def generate_practice_forms(
                 # Pool too small for three disjoint forms (only happens with reduced
                 # test pools): fall back to sampling from every eligible question.
                 candidates = eligible
-            if len(candidates) < quota:
-                raise ValueError(
-                    f"Insufficient questions in domain '{domain}': requested {quota}, found {len(candidates)}"
-                )
-            picked = rng.sample(candidates, quota)
+            picked = select_domain_items(candidates, domain, quota, rng, state)
             used_ids.update(q.get("id") for q in picked)
             sampled_qs.extend(picked)
 
@@ -2015,6 +2021,13 @@ const QUESTION_BANK = __QUESTION_BANK_JSON__;
 const DOMAIN_NAMES = __DOMAIN_DISPLAY_NAMES_JSON__;
 const DOMAIN_QUOTAS = __DOMAIN_QUOTAS_JSON__;
 const NON_EXAM_SUBTOPICS = __NON_EXAM_SUBTOPICS_JSON__;
+const TIER_WEIGHTS = __TIER_WEIGHTS_JSON__;
+const TIER3_ALLOWANCE = __TIER3_ALLOWANCE_JSON__;
+const MAX_COMPACT_PER_EXAM = __MAX_COMPACT_JSON__;
+const MAX_PER_SOURCE = __MAX_PER_SOURCE_JSON__;
+const MAX_TIER3_PER_EXAM = __MAX_TIER3_JSON__;
+const SOURCE_RE = /\d+-\d+-\.\d+|\d+-\d+-\d+(?:\.\d+)?|\b\d{1,2}\.\d{2}\b/;
+const COMPACT_CITATION_MARK = __COMPACT_MARK_JSON__;
 const PASS_SCORE = 38; // 38 / 50 (76%)
 
 // STATE MANAGEMENT
@@ -2035,6 +2048,7 @@ const state = {
   },
   drill: {
     domain: 'all',
+    tier: 'all',
     questions: [],
     currentIndex: 0,
     answered: {},
@@ -2253,6 +2267,69 @@ function switchMode(newMode) {
 }
 
 // ==========================================
+// EXAM SAMPLING RULE
+// ==========================================
+function itemTier(q) { return Number(q.tier || 1); }
+function itemTopic(q) { return q.topic || q.subtopic || 'Other'; }
+function isCompactItem(q) { return (q.source_citation || '').includes(COMPACT_CITATION_MARK); }
+function shuffleInPlace(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+function itemSource(q) {
+  const m = (q.source_citation || '').match(SOURCE_RE);
+  return m ? m[0] : (q.source_citation || '');
+}
+function selectDomainItems(candidates, domain, quota, examState) {
+  const allowance = TIER3_ALLOWANCE[domain] || 0;
+  const picked = [];
+  const pickedIds = new Set();
+  const sourceCount = examState.sources;
+  let tier3 = 0;
+  let relax = 0;
+  const allowed = q => {
+    if (pickedIds.has(q.id)) return false;
+    if (relax < 1 && itemTier(q) >= 3 && (tier3 >= allowance || examState.tier3 >= MAX_TIER3_PER_EXAM)) return false;
+    if (relax < 2 && isCompactItem(q) && examState.compact >= MAX_COMPACT_PER_EXAM) return false;
+    if (relax < 3 && (sourceCount[itemSource(q)] || 0) >= MAX_PER_SOURCE) return false;
+    return true;
+  };
+  let roundUsed = new Set();
+  while (picked.length < quota) {
+    const usable = candidates.filter(allowed);
+    if (usable.length === 0) {
+      relax += 1;
+      if (relax > 3) break;
+      continue;
+    }
+    const openTopics = [...new Set(usable.map(itemTopic))].filter(t => !roundUsed.has(t));
+    if (openTopics.length === 0) { roundUsed = new Set(); continue; }
+    // Topics that can only offer tier 3 items wait until the others have had a turn.
+    const mixed = openTopics.filter(t => usable.some(q => itemTopic(q) === t && itemTier(q) < 3));
+    const from = mixed.length ? mixed : openTopics;
+    const topic = from[Math.floor(Math.random() * from.length)];
+    roundUsed.add(topic);
+    const options = usable.filter(q => itemTopic(q) === topic);
+    const weights = options.map(q => TIER_WEIGHTS[itemTier(q)] || 1);
+    let r = Math.random() * weights.reduce((a, b) => a + b, 0);
+    let choice = options[options.length - 1];
+    for (let i = 0; i < options.length; i++) {
+      r -= weights[i];
+      if (r < 0) { choice = options[i]; break; }
+    }
+    picked.push(choice);
+    pickedIds.add(choice.id);
+    sourceCount[itemSource(choice)] = (sourceCount[itemSource(choice)] || 0) + 1;
+    if (itemTier(choice) >= 3) { tier3 += 1; examState.tier3 += 1; }
+    if (isCompactItem(choice)) examState.compact += 1;
+  }
+  return picked;
+}
+
+// ==========================================
 // PSI EXAM SIMULATION
 // ==========================================
 function startPsiExam() {
@@ -2264,14 +2341,13 @@ function startPsiExam() {
     if (byDomain[q.domain]) byDomain[q.domain].push(q);
   }
 
+  // Sampling rule (same as the command-line simulator): domain quotas exact; inside a
+  // domain one item per outline topic in turn; items weighted by tier; at most
+  // TIER3_ALLOWANCE micro-detail items per domain and MAX_COMPACT_PER_EXAM compact items.
   const selected = [];
+  const examState = { compact: 0, tier3: 0, sources: {} };
   for (const [dom, quota] of Object.entries(DOMAIN_QUOTAS)) {
-    const pool = [...byDomain[dom]];
-    for (let i = pool.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [pool[i], pool[j]] = [pool[j], pool[i]];
-    }
-    selected.push(...pool.slice(0, quota));
+    selected.push(...selectDomainItems(byDomain[dom], dom, quota, examState));
   }
 
   for (let i = selected.length - 1; i > 0; i--) {
@@ -2500,6 +2576,9 @@ function initDrillQuestions() {
   } else {
     list = QUESTION_BANK.filter(q => q.domain === state.drill.domain);
   }
+  if (state.drill.tier !== 'all') {
+    list = list.filter(q => itemTier(q) === Number(state.drill.tier));
+  }
 
   const stats = getStats();
   if (state.drill.prioritizeUnseen) {
@@ -2517,6 +2596,12 @@ function initDrillQuestions() {
   }
   state.drill.questions = list;
   state.drill.currentIndex = 0;
+}
+
+function setDrillTier(tier) {
+  state.drill.tier = tier;
+  initDrillQuestions();
+  render();
 }
 
 function setDrillDomain(dom) {
@@ -3194,6 +3279,16 @@ function renderDrill(container) {
           `;
         }).join('')}
       </div>
+      <div class="domain-filters-bar">
+        ${[['all', 'All tiers'], ['1', 'Core rules'], ['2', 'Supporting'], ['3', 'All details (micro-facts)']].map(([t, label]) => {
+          const count = QUESTION_BANK.filter(q => (state.drill.domain === 'all' || q.domain === state.drill.domain) && (t === 'all' || itemTier(q) === Number(t))).length;
+          return `
+            <button class="filter-btn ${state.drill.tier === t ? 'active' : ''}" onclick="setDrillTier('${t}')">
+              ${label} (${count})
+            </button>
+          `;
+        }).join('')}
+      </div>
 
       <div class="card">
         <div class="exam-status-bar">
@@ -3432,6 +3527,12 @@ def generate_web_quizzer(
         .replace("__DOMAIN_DISPLAY_NAMES_JSON__", domain_names_json)
         .replace("__DOMAIN_QUOTAS_JSON__", domain_quotas_json)
         .replace("__NON_EXAM_SUBTOPICS_JSON__", json.dumps(sorted(NON_EXAM_SUBTOPICS)))
+        .replace("__TIER_WEIGHTS_JSON__", json.dumps({str(k): v for k, v in TIER_WEIGHTS.items()}))
+        .replace("__TIER3_ALLOWANCE_JSON__", json.dumps(TIER3_ALLOWANCE))
+        .replace("__MAX_COMPACT_JSON__", json.dumps(MAX_COMPACT_PER_EXAM))
+        .replace("__MAX_PER_SOURCE_JSON__", json.dumps(MAX_PER_SOURCE))
+        .replace("__MAX_TIER3_JSON__", json.dumps(MAX_TIER3_PER_EXAM))
+        .replace("__COMPACT_MARK_JSON__", json.dumps(COMPACT_CITATION_MARK))
         .replace("__LEGAL_DISCLAIMER_HTML__", LEGAL_DISCLAIMER_HTML)
         .replace("__POOL_VERSION__", POOL_VERSION)
         .replace("__POOL_DATE__", POOL_DATE)
