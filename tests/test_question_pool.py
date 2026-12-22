@@ -37,10 +37,10 @@ def test_question_pool_file_exists_and_valid_json(question_pool_path: Path):
 
 
 def test_total_pool_count(question_pool: list[dict]):
-    """Verify question pool contains exactly 781 questions."""
-    if len(question_pool) < 781:
-        pytest.xfail(f"Partial audit in progress: {len(question_pool)}/781 questions present")
-    assert len(question_pool) == 781
+    """Verify question pool contains exactly 1336 questions."""
+    if len(question_pool) < 1336:
+        pytest.xfail(f"Partial audit in progress: {len(question_pool)}/1336 questions present")
+    assert len(question_pool) == 1336
 
 
 def test_question_object_structure(question_pool: list[dict]):
@@ -216,7 +216,7 @@ def test_fallback_to_tsv_when_json_missing(monkeypatch, tmp_path: Path):
 
     monkeypatch.setattr(seed_mod, "QUESTION_POOL_JSON", fake_path)
     records = seed_mod.build_question_records()
-    assert len(records) == 781, f"Expected 781 fallback records, got {len(records)}"
+    assert len(records) == 1336, f"Expected 1336 fallback records, got {len(records)}"
 
 
 def test_question_pool_metadata():
@@ -234,7 +234,7 @@ def test_question_pool_metadata():
 
     assert meta["version"] == "2.0"
     assert meta["date"] == "11/06/2026"
-    assert meta["total_questions"] == 781
+    assert meta["total_questions"] == 1336
     assert QUESTION_POOL_VERSION == "2.0"
     assert QUESTION_POOL_DATE == "11/06/2026"
 

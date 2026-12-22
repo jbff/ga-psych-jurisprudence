@@ -43,11 +43,14 @@ No version number, tag or release has been assigned yet.
 - A second, independent read of all 535 items against the sources led to 72 further corrections of detail, citation and card wording; a third read of the items changed in that pass led to 4 more (Q79, Q237, Q300, Q331).
 - A further sweep of every held source file, provision by provision, for testable facts with no question led to 246 more questions and cards (Q536–Q781). They cover the five remaining procedural gaps (O.C.G.A. § 43-39-5(e), § 43-39-21, Rules 510-1-.06, 510-1-.07, 510-3-.03, and Rule 510-6-.02 in detail) and, among others, the working rules of the Psychology Interjurisdictional Compact (§ 43-39-22), the grounds and procedure of § 43-1-19, the licensing exemptions of § 43-39-7, the involuntary-treatment definitions and hearing rights of § 37-3-1, child and adult abuse definitions, continuing education documentation, supervision rules and further APA standards. Each new item was written from the held text and then checked against it by a second reader; 39 were corrected in that check, and 17 options were reworded to meet the pool's style tests. (COV-004)
 - Q81 (immunity under § 30-5-4(c)) and Q136 (APA 9.08) reworded to the source's terms.
-- Pool: 781 questions, 781 cards; card *n* is the card for question *n*.
+- The lower-value facts left by that sweep were then written up as well: 555 more questions and cards (Q782–Q1336), so that each testable fact in the held text has a question and a card. They cover the rest of the Psychology Interjurisdictional Compact (205 items: definitions, the conditions for telepsychology and temporary practice, the Commission's organisation, rulemaking, oversight, default, withdrawal and construction), Rules 510-2-.01, 510-2-.04, 510-2-.05, 510-3-.01 and 510-3-.02 (111), the child and adult abuse reporting and sexual offence statutes (67), further APA standards (44), the involuntary-treatment, health records and prescription statutes (39), Rules 510-5 and 510-6 (35), §§ 43-39-1 to 43-39-21 (20), §§ 43-1-19 to 43-1-27 and § 24-5-501 (20) and Rules 510-7 to 510-10 (14). Each item was written from the held text and checked against it by a second reader; 78 were corrected in that check and none removed. (COV-004)
+- Not written, because the text they depend on is not held in `sources/`: definitions and conditions given only by cross-reference to other Code sections (for example § 30-5-4(b)(1)(B), § 19-7-5(b)(2), several definitions in §§ 30-5-3, 16-6-5.1, 16-13-110 and 37-3-1, and the sentencing clauses that refer to §§ 17-10-6.1, 17-10-6.2 and 17-10-7), the fee schedule, and the stale cross-references in Rules 510-8-.02(7) and 510-8-.03(3).
+- A further independent read of all 801 items added since Q535 (Q536–Q1336) against the source text corrected 5 (Q541, Q619, Q620, Q693, Q962) and removed none. Q926 was reworded to meet the pool's style tests.
+- Pool: 1,336 questions, 1,336 cards; card *n* is the card for question *n*.
 
 ### Fact inventory
 
-- Rebuilt `data/fact_inventory.json`: 775 facts, one per tested point, each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
+- Rebuilt `data/fact_inventory.json`: 1,322 facts, one per tested point, each with its citation, the source file it was checked against, and the question and card that test it. The former 205-fact inventory, which contained wrong and mis-linked facts, is replaced. (COV-001, COV-002)
 - Validation now fails if a fact links to a question or card that cites a different provision, or if any question is unlinked. (COV-003)
 
 ### Categories
@@ -57,7 +60,7 @@ No version number, tag or release has been assigned yet.
 - Sex-offence statutes (§§ 16-6-3, 16-6-4, 16-6-5) grouped with § 16-6-5.1 under Professional Relationships. (CAT-003)
 - The ten PSI exam-logistics items are tagged `exam-logistics`: kept for study, never drawn into simulated exams or printed forms. (CAT-004)
 - Six scattered items moved; every `subtopic` now names the item's source family. (CAT-005)
-- Items per domain: Professional Relationships 104, Licensure 425, Competence 146, Assessment 44, Privacy 35, Recordkeeping 27. (CAT-006, partly)
+- Items per domain: Professional Relationships 149, Licensure 828, Competence 206, Assessment 61, Privacy 51, Recordkeeping 41. (CAT-006, partly)
 
 ### Generators and practice forms
 

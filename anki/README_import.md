@@ -11,15 +11,15 @@
 1. Open Anki 2.1 and choose **File > Import**.
 2. Select `gamb_deck.tsv` and set **Note type** to **Basic**.
 3. Ensure fields map to `front`, `back`, and `tags`; choose an existing deck named **GA Jurisprudence GAMB** (or create it).
-4. Deck contains **781 cards**, one per question in the pool, drawn from the Georgia jurisprudence corpus held in `sources/` (56 O.C.G.A. sections and the 10 Department 510 rule chapters) and from the PSI bulletin, which is referenced but not held.
+4. Deck contains **1336 cards**, one per question in the pool, drawn from the Georgia jurisprudence corpus held in `sources/` (56 O.C.G.A. sections and the 10 Department 510 rule chapters) and from the PSI bulletin, which is referenced but not held.
 5. Ten cards tagged `exam-logistics` cover exam-day facts from the PSI bulletin (number of questions, time, passing score, fee, identification). They are study-only and are never drawn into simulated exams; suspend that tag if you do not want them. All other cards test statute or rule content.
 6. Tagged by the official 6 exam outline domains:
-   - `licensure` (425 cards)
-   - `competence` (146 cards)
-   - `prof-relationships` (104 cards)
-   - `assessment` (44 cards)
-   - `privacy` (35 cards)
-   - `recordkeeping` (27 cards)
-7. Study schedule: add ~30 new cards/day starting today to finish new-card introductions in ~26 days and be review-clean by November 6.
+   - `licensure` (828 cards)
+   - `competence` (206 cards)
+   - `prof-relationships` (149 cards)
+   - `assessment` (61 cards)
+   - `privacy` (51 cards)
+   - `recordkeeping` (41 cards)
+7. Study schedule: add ~30 new cards/day starting today to finish new-card introductions in ~45 days and be review-clean by November 6.
 8. Each card is atomic: one fact per card, with an exact legal citation such as `(OCGA 43-39-7)` or `(Rule 510-5-.04)`.
 9. Tags on each card: the domain, the source family (for example `rules-510-5`, `43-39`, `19-7-5`), and `fact:<id>` linking the card to `data/fact_inventory.json`. Card *n* is the card for question *n* in the pool.
