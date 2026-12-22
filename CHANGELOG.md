@@ -59,6 +59,7 @@ No version number, tag or release has been assigned yet.
 - Supervision-requirement, delegation and employee/contractor items moved to Licensure and Regulations. (CAT-002)
 - Sex-offence statutes (§§ 16-6-3, 16-6-4, 16-6-5) grouped with § 16-6-5.1 under Professional Relationships. (CAT-003)
 - The ten PSI exam-logistics items are tagged `exam-logistics`: kept for study, never drawn into simulated exams or printed forms. (CAT-004)
+- 148 housekeeping items on the Psychology Interjurisdictional Compact (§ 43-39-22) are tagged `study-only-compact`: kept as questions and cards, never drawn into simulated exams, practice forms or the mock exam. Tagged: the recitals and purposes of Article I, the Article II definitions that the practice articles do not turn on, and all of Articles IX to XIV (Coordinated Database, the Commission, rulemaking, oversight, dispute resolution and enforcement, effective date, withdrawal, amendment, construction and severability). The 80 compact items on Articles III to VIII, on the scope of the compact and on the practice definitions stay exam-eligible. To turn the tag off, remove `"study-only-compact"` from `NON_EXAM_SUBTOPICS` in `gamb_exam/generator.py` and run `gamb-exam build-assets`.
 - Six scattered items moved; every `subtopic` now names the item's source family. (CAT-005)
 - Items per domain: Professional Relationships 149, Licensure 828, Competence 206, Assessment 61, Privacy 51, Recordkeeping 41. (CAT-006, partly)
 

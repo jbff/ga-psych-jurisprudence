@@ -304,6 +304,7 @@ def test_generate_practice_forms(tmp_path: Path):
     assert len(ids_a | ids_b | ids_c) == 150
     for data in forms.values():
         assert all(q.get("subtopic") != "exam-logistics" for q in data["questions"])
+        assert all(q.get("subtopic") != "study-only-compact" for q in data["questions"])
 
 
 def test_generate_practice_forms_insufficient_questions(tmp_path: Path):
