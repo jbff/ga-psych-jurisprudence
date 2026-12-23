@@ -2049,6 +2049,7 @@ const state = {
   drill: {
     domain: 'all',
     tier: 'all',
+    set: 'core', // 'core' | 'extended' | 'all'
     questions: [],
     currentIndex: 0,
     answered: {},
@@ -2270,6 +2271,7 @@ function switchMode(newMode) {
 // EXAM SAMPLING RULE
 // ==========================================
 function itemTier(q) { return Number(q.tier || 1); }
+function itemSet(q) { return q.set || 'core'; }
 function itemTopic(q) { return q.topic || q.subtopic || 'Other'; }
 function isCompactItem(q) { return (q.source_citation || '').includes(COMPACT_CITATION_MARK); }
 function shuffleInPlace(arr) {
@@ -2338,6 +2340,8 @@ function startPsiExam() {
   for (const q of QUESTION_BANK) {
     // Study-only items (e.g. exam-day logistics) are never drawn into a simulated exam.
     if (NON_EXAM_SUBTOPICS.includes(q.subtopic || '')) continue;
+    // Simulated exams draw Core items only; Extended items are optional drill material.
+    if (itemSet(q) !== 'core') continue;
     if (byDomain[q.domain]) byDomain[q.domain].push(q);
   }
 
@@ -2579,6 +2583,9 @@ function initDrillQuestions() {
   if (state.drill.tier !== 'all') {
     list = list.filter(q => itemTier(q) === Number(state.drill.tier));
   }
+  if (state.drill.set !== 'all') {
+    list = list.filter(q => itemSet(q) === state.drill.set);
+  }
 
   const stats = getStats();
   if (state.drill.prioritizeUnseen) {
@@ -2600,6 +2607,12 @@ function initDrillQuestions() {
 
 function setDrillTier(tier) {
   state.drill.tier = tier;
+  initDrillQuestions();
+  render();
+}
+
+function setDrillSet(studySet) {
+  state.drill.set = studySet;
   initDrillQuestions();
   render();
 }
@@ -3271,7 +3284,7 @@ function renderDrill(container) {
           All Domains (${QUESTION_BANK.length})
         </button>
         ${Object.entries(DOMAIN_NAMES).map(([dom, name]) => {
-          const count = QUESTION_BANK.filter(q => q.domain === dom).length;
+          const count = QUESTION_BANK.filter(q => q.domain === dom && (state.drill.set === 'all' || itemSet(q) === state.drill.set)).length;
           return `
             <button class="filter-btn ${state.drill.domain === dom ? 'active' : ''}" onclick="setDrillDomain('${dom}')">
               ${escapeHtml(name)} (${count})
@@ -3280,8 +3293,18 @@ function renderDrill(container) {
         }).join('')}
       </div>
       <div class="domain-filters-bar">
-        ${[['all', 'All tiers'], ['1', 'Core rules'], ['2', 'Supporting'], ['3', 'All details (micro-facts)']].map(([t, label]) => {
-          const count = QUESTION_BANK.filter(q => (state.drill.domain === 'all' || q.domain === state.drill.domain) && (t === 'all' || itemTier(q) === Number(t))).length;
+        ${[['core', 'Core set'], ['extended', 'Extended set'], ['all', 'Core + Extended']].map(([s, label]) => {
+          const count = QUESTION_BANK.filter(q => (state.drill.domain === 'all' || q.domain === state.drill.domain) && (s === 'all' || itemSet(q) === s)).length;
+          return `
+            <button class="filter-btn ${state.drill.set === s ? 'active' : ''}" onclick="setDrillSet('${s}')">
+              ${label} (${count})
+            </button>
+          `;
+        }).join('')}
+      </div>
+      <div class="domain-filters-bar">
+        ${[['all', 'All tiers'], ['1', 'Tier 1: main rules'], ['2', 'Tier 2: supporting'], ['3', 'Tier 3: fine detail']].map(([t, label]) => {
+          const count = QUESTION_BANK.filter(q => (state.drill.domain === 'all' || q.domain === state.drill.domain) && (state.drill.set === 'all' || itemSet(q) === state.drill.set) && (t === 'all' || itemTier(q) === Number(t))).length;
           return `
             <button class="filter-btn ${state.drill.tier === t ? 'active' : ''}" onclick="setDrillTier('${t}')">
               ${label} (${count})

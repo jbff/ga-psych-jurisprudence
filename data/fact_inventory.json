@@ -13,11 +13,30 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      1,
+      1
+    ],
+    "associated_anki_card_ids": [
+      1
+    ],
+    "audit_status": "verified"
+  },
+  {
+    "fact_id": "FACT-RULE-510-2-01-045",
+    "source_type": "RULE",
+    "citation": "Rule 510-2-.01(5)(b)",
+    "domain": "licensure",
+    "domain_display": "Licensure and Regulations",
+    "subtopic": "rules-510-2",
+    "rule_summary": "Rule 510-2-.01(5)(b) gives an applicant 30 days to respond to a Board request for additional information.",
+    "key_parameters": {
+      "tested_point": "How many days does an applicant have to respond to a Board request for additional information?",
+      "answer": "30 days",
+      "source_file": "sources/rules_510/department_510_full.txt"
+    },
+    "associated_question_ids": [
       5
     ],
     "associated_anki_card_ids": [
-      1,
       5
     ],
     "audit_status": "verified"
@@ -57,10 +76,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      2
+      836
     ],
     "associated_anki_card_ids": [
-      2
+      836
     ],
     "audit_status": "verified"
   },
@@ -78,10 +97,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      2
+      837
     ],
     "associated_anki_card_ids": [
-      2
+      837
     ],
     "audit_status": "verified"
   },
@@ -288,10 +307,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      12
+      838
     ],
     "associated_anki_card_ids": [
-      12
+      838
     ],
     "audit_status": "verified"
   },
@@ -309,10 +328,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      12
+      839
     ],
     "associated_anki_card_ids": [
-      12
+      839
     ],
     "audit_status": "verified"
   },
@@ -330,10 +349,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      12
+      840
     ],
     "associated_anki_card_ids": [
-      12
+      840
     ],
     "audit_status": "verified"
   },
@@ -1107,10 +1126,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      46
+      841
     ],
     "associated_anki_card_ids": [
-      46
+      841
     ],
     "audit_status": "verified"
   },
@@ -1170,10 +1189,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      48
+      842
     ],
     "associated_anki_card_ids": [
-      48
+      842
     ],
     "audit_status": "verified"
   },
@@ -1191,10 +1210,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      48
+      843
     ],
     "associated_anki_card_ids": [
-      48
+      843
     ],
     "audit_status": "verified"
   },
@@ -1611,10 +1630,18 @@
       "source_file": "sources/ocga_43-39/43-39-7.md"
     },
     "associated_question_ids": [
-      68
+      68,
+      844,
+      845,
+      846,
+      847
     ],
     "associated_anki_card_ids": [
-      68
+      68,
+      844,
+      845,
+      846,
+      847
     ],
     "audit_status": "verified"
   },
@@ -1821,10 +1848,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      77
+      848
     ],
     "associated_anki_card_ids": [
-      77
+      848
     ],
     "audit_status": "verified"
   },
@@ -2684,10 +2711,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      111
+      849
     ],
     "associated_anki_card_ids": [
-      111
+      849
     ],
     "audit_status": "verified"
   },
@@ -2747,10 +2774,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      113
+      850
     ],
     "associated_anki_card_ids": [
-      113
+      850
     ],
     "audit_status": "verified"
   },
@@ -3020,10 +3047,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      123
+      851
     ],
     "associated_anki_card_ids": [
-      123
+      851
     ],
     "audit_status": "verified"
   },
@@ -3125,10 +3152,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      127
+      852
     ],
     "associated_anki_card_ids": [
-      127
+      852
     ],
     "audit_status": "verified"
   },
@@ -3146,10 +3173,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      127
+      853
     ],
     "associated_anki_card_ids": [
-      127
+      853
     ],
     "audit_status": "verified"
   },
@@ -3167,10 +3194,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      127
+      854
     ],
     "associated_anki_card_ids": [
-      127
+      854
     ],
     "audit_status": "verified"
   },
@@ -3461,10 +3488,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      140
+      855
     ],
     "associated_anki_card_ids": [
-      140
+      855
     ],
     "audit_status": "verified"
   },
@@ -3482,10 +3509,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      140
+      855
     ],
     "associated_anki_card_ids": [
-      140
+      855
     ],
     "audit_status": "verified"
   },
@@ -3944,10 +3971,12 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      161
+      161,
+      856
     ],
     "associated_anki_card_ids": [
-      161
+      161,
+      856
     ],
     "audit_status": "verified"
   },
@@ -4469,10 +4498,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      179
+      857
     ],
     "associated_anki_card_ids": [
-      179
+      857
     ],
     "audit_status": "verified"
   },
@@ -4532,10 +4561,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      181
+      858
     ],
     "associated_anki_card_ids": [
-      181
+      858
     ],
     "audit_status": "verified"
   },
@@ -4658,10 +4687,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      184
+      859
     ],
     "associated_anki_card_ids": [
-      184
+      859
     ],
     "audit_status": "verified"
   },
@@ -4679,10 +4708,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      184
+      860
     ],
     "associated_anki_card_ids": [
-      184
+      860
     ],
     "audit_status": "verified"
   },
@@ -4700,10 +4729,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      184
+      860
     ],
     "associated_anki_card_ids": [
-      184
+      860
     ],
     "audit_status": "verified"
   },
@@ -4868,12 +4897,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      190,
-      382
+      190
     ],
     "associated_anki_card_ids": [
-      190,
-      382
+      190
     ],
     "audit_status": "verified"
   },
@@ -4954,10 +4981,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      192
+      861
     ],
     "associated_anki_card_ids": [
-      192
+      861
     ],
     "audit_status": "verified"
   },
@@ -4975,10 +5002,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      192
+      862
     ],
     "associated_anki_card_ids": [
-      192
+      862
     ],
     "audit_status": "verified"
   },
@@ -5563,10 +5590,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      216
+      863
     ],
     "associated_anki_card_ids": [
-      216
+      863
     ],
     "audit_status": "verified"
   },
@@ -5584,10 +5611,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      216
+      863
     ],
     "associated_anki_card_ids": [
-      216
+      863
     ],
     "audit_status": "verified"
   },
@@ -5626,10 +5653,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      216
+      863
     ],
     "associated_anki_card_ids": [
-      216
+      863
     ],
     "audit_status": "verified"
   },
@@ -6319,10 +6346,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      242
+      864
     ],
     "associated_anki_card_ids": [
-      242
+      864
     ],
     "audit_status": "verified"
   },
@@ -6676,10 +6703,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      254
+      865
     ],
     "associated_anki_card_ids": [
-      254
+      865
     ],
     "audit_status": "verified"
   },
@@ -6697,10 +6724,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      254
+      866
     ],
     "associated_anki_card_ids": [
-      254
+      866
     ],
     "audit_status": "verified"
   },
@@ -6718,10 +6745,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      254
+      867
     ],
     "associated_anki_card_ids": [
-      254
+      867
     ],
     "audit_status": "verified"
   },
@@ -7768,10 +7795,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      301
+      868
     ],
     "associated_anki_card_ids": [
-      301
+      868
     ],
     "audit_status": "verified"
   },
@@ -7873,10 +7900,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      305
+      869
     ],
     "associated_anki_card_ids": [
-      305
+      869
     ],
     "audit_status": "verified"
   },
@@ -8713,10 +8740,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      338
+      336
     ],
     "associated_anki_card_ids": [
-      338
+      336
     ],
     "audit_status": "verified"
   },
@@ -9217,10 +9244,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      358
+      870
     ],
     "associated_anki_card_ids": [
-      358
+      870
     ],
     "audit_status": "verified"
   },
@@ -9238,10 +9265,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      358
+      871
     ],
     "associated_anki_card_ids": [
-      358
+      871
     ],
     "audit_status": "verified"
   },
@@ -9259,10 +9286,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      358
+      871
     ],
     "associated_anki_card_ids": [
-      358
+      871
     ],
     "audit_status": "verified"
   },
@@ -9347,48 +9374,6 @@
     ],
     "associated_anki_card_ids": [
       362
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-009",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "Rule 510-2-.01(1)(g)1 specifies that the national licensing examination (EPPP) is developed and owned by the Association of State and Provincial Psychology Boards (ASPPB).",
-    "key_parameters": {
-      "tested_point": "Who develops and owns the EPPP?",
-      "answer": "Association of State and Provincial Psychology Boards (ASPPB)",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      363
-    ],
-    "associated_anki_card_ids": [
-      363
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-010",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "Rule 510-2-.01(1)(g)1 provides that the Georgia Board will accept the standard passing score set by ASPPB for each administration of the EPPP.",
-    "key_parameters": {
-      "tested_point": "What is the standard passing score for the EPPP?",
-      "answer": "The Georgia Board accepts the standard passing score set by ASPPB for each administration",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      364
-    ],
-    "associated_anki_card_ids": [
-      364
     ],
     "audit_status": "verified"
   },
@@ -11094,27 +11079,6 @@
     "audit_status": "verified"
   },
   {
-    "fact_id": "FACT-RULE-510-4-02-001",
-    "source_type": "RULE",
-    "citation": "Rule 510-4-.02 Standard 6.05; Rule 510-5-.01",
-    "domain": "recordkeeping",
-    "domain_display": "Recordkeeping and Fees",
-    "subtopic": "rules-510-4",
-    "rule_summary": "APA Standard 6.05 (Rule 510-4-.02) specifies that psychologists may barter only if (1) it is not clinically contraindicated, and (2) the resulting arrangement is not exploitative.",
-    "key_parameters": {
-      "tested_point": "When is bartering for psychological services ethically permissible under Board rules?",
-      "answer": "Only if it is not clinically contraindicated and the resulting arrangement is not exploitative",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      432
-    ],
-    "associated_anki_card_ids": [
-      432
-    ],
-    "audit_status": "verified"
-  },
-  {
     "fact_id": "FACT-RULE-510-4-02-002",
     "source_type": "RULE",
     "citation": "Rule 510-4-.02 Standard 4.03",
@@ -12136,10 +12100,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      467
+      872
     ],
     "associated_anki_card_ids": [
-      467
+      872
     ],
     "audit_status": "verified"
   },
@@ -12178,10 +12142,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      468
+      873
     ],
     "associated_anki_card_ids": [
-      468
+      873
     ],
     "audit_status": "verified"
   },
@@ -13396,10 +13360,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      516
+      874
     ],
     "associated_anki_card_ids": [
-      516
+      874
     ],
     "audit_status": "verified"
   },
@@ -13942,10 +13906,10 @@
       "source_file": "sources/ocga_43-39/43-39-1.md"
     },
     "associated_question_ids": [
-      536
+      875
     ],
     "associated_anki_card_ids": [
-      536
+      875
     ],
     "audit_status": "verified"
   },
@@ -13963,10 +13927,10 @@
       "source_file": "sources/ocga_43-39/43-39-1.md"
     },
     "associated_question_ids": [
-      537
+      15
     ],
     "associated_anki_card_ids": [
-      537
+      15
     ],
     "audit_status": "verified"
   },
@@ -13984,10 +13948,10 @@
       "source_file": "sources/ocga_43-39/43-39-1.md"
     },
     "associated_question_ids": [
-      537
+      876
     ],
     "associated_anki_card_ids": [
-      537
+      876
     ],
     "audit_status": "verified"
   },
@@ -14005,10 +13969,10 @@
       "source_file": "sources/ocga_43-39/43-39-1.md"
     },
     "associated_question_ids": [
-      537
+      876
     ],
     "associated_anki_card_ids": [
-      537
+      876
     ],
     "audit_status": "verified"
   },
@@ -14047,10 +14011,10 @@
       "source_file": "sources/ocga_43-39/43-39-1.md"
     },
     "associated_question_ids": [
-      538
+      877
     ],
     "associated_anki_card_ids": [
-      538
+      877
     ],
     "audit_status": "verified"
   },
@@ -14068,10 +14032,10 @@
       "source_file": "sources/ocga_43-39/43-39-1.md"
     },
     "associated_question_ids": [
-      538
+      877
     ],
     "associated_anki_card_ids": [
-      538
+      877
     ],
     "audit_status": "verified"
   },
@@ -14698,10 +14662,10 @@
       "source_file": "sources/ocga_43-39/43-39-8.md"
     },
     "associated_question_ids": [
-      549
+      878
     ],
     "associated_anki_card_ids": [
-      549
+      878
     ],
     "audit_status": "verified"
   },
@@ -14803,10 +14767,10 @@
       "source_file": "sources/ocga_43-39/43-39-13.md"
     },
     "associated_question_ids": [
-      551
+      879
     ],
     "associated_anki_card_ids": [
-      551
+      879
     ],
     "audit_status": "verified"
   },
@@ -14824,10 +14788,10 @@
       "source_file": "sources/ocga_43-39/43-39-13.md"
     },
     "associated_question_ids": [
-      551
+      880
     ],
     "associated_anki_card_ids": [
-      551
+      880
     ],
     "audit_status": "verified"
   },
@@ -15307,10 +15271,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      561
+      881
     ],
     "associated_anki_card_ids": [
-      561
+      881
     ],
     "audit_status": "verified"
   },
@@ -15370,10 +15334,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      562
+      882
     ],
     "associated_anki_card_ids": [
-      562
+      882
     ],
     "audit_status": "verified"
   },
@@ -15391,10 +15355,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      562
+      882
     ],
     "associated_anki_card_ids": [
-      562
+      882
     ],
     "audit_status": "verified"
   },
@@ -15496,10 +15460,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      565
+      884
     ],
     "associated_anki_card_ids": [
-      565
+      884
     ],
     "audit_status": "verified"
   },
@@ -15538,10 +15502,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      565
+      883
     ],
     "associated_anki_card_ids": [
-      565
+      883
     ],
     "audit_status": "verified"
   },
@@ -15580,10 +15544,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      566
+      885
     ],
     "associated_anki_card_ids": [
-      566
+      885
     ],
     "audit_status": "verified"
   },
@@ -15601,10 +15565,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      566
+      886
     ],
     "associated_anki_card_ids": [
-      566
+      886
     ],
     "audit_status": "verified"
   },
@@ -15643,10 +15607,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      567
+      887
     ],
     "associated_anki_card_ids": [
-      567
+      887
     ],
     "audit_status": "verified"
   },
@@ -15664,10 +15628,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      567
+      888
     ],
     "associated_anki_card_ids": [
-      567
+      888
     ],
     "audit_status": "verified"
   },
@@ -15706,10 +15670,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      568
+      889
     ],
     "associated_anki_card_ids": [
-      568
+      889
     ],
     "audit_status": "verified"
   },
@@ -15727,10 +15691,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      568
+      889
     ],
     "associated_anki_card_ids": [
-      568
+      889
     ],
     "audit_status": "verified"
   },
@@ -15769,10 +15733,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      569
+      890
     ],
     "associated_anki_card_ids": [
-      569
+      890
     ],
     "audit_status": "verified"
   },
@@ -15790,10 +15754,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      569
+      891
     ],
     "associated_anki_card_ids": [
-      569
+      891
     ],
     "audit_status": "verified"
   },
@@ -15853,10 +15817,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      570
+      892
     ],
     "associated_anki_card_ids": [
-      570
+      892
     ],
     "audit_status": "verified"
   },
@@ -15874,10 +15838,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      570
+      892
     ],
     "associated_anki_card_ids": [
-      570
+      892
     ],
     "audit_status": "verified"
   },
@@ -15979,10 +15943,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      572
+      893
     ],
     "associated_anki_card_ids": [
-      572
+      893
     ],
     "audit_status": "verified"
   },
@@ -16021,10 +15985,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      573
+      894
     ],
     "associated_anki_card_ids": [
-      573
+      894
     ],
     "audit_status": "verified"
   },
@@ -16042,10 +16006,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      573
+      894
     ],
     "associated_anki_card_ids": [
-      573
+      894
     ],
     "audit_status": "verified"
   },
@@ -16063,10 +16027,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      574
+      895
     ],
     "associated_anki_card_ids": [
-      574
+      895
     ],
     "audit_status": "verified"
   },
@@ -16126,10 +16090,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      574
+      895
     ],
     "associated_anki_card_ids": [
-      574
+      895
     ],
     "audit_status": "verified"
   },
@@ -16231,10 +16195,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      576
+      896
     ],
     "associated_anki_card_ids": [
-      576
+      896
     ],
     "audit_status": "verified"
   },
@@ -16357,10 +16321,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      581
+      897
     ],
     "associated_anki_card_ids": [
-      581
+      897
     ],
     "audit_status": "verified"
   },
@@ -16378,10 +16342,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      581
+      897
     ],
     "associated_anki_card_ids": [
-      581
+      897
     ],
     "audit_status": "verified"
   },
@@ -16462,10 +16426,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      583
+      898
     ],
     "associated_anki_card_ids": [
-      583
+      898
     ],
     "audit_status": "verified"
   },
@@ -16525,10 +16489,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      586
+      899
     ],
     "associated_anki_card_ids": [
-      586
+      899
     ],
     "audit_status": "verified"
   },
@@ -16588,10 +16552,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      586
+      899
     ],
     "associated_anki_card_ids": [
-      586
+      899
     ],
     "audit_status": "verified"
   },
@@ -16630,10 +16594,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      587
+      900
     ],
     "associated_anki_card_ids": [
-      587
+      900
     ],
     "audit_status": "verified"
   },
@@ -16651,10 +16615,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      587
+      900
     ],
     "associated_anki_card_ids": [
-      587
+      900
     ],
     "audit_status": "verified"
   },
@@ -16672,10 +16636,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      587
+      901
     ],
     "associated_anki_card_ids": [
-      587
+      901
     ],
     "audit_status": "verified"
   },
@@ -16882,10 +16846,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      590
+      902
     ],
     "associated_anki_card_ids": [
-      590
+      902
     ],
     "audit_status": "verified"
   },
@@ -16966,10 +16930,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      592
+      903
     ],
     "associated_anki_card_ids": [
-      592
+      903
     ],
     "audit_status": "verified"
   },
@@ -16987,10 +16951,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      592
+      904
     ],
     "associated_anki_card_ids": [
-      592
+      904
     ],
     "audit_status": "verified"
   },
@@ -17092,10 +17056,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      594
+      905
     ],
     "associated_anki_card_ids": [
-      594
+      905
     ],
     "audit_status": "verified"
   },
@@ -17449,10 +17413,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      601
+      906
     ],
     "associated_anki_card_ids": [
-      601
+      906
     ],
     "audit_status": "verified"
   },
@@ -17617,10 +17581,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      603
+      907
     ],
     "associated_anki_card_ids": [
-      603
+      907
     ],
     "audit_status": "verified"
   },
@@ -17743,10 +17707,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      605
+      908
     ],
     "associated_anki_card_ids": [
-      605
+      908
     ],
     "audit_status": "verified"
   },
@@ -17764,10 +17728,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      605
+      908
     ],
     "associated_anki_card_ids": [
-      605
+      908
     ],
     "audit_status": "verified"
   },
@@ -17806,10 +17770,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      606
+      909
     ],
     "associated_anki_card_ids": [
-      606
+      909
     ],
     "audit_status": "verified"
   },
@@ -17827,10 +17791,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      606
+      909
     ],
     "associated_anki_card_ids": [
-      606
+      909
     ],
     "audit_status": "verified"
   },
@@ -17995,10 +17959,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      609
+      910
     ],
     "associated_anki_card_ids": [
-      609
+      910
     ],
     "audit_status": "verified"
   },
@@ -18016,10 +17980,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      609
+      910
     ],
     "associated_anki_card_ids": [
-      609
+      910
     ],
     "audit_status": "verified"
   },
@@ -18184,10 +18148,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      612
+      911
     ],
     "associated_anki_card_ids": [
-      612
+      911
     ],
     "audit_status": "verified"
   },
@@ -18394,10 +18358,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      616
+      912
     ],
     "associated_anki_card_ids": [
-      616
+      912
     ],
     "audit_status": "verified"
   },
@@ -18457,10 +18421,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      617
+      913
     ],
     "associated_anki_card_ids": [
-      617
+      913
     ],
     "audit_status": "verified"
   },
@@ -18520,10 +18484,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      618
+      914
     ],
     "associated_anki_card_ids": [
-      618
+      914
     ],
     "audit_status": "verified"
   },
@@ -18562,10 +18526,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      619
+      915
     ],
     "associated_anki_card_ids": [
-      619
+      915
     ],
     "audit_status": "verified"
   },
@@ -18646,10 +18610,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      621
+      916
     ],
     "associated_anki_card_ids": [
-      621
+      916
     ],
     "audit_status": "verified"
   },
@@ -18667,10 +18631,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      622
+      917
     ],
     "associated_anki_card_ids": [
-      622
+      917
     ],
     "audit_status": "verified"
   },
@@ -18835,10 +18799,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      625
+      918
     ],
     "associated_anki_card_ids": [
-      625
+      918
     ],
     "audit_status": "verified"
   },
@@ -18877,10 +18841,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      625
+      197
     ],
     "associated_anki_card_ids": [
-      625
+      197
     ],
     "audit_status": "verified"
   },
@@ -19066,10 +19030,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      630
+      920
     ],
     "associated_anki_card_ids": [
-      630
+      920
     ],
     "audit_status": "verified"
   },
@@ -19087,10 +19051,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      630
+      921
     ],
     "associated_anki_card_ids": [
-      630
+      921
     ],
     "audit_status": "verified"
   },
@@ -19108,10 +19072,10 @@
       "source_file": "sources/ocga_satellites/43-1-19.md"
     },
     "associated_question_ids": [
-      630
+      921
     ],
     "associated_anki_card_ids": [
-      630
+      921
     ],
     "audit_status": "verified"
   },
@@ -19150,10 +19114,10 @@
       "source_file": "sources/ocga_satellites/43-1-23.md"
     },
     "associated_question_ids": [
-      631
+      922
     ],
     "associated_anki_card_ids": [
-      631
+      922
     ],
     "audit_status": "verified"
   },
@@ -19318,10 +19282,10 @@
       "source_file": "sources/ocga_satellites/16-13-110.md"
     },
     "associated_question_ids": [
-      634
+      923
     ],
     "associated_anki_card_ids": [
-      634
+      923
     ],
     "audit_status": "verified"
   },
@@ -19339,10 +19303,10 @@
       "source_file": "sources/ocga_satellites/16-13-110.md"
     },
     "associated_question_ids": [
-      634
+      923
     ],
     "associated_anki_card_ids": [
-      634
+      923
     ],
     "audit_status": "verified"
   },
@@ -19381,10 +19345,10 @@
       "source_file": "sources/ocga_satellites/31-7-161.md"
     },
     "associated_question_ids": [
-      635
+      924
     ],
     "associated_anki_card_ids": [
-      635
+      924
     ],
     "audit_status": "verified"
   },
@@ -19402,10 +19366,10 @@
       "source_file": "sources/ocga_satellites/31-7-161.md"
     },
     "associated_question_ids": [
-      635
+      924
     ],
     "associated_anki_card_ids": [
-      635
+      924
     ],
     "audit_status": "verified"
   },
@@ -19423,10 +19387,10 @@
       "source_file": "sources/ocga_satellites/31-7-161.md"
     },
     "associated_question_ids": [
-      635
+      925
     ],
     "associated_anki_card_ids": [
-      635
+      925
     ],
     "audit_status": "verified"
   },
@@ -19465,10 +19429,10 @@
       "source_file": "sources/ocga_satellites/31-7-162.md"
     },
     "associated_question_ids": [
-      636
+      926
     ],
     "associated_anki_card_ids": [
-      636
+      926
     ],
     "audit_status": "verified"
   },
@@ -19486,10 +19450,10 @@
       "source_file": "sources/ocga_satellites/31-7-162.md"
     },
     "associated_question_ids": [
-      636
+      926
     ],
     "associated_anki_card_ids": [
-      636
+      926
     ],
     "audit_status": "verified"
   },
@@ -19507,10 +19471,10 @@
       "source_file": "sources/ocga_satellites/37-3-41.md"
     },
     "associated_question_ids": [
-      637
+      927
     ],
     "associated_anki_card_ids": [
-      637
+      927
     ],
     "audit_status": "verified"
   },
@@ -19612,10 +19576,10 @@
       "source_file": "sources/ocga_satellites/37-3-41.md"
     },
     "associated_question_ids": [
-      639
+      928
     ],
     "associated_anki_card_ids": [
-      639
+      928
     ],
     "audit_status": "verified"
   },
@@ -19633,10 +19597,10 @@
       "source_file": "sources/ocga_satellites/37-3-41.md"
     },
     "associated_question_ids": [
-      639
+      928
     ],
     "associated_anki_card_ids": [
-      639
+      928
     ],
     "audit_status": "verified"
   },
@@ -19759,10 +19723,12 @@
       "source_file": "sources/ocga_satellites/37-3-42.md"
     },
     "associated_question_ids": [
-      641
+      641,
+      929
     ],
     "associated_anki_card_ids": [
-      641
+      641,
+      929
     ],
     "audit_status": "verified"
   },
@@ -19780,10 +19746,10 @@
       "source_file": "sources/ocga_satellites/37-3-42.md"
     },
     "associated_question_ids": [
-      641
+      929
     ],
     "associated_anki_card_ids": [
-      641
+      929
     ],
     "audit_status": "verified"
   },
@@ -20011,10 +19977,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      645
+      930
     ],
     "associated_anki_card_ids": [
-      645
+      930
     ],
     "audit_status": "verified"
   },
@@ -20179,10 +20145,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      648
+      931
     ],
     "associated_anki_card_ids": [
-      648
+      931
     ],
     "audit_status": "verified"
   },
@@ -20242,10 +20208,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      649
+      932
     ],
     "associated_anki_card_ids": [
-      649
+      932
     ],
     "audit_status": "verified"
   },
@@ -20263,10 +20229,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      649
+      933
     ],
     "associated_anki_card_ids": [
-      649
+      933
     ],
     "audit_status": "verified"
   },
@@ -20326,10 +20292,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      650
+      934
     ],
     "associated_anki_card_ids": [
-      650
+      934
     ],
     "audit_status": "verified"
   },
@@ -20431,10 +20397,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      653
+      935
     ],
     "associated_anki_card_ids": [
-      653
+      935
     ],
     "audit_status": "verified"
   },
@@ -20452,10 +20418,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      653
+      935
     ],
     "associated_anki_card_ids": [
-      653
+      935
     ],
     "audit_status": "verified"
   },
@@ -20578,10 +20544,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      656
+      936
     ],
     "associated_anki_card_ids": [
-      656
+      936
     ],
     "audit_status": "verified"
   },
@@ -20599,10 +20565,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      656
+      937
     ],
     "associated_anki_card_ids": [
-      656
+      937
     ],
     "audit_status": "verified"
   },
@@ -20620,10 +20586,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      656
+      938
     ],
     "associated_anki_card_ids": [
-      656
+      938
     ],
     "audit_status": "verified"
   },
@@ -20662,10 +20628,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      657
+      939
     ],
     "associated_anki_card_ids": [
-      657
+      939
     ],
     "audit_status": "verified"
   },
@@ -20683,10 +20649,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      657
+      939
     ],
     "associated_anki_card_ids": [
-      657
+      939
     ],
     "audit_status": "verified"
   },
@@ -20767,10 +20733,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      660
+      940
     ],
     "associated_anki_card_ids": [
-      660
+      940
     ],
     "audit_status": "verified"
   },
@@ -20788,10 +20754,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      660
+      941
     ],
     "associated_anki_card_ids": [
-      660
+      941
     ],
     "audit_status": "verified"
   },
@@ -20851,10 +20817,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      662
+      942
     ],
     "associated_anki_card_ids": [
-      662
+      942
     ],
     "audit_status": "verified"
   },
@@ -20872,10 +20838,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      662
+      943
     ],
     "associated_anki_card_ids": [
-      662
+      943
     ],
     "audit_status": "verified"
   },
@@ -20914,10 +20880,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      663
+      944
     ],
     "associated_anki_card_ids": [
-      663
+      944
     ],
     "audit_status": "verified"
   },
@@ -20935,10 +20901,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      663
+      945
     ],
     "associated_anki_card_ids": [
-      663
+      945
     ],
     "audit_status": "verified"
   },
@@ -21166,10 +21132,10 @@
       "source_file": "sources/ocga_satellites/30-5-3.md"
     },
     "associated_question_ids": [
-      667
+      946
     ],
     "associated_anki_card_ids": [
-      667
+      946
     ],
     "audit_status": "verified"
   },
@@ -21187,10 +21153,10 @@
       "source_file": "sources/ocga_satellites/30-5-3.md"
     },
     "associated_question_ids": [
-      667
+      947
     ],
     "associated_anki_card_ids": [
-      667
+      947
     ],
     "audit_status": "verified"
   },
@@ -21250,10 +21216,10 @@
       "source_file": "sources/ocga_satellites/30-5-3.md"
     },
     "associated_question_ids": [
-      669
+      948
     ],
     "associated_anki_card_ids": [
-      669
+      948
     ],
     "audit_status": "verified"
   },
@@ -21313,10 +21279,10 @@
       "source_file": "sources/ocga_satellites/30-5-3.md"
     },
     "associated_question_ids": [
-      671
+      949
     ],
     "associated_anki_card_ids": [
-      671
+      949
     ],
     "audit_status": "verified"
   },
@@ -21460,10 +21426,10 @@
       "source_file": "sources/ocga_satellites/30-5-4.md"
     },
     "associated_question_ids": [
-      674
+      950
     ],
     "associated_anki_card_ids": [
-      674
+      950
     ],
     "audit_status": "verified"
   },
@@ -21502,10 +21468,10 @@
       "source_file": "sources/ocga_satellites/30-5-4.md"
     },
     "associated_question_ids": [
-      675
+      951
     ],
     "associated_anki_card_ids": [
-      675
+      951
     ],
     "audit_status": "verified"
   },
@@ -21523,10 +21489,10 @@
       "source_file": "sources/ocga_satellites/30-5-4.md"
     },
     "associated_question_ids": [
-      675
+      952
     ],
     "associated_anki_card_ids": [
-      675
+      952
     ],
     "audit_status": "verified"
   },
@@ -21607,10 +21573,10 @@
       "source_file": "sources/ocga_satellites/16-6-4.md"
     },
     "associated_question_ids": [
-      678
+      953
     ],
     "associated_anki_card_ids": [
-      678
+      953
     ],
     "audit_status": "verified"
   },
@@ -21628,10 +21594,10 @@
       "source_file": "sources/ocga_satellites/16-6-4.md"
     },
     "associated_question_ids": [
-      678
+      954
     ],
     "associated_anki_card_ids": [
-      678
+      954
     ],
     "audit_status": "verified"
   },
@@ -21733,10 +21699,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      681
+      955
     ],
     "associated_anki_card_ids": [
-      681
+      955
     ],
     "audit_status": "verified"
   },
@@ -21754,10 +21720,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      681
+      956
     ],
     "associated_anki_card_ids": [
-      681
+      956
     ],
     "audit_status": "verified"
   },
@@ -21796,10 +21762,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      682
+      957
     ],
     "associated_anki_card_ids": [
-      682
+      957
     ],
     "audit_status": "verified"
   },
@@ -21817,10 +21783,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      682
+      958
     ],
     "associated_anki_card_ids": [
-      682
+      958
     ],
     "audit_status": "verified"
   },
@@ -21922,10 +21888,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      684
+      959
     ],
     "associated_anki_card_ids": [
-      684
+      959
     ],
     "audit_status": "verified"
   },
@@ -21943,10 +21909,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      684
+      959
     ],
     "associated_anki_card_ids": [
-      684
+      959
     ],
     "audit_status": "verified"
   },
@@ -22006,10 +21972,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      685
+      960
     ],
     "associated_anki_card_ids": [
-      685
+      960
     ],
     "audit_status": "verified"
   },
@@ -22027,10 +21993,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      685
+      961
     ],
     "associated_anki_card_ids": [
-      685
+      961
     ],
     "audit_status": "verified"
   },
@@ -22195,52 +22161,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      689
+      962
     ],
     "associated_anki_card_ids": [
-      689
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-024",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01(1)(g)2",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "The second licensure examination, prepared by the Georgia Board, is a timed, multiple choice, closed book Jurisprudence Examination covering current law, rules and regulations, and general provisions.",
-    "key_parameters": {
-      "tested_point": "Rule 510-2-.01(1)(g)2: format of the Jurisprudence Examination and who sets its passing score?",
-      "answer": "The second licensure examination, prepared by the Georgia Board, is a timed, multiple choice, closed book Jurisprudence Examination covering current law, rules and regulations, and general provisions.",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      690
-    ],
-    "associated_anki_card_ids": [
-      690
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-025",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01(1)(g)2",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "The Board sets the passing score for the Jurisprudence Examination.",
-    "key_parameters": {
-      "tested_point": "Rule 510-2-.01(1)(g)2: format of the Jurisprudence Examination and who sets its passing score?",
-      "answer": "The Board sets the passing score for the Jurisprudence Examination.",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      690
-    ],
-    "associated_anki_card_ids": [
-      690
+      962
     ],
     "audit_status": "verified"
   },
@@ -22300,10 +22224,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      691
+      963
     ],
     "associated_anki_card_ids": [
-      691
+      963
     ],
     "audit_status": "verified"
   },
@@ -22321,10 +22245,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      691
+      964
     ],
     "associated_anki_card_ids": [
-      691
+      964
     ],
     "audit_status": "verified"
   },
@@ -22363,10 +22287,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      692
+      965
     ],
     "associated_anki_card_ids": [
-      692
+      965
     ],
     "audit_status": "verified"
   },
@@ -22384,73 +22308,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      692
+      965
     ],
     "associated_anki_card_ids": [
-      692
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-033",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01(2)-(3)",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "The Office of the Division Director, Professional Licensing Boards Division, designates the specific time and location of examinations, and the applicant is notified in writing of the exact time and place.",
-    "key_parameters": {
-      "tested_point": "Rule 510-2-.01(2)-(3): who sets exam time and place, how does the applicant appear, and how is an ADA accommodation requested?",
-      "answer": "The Office of the Division Director, Professional Licensing Boards Division, designates the specific time and location of examinations, and the applicant is notified in writing of the exact time and place.",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      693
-    ],
-    "associated_anki_card_ids": [
-      693
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-034",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01(2)-(3)",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "The applicant must appear in person for the examinations and bring government issued picture identification.",
-    "key_parameters": {
-      "tested_point": "Rule 510-2-.01(2)-(3): who sets exam time and place, how does the applicant appear, and how is an ADA accommodation requested?",
-      "answer": "The applicant must appear in person for the examinations and bring government issued picture identification.",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      693
-    ],
-    "associated_anki_card_ids": [
-      693
-    ],
-    "audit_status": "verified"
-  },
-  {
-    "fact_id": "FACT-RULE-510-2-01-035",
-    "source_type": "RULE",
-    "citation": "Rule 510-2-.01(2)-(3)",
-    "domain": "licensure",
-    "domain_display": "Licensure and Regulations",
-    "subtopic": "rules-510-2",
-    "rule_summary": "An ADA accommodation request must be made in writing on a form provided by the Board and received in the Board office by the application deadline along with the appropriate documentation.",
-    "key_parameters": {
-      "tested_point": "Rule 510-2-.01(2)-(3): who sets exam time and place, how does the applicant appear, and how is an ADA accommodation requested?",
-      "answer": "An ADA accommodation request must be made in writing on a form provided by the Board and received in the Board office by the application deadline along with the appropriate documentation.",
-      "source_file": "sources/rules_510/department_510_full.txt"
-    },
-    "associated_question_ids": [
-      693
-    ],
-    "associated_anki_card_ids": [
-      693
+      965
     ],
     "audit_status": "verified"
   },
@@ -22510,10 +22371,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      694
+      405
     ],
     "associated_anki_card_ids": [
-      694
+      405
     ],
     "audit_status": "verified"
   },
@@ -22552,10 +22413,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      695
+      967
     ],
     "associated_anki_card_ids": [
-      695
+      967
     ],
     "audit_status": "verified"
   },
@@ -22573,10 +22434,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      695
+      967
     ],
     "associated_anki_card_ids": [
-      695
+      967
     ],
     "audit_status": "verified"
   },
@@ -22615,10 +22476,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      696
+      968
     ],
     "associated_anki_card_ids": [
-      696
+      968
     ],
     "audit_status": "verified"
   },
@@ -22636,10 +22497,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      696
+      968
     ],
     "associated_anki_card_ids": [
-      696
+      968
     ],
     "audit_status": "verified"
   },
@@ -22825,10 +22686,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      700
+      969
     ],
     "associated_anki_card_ids": [
-      700
+      969
     ],
     "audit_status": "verified"
   },
@@ -22846,10 +22707,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      700
+      970
     ],
     "associated_anki_card_ids": [
-      700
+      970
     ],
     "audit_status": "verified"
   },
@@ -23077,10 +22938,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      705
+      971
     ],
     "associated_anki_card_ids": [
-      705
+      971
     ],
     "audit_status": "verified"
   },
@@ -23098,10 +22959,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      705
+      971
     ],
     "associated_anki_card_ids": [
-      705
+      971
     ],
     "audit_status": "verified"
   },
@@ -23161,10 +23022,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      706
+      972
     ],
     "associated_anki_card_ids": [
-      706
+      972
     ],
     "audit_status": "verified"
   },
@@ -23182,10 +23043,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      706
+      973
     ],
     "associated_anki_card_ids": [
-      706
+      973
     ],
     "audit_status": "verified"
   },
@@ -23203,10 +23064,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      707
+      974
     ],
     "associated_anki_card_ids": [
-      707
+      974
     ],
     "audit_status": "verified"
   },
@@ -23266,10 +23127,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      708
+      975
     ],
     "associated_anki_card_ids": [
-      708
+      975
     ],
     "audit_status": "verified"
   },
@@ -23392,10 +23253,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      711
+      976
     ],
     "associated_anki_card_ids": [
-      711
+      976
     ],
     "audit_status": "verified"
   },
@@ -23476,10 +23337,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      712
+      977
     ],
     "associated_anki_card_ids": [
-      712
+      977
     ],
     "audit_status": "verified"
   },
@@ -23518,10 +23379,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      713
+      978
     ],
     "associated_anki_card_ids": [
-      713
+      978
     ],
     "audit_status": "verified"
   },
@@ -23539,10 +23400,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      713
+      979
     ],
     "associated_anki_card_ids": [
-      713
+      979
     ],
     "audit_status": "verified"
   },
@@ -23833,10 +23694,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      717
+      980
     ],
     "associated_anki_card_ids": [
-      717
+      980
     ],
     "audit_status": "verified"
   },
@@ -23917,10 +23778,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      719
+      981
     ],
     "associated_anki_card_ids": [
-      719
+      981
     ],
     "audit_status": "verified"
   },
@@ -24022,10 +23883,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      720
+      982
     ],
     "associated_anki_card_ids": [
-      720
+      982
     ],
     "audit_status": "verified"
   },
@@ -24043,10 +23904,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      720
+      983
     ],
     "associated_anki_card_ids": [
-      720
+      983
     ],
     "audit_status": "verified"
   },
@@ -24064,10 +23925,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      721
+      985
     ],
     "associated_anki_card_ids": [
-      721
+      985
     ],
     "audit_status": "verified"
   },
@@ -24085,10 +23946,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      721
+      984
     ],
     "associated_anki_card_ids": [
-      721
+      984
     ],
     "audit_status": "verified"
   },
@@ -24127,10 +23988,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      721
+      986
     ],
     "associated_anki_card_ids": [
-      721
+      986
     ],
     "audit_status": "verified"
   },
@@ -24148,10 +24009,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      722
+      987
     ],
     "associated_anki_card_ids": [
-      722
+      987
     ],
     "audit_status": "verified"
   },
@@ -24211,10 +24072,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      723
+      988
     ],
     "associated_anki_card_ids": [
-      723
+      988
     ],
     "audit_status": "verified"
   },
@@ -24337,10 +24198,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      725
+      989
     ],
     "associated_anki_card_ids": [
-      725
+      989
     ],
     "audit_status": "verified"
   },
@@ -24358,10 +24219,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      725
+      990
     ],
     "associated_anki_card_ids": [
-      725
+      990
     ],
     "audit_status": "verified"
   },
@@ -24379,10 +24240,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      726
+      991
     ],
     "associated_anki_card_ids": [
-      726
+      991
     ],
     "audit_status": "verified"
   },
@@ -24421,10 +24282,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      726
+      992
     ],
     "associated_anki_card_ids": [
-      726
+      992
     ],
     "audit_status": "verified"
   },
@@ -24442,10 +24303,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      726
+      993
     ],
     "associated_anki_card_ids": [
-      726
+      993
     ],
     "audit_status": "verified"
   },
@@ -24484,10 +24345,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      727
+      994
     ],
     "associated_anki_card_ids": [
-      727
+      994
     ],
     "audit_status": "verified"
   },
@@ -24505,10 +24366,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      728
+      995
     ],
     "associated_anki_card_ids": [
-      728
+      995
     ],
     "audit_status": "verified"
   },
@@ -24526,10 +24387,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      728
+      996
     ],
     "associated_anki_card_ids": [
-      728
+      996
     ],
     "audit_status": "verified"
   },
@@ -24568,10 +24429,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      729
+      997
     ],
     "associated_anki_card_ids": [
-      729
+      997
     ],
     "audit_status": "verified"
   },
@@ -24589,10 +24450,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      729
+      998
     ],
     "associated_anki_card_ids": [
-      729
+      998
     ],
     "audit_status": "verified"
   },
@@ -24610,10 +24471,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      729
+      997
     ],
     "associated_anki_card_ids": [
-      729
+      997
     ],
     "audit_status": "verified"
   },
@@ -24673,10 +24534,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      730
+      999
     ],
     "associated_anki_card_ids": [
-      730
+      999
     ],
     "audit_status": "verified"
   },
@@ -24694,10 +24555,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      730
+      999
     ],
     "associated_anki_card_ids": [
-      730
+      999
     ],
     "audit_status": "verified"
   },
@@ -24736,10 +24597,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      731
+      1001
     ],
     "associated_anki_card_ids": [
-      731
+      1001
     ],
     "audit_status": "verified"
   },
@@ -24757,10 +24618,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      731
+      1000
     ],
     "associated_anki_card_ids": [
-      731
+      1000
     ],
     "audit_status": "verified"
   },
@@ -24799,10 +24660,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      732
+      1002
     ],
     "associated_anki_card_ids": [
-      732
+      1002
     ],
     "audit_status": "verified"
   },
@@ -24820,10 +24681,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      732
+      1003
     ],
     "associated_anki_card_ids": [
-      732
+      1003
     ],
     "audit_status": "verified"
   },
@@ -24862,10 +24723,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      733
+      1004
     ],
     "associated_anki_card_ids": [
-      733
+      1004
     ],
     "audit_status": "verified"
   },
@@ -24967,10 +24828,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      736
+      1005
     ],
     "associated_anki_card_ids": [
-      736
+      1005
     ],
     "audit_status": "verified"
   },
@@ -24988,10 +24849,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      736
+      1005
     ],
     "associated_anki_card_ids": [
-      736
+      1005
     ],
     "audit_status": "verified"
   },
@@ -25093,10 +24954,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      739
+      1006
     ],
     "associated_anki_card_ids": [
-      739
+      1006
     ],
     "audit_status": "verified"
   },
@@ -25219,10 +25080,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      742
+      1007
     ],
     "associated_anki_card_ids": [
-      742
+      1007
     ],
     "audit_status": "verified"
   },
@@ -25324,10 +25185,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      745
+      1008
     ],
     "associated_anki_card_ids": [
-      745
+      1008
     ],
     "audit_status": "verified"
   },
@@ -25492,10 +25353,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      751
+      1009
     ],
     "associated_anki_card_ids": [
-      751
+      1009
     ],
     "audit_status": "verified"
   },
@@ -25828,10 +25689,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      764
+      1010
     ],
     "associated_anki_card_ids": [
-      764
+      1010
     ],
     "audit_status": "verified"
   },
@@ -25849,10 +25710,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      764
+      1011
     ],
     "associated_anki_card_ids": [
-      764
+      1011
     ],
     "audit_status": "verified"
   },
@@ -25870,10 +25731,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      764
+      1012
     ],
     "associated_anki_card_ids": [
-      764
+      1012
     ],
     "audit_status": "verified"
   },
@@ -25975,10 +25836,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      767
+      1013
     ],
     "associated_anki_card_ids": [
-      767
+      1013
     ],
     "audit_status": "verified"
   },
@@ -25996,10 +25857,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      767
+      1014
     ],
     "associated_anki_card_ids": [
-      767
+      1014
     ],
     "audit_status": "verified"
   },
@@ -26164,10 +26025,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      770
+      1015
     ],
     "associated_anki_card_ids": [
-      770
+      1015
     ],
     "audit_status": "verified"
   },
@@ -26185,10 +26046,10 @@
       "source_file": "sources/ocga_satellites/16-6-5_1.md"
     },
     "associated_question_ids": [
-      770
+      1016
     ],
     "associated_anki_card_ids": [
-      770
+      1016
     ],
     "audit_status": "verified"
   },
@@ -26227,10 +26088,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      771
+      1018
     ],
     "associated_anki_card_ids": [
-      771
+      1018
     ],
     "audit_status": "verified"
   },
@@ -26248,10 +26109,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      771
+      1017
     ],
     "associated_anki_card_ids": [
-      771
+      1017
     ],
     "audit_status": "verified"
   },
@@ -26269,10 +26130,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      771
+      1019
     ],
     "associated_anki_card_ids": [
-      771
+      1019
     ],
     "audit_status": "verified"
   },
@@ -26290,10 +26151,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      772
+      1020
     ],
     "associated_anki_card_ids": [
-      772
+      1020
     ],
     "audit_status": "verified"
   },
@@ -26353,10 +26214,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      773
+      1021
     ],
     "associated_anki_card_ids": [
-      773
+      1021
     ],
     "audit_status": "verified"
   },
@@ -26395,10 +26256,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      774
+      1022
     ],
     "associated_anki_card_ids": [
-      774
+      1022
     ],
     "audit_status": "verified"
   },
@@ -26416,10 +26277,10 @@
       "source_file": "sources/ocga_satellites/19-7-5.md"
     },
     "associated_question_ids": [
-      774
+      1023
     ],
     "associated_anki_card_ids": [
-      774
+      1023
     ],
     "audit_status": "verified"
   },
@@ -26521,10 +26382,10 @@
       "source_file": "sources/ocga_satellites/30-5-3.md"
     },
     "associated_question_ids": [
-      776
+      1024
     ],
     "associated_anki_card_ids": [
-      776
+      1024
     ],
     "audit_status": "verified"
   },
@@ -26542,10 +26403,10 @@
       "source_file": "sources/ocga_satellites/30-5-3.md"
     },
     "associated_question_ids": [
-      776
+      1025
     ],
     "associated_anki_card_ids": [
-      776
+      1025
     ],
     "audit_status": "verified"
   },
@@ -26647,10 +26508,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      778
+      1026
     ],
     "associated_anki_card_ids": [
-      778
+      1026
     ],
     "audit_status": "verified"
   },
@@ -26668,10 +26529,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      778
+      1027
     ],
     "associated_anki_card_ids": [
-      778
+      1027
     ],
     "audit_status": "verified"
   },
@@ -26710,10 +26571,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      779
+      1028
     ],
     "associated_anki_card_ids": [
-      779
+      1028
     ],
     "audit_status": "verified"
   },
@@ -26731,10 +26592,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      779
+      1029
     ],
     "associated_anki_card_ids": [
-      779
+      1029
     ],
     "audit_status": "verified"
   },
@@ -26920,10 +26781,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      782
+      1030
     ],
     "associated_anki_card_ids": [
-      782
+      1030
     ],
     "audit_status": "verified"
   },
@@ -26962,10 +26823,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      783
+      1031
     ],
     "associated_anki_card_ids": [
-      783
+      1031
     ],
     "audit_status": "verified"
   },
@@ -26983,10 +26844,12 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      783
+      783,
+      1031
     ],
     "associated_anki_card_ids": [
-      783
+      783,
+      1031
     ],
     "audit_status": "verified"
   },
@@ -27109,10 +26972,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      786
+      1032
     ],
     "associated_anki_card_ids": [
-      786
+      1032
     ],
     "audit_status": "verified"
   },
@@ -27130,10 +26993,10 @@
       "source_file": "sources/ocga_satellites/37-3-1.md"
     },
     "associated_question_ids": [
-      786
+      1033
     ],
     "associated_anki_card_ids": [
-      786
+      1033
     ],
     "audit_status": "verified"
   },
@@ -27172,10 +27035,10 @@
       "source_file": "sources/ocga_satellites/37-3-41.md"
     },
     "associated_question_ids": [
-      787
+      1034
     ],
     "associated_anki_card_ids": [
-      787
+      1034
     ],
     "audit_status": "verified"
   },
@@ -27634,10 +27497,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      796
+      1035
     ],
     "associated_anki_card_ids": [
-      796
+      1035
     ],
     "audit_status": "verified"
   },
@@ -27676,10 +27539,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      796
+      1035
     ],
     "associated_anki_card_ids": [
-      796
+      1035
     ],
     "audit_status": "verified"
   },
@@ -27718,10 +27581,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      797
+      1036
     ],
     "associated_anki_card_ids": [
-      797
+      1036
     ],
     "audit_status": "verified"
   },
@@ -27760,10 +27623,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      798
+      1037
     ],
     "associated_anki_card_ids": [
-      798
+      1037
     ],
     "audit_status": "verified"
   },
@@ -27781,10 +27644,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      798
+      1038
     ],
     "associated_anki_card_ids": [
-      798
+      1038
     ],
     "audit_status": "verified"
   },
@@ -27844,10 +27707,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      799
+      1039
     ],
     "associated_anki_card_ids": [
-      799
+      1039
     ],
     "audit_status": "verified"
   },
@@ -27886,10 +27749,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      800
+      1040
     ],
     "associated_anki_card_ids": [
-      800
+      1040
     ],
     "audit_status": "verified"
   },
@@ -27907,10 +27770,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      800
+      1041
     ],
     "associated_anki_card_ids": [
-      800
+      1041
     ],
     "audit_status": "verified"
   },
@@ -28012,10 +27875,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      802
+      1042
     ],
     "associated_anki_card_ids": [
-      802
+      1042
     ],
     "audit_status": "verified"
   },
@@ -28033,10 +27896,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      802
+      1042
     ],
     "associated_anki_card_ids": [
-      802
+      1042
     ],
     "audit_status": "verified"
   },
@@ -28327,10 +28190,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      808
+      1043
     ],
     "associated_anki_card_ids": [
-      808
+      1043
     ],
     "audit_status": "verified"
   },
@@ -28390,10 +28253,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      809
+      1044
     ],
     "associated_anki_card_ids": [
-      809
+      1044
     ],
     "audit_status": "verified"
   },
@@ -28432,10 +28295,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      810
+      1045
     ],
     "associated_anki_card_ids": [
-      810
+      1045
     ],
     "audit_status": "verified"
   },
@@ -28474,10 +28337,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      811
+      1046
     ],
     "associated_anki_card_ids": [
-      811
+      1046
     ],
     "audit_status": "verified"
   },
@@ -28495,10 +28358,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      811
+      1047
     ],
     "associated_anki_card_ids": [
-      811
+      1047
     ],
     "audit_status": "verified"
   },
@@ -28558,10 +28421,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      812
+      1048
     ],
     "associated_anki_card_ids": [
-      812
+      1048
     ],
     "audit_status": "verified"
   },
@@ -28579,10 +28442,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      812
+      1048
     ],
     "associated_anki_card_ids": [
-      812
+      1048
     ],
     "audit_status": "verified"
   },
@@ -28663,10 +28526,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      814
+      1049
     ],
     "associated_anki_card_ids": [
-      814
+      1049
     ],
     "audit_status": "verified"
   },
@@ -28684,10 +28547,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      814
+      1049
     ],
     "associated_anki_card_ids": [
-      814
+      1049
     ],
     "audit_status": "verified"
   },
@@ -28726,10 +28589,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      815
+      1050
     ],
     "associated_anki_card_ids": [
-      815
+      1050
     ],
     "audit_status": "verified"
   },
@@ -28747,10 +28610,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      815
+      1051
     ],
     "associated_anki_card_ids": [
-      815
+      1051
     ],
     "audit_status": "verified"
   },
@@ -28810,10 +28673,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      816
+      1052
     ],
     "associated_anki_card_ids": [
-      816
+      1052
     ],
     "audit_status": "verified"
   },
@@ -28831,10 +28694,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      816
+      1052
     ],
     "associated_anki_card_ids": [
-      816
+      1052
     ],
     "audit_status": "verified"
   },
@@ -28894,10 +28757,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      817
+      1053
     ],
     "associated_anki_card_ids": [
-      817
+      1053
     ],
     "audit_status": "verified"
   },
@@ -28957,10 +28820,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      818
+      1054
     ],
     "associated_anki_card_ids": [
-      818
+      1054
     ],
     "audit_status": "verified"
   },
@@ -29104,10 +28967,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      820
+      1055
     ],
     "associated_anki_card_ids": [
-      820
+      1055
     ],
     "audit_status": "verified"
   },
@@ -29167,10 +29030,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      821
+      966
     ],
     "associated_anki_card_ids": [
-      821
+      966
     ],
     "audit_status": "verified"
   },
@@ -29188,10 +29051,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      821
+      919
     ],
     "associated_anki_card_ids": [
-      821
+      919
     ],
     "audit_status": "verified"
   },
@@ -29293,10 +29156,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      823
+      537
     ],
     "associated_anki_card_ids": [
-      823
+      537
     ],
     "audit_status": "verified"
   },
@@ -29314,10 +29177,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      823
+      537
     ],
     "associated_anki_card_ids": [
-      823
+      537
     ],
     "audit_status": "verified"
   },
@@ -29356,10 +29219,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      824
+      382
     ],
     "associated_anki_card_ids": [
-      824
+      382
     ],
     "audit_status": "verified"
   },
@@ -29377,10 +29240,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      824
+      382
     ],
     "associated_anki_card_ids": [
-      824
+      382
     ],
     "audit_status": "verified"
   },
@@ -29440,10 +29303,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      825
+      338
     ],
     "associated_anki_card_ids": [
-      825
+      338
     ],
     "audit_status": "verified"
   },
@@ -29482,10 +29345,10 @@
       "source_file": "sources/ocga_43-39/43-39-22.md"
     },
     "associated_question_ids": [
-      826
+      693
     ],
     "associated_anki_card_ids": [
-      826
+      693
     ],
     "audit_status": "verified"
   },
@@ -29608,10 +29471,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      829
+      690
     ],
     "associated_anki_card_ids": [
-      829
+      690
     ],
     "audit_status": "verified"
   },
@@ -29755,10 +29618,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      833
+      432
     ],
     "associated_anki_card_ids": [
-      833
+      432
     ],
     "audit_status": "verified"
   },
@@ -29776,10 +29639,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      833
+      432
     ],
     "associated_anki_card_ids": [
-      833
+      432
     ],
     "audit_status": "verified"
   },
@@ -29860,10 +29723,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      835
+      364
     ],
     "associated_anki_card_ids": [
-      835
+      364
     ],
     "audit_status": "verified"
   },
@@ -29881,10 +29744,10 @@
       "source_file": "sources/rules_510/department_510_full.txt"
     },
     "associated_question_ids": [
-      835
+      363
     ],
     "associated_anki_card_ids": [
-      835
+      363
     ],
     "audit_status": "verified"
   }

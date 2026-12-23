@@ -53,15 +53,25 @@ MAX_COMPACT_PER_EXAM: int = 1
 COMPACT_CITATION_MARK: str = "43-39-22"
 # Items from one Code section, Board rule or APA standard allowed in one exam (for example Rule 510-2-.05 or O.C.G.A. § 37-3-1):
 MAX_PER_SOURCE: int = 3
-# Study mode and the flash cards are not affected: they cover every item.
+# Study mode and the flash cards are not affected by the caps above.
+
+# --- Core and Extended --------------------------------------------------------
+# Every pool item belongs to one study set (field "set" in question_pool.json):
+#   core      the default: short questions on what a candidate most needs
+#   extended  everything else the sources say (governance, procedure, penalty
+#             ranges, fine detail); optional second-pass material
+# Simulated exams, the practice forms and the default drill use Core only.
+CORE_SET: str = "core"
+EXTENDED_SET: str = "extended"
+STUDY_SETS: tuple[str, ...] = (CORE_SET, EXTENDED_SET)
 
 _SOURCE_RE = re.compile(r"\d+-\d+-\.\d+|\d+-\d+-\d+(?:\.\d+)?|\b\d{1,2}\.\d{2}\b")
 _POOL_JSON = Path(__file__).resolve().parent / "question_pool.json"
 _META_CACHE: dict[str, Any] = {"mtime": None, "meta": {}}
 
 
-def load_item_meta() -> dict[int, tuple[int, str]]:
-    """Return {question id: (tier, outline topic)} from question_pool.json."""
+def load_item_meta() -> dict[int, tuple[int, str, str]]:
+    """Return {question id: (tier, outline topic, study set)} from question_pool.json."""
     try:
         mtime = _POOL_JSON.stat().st_mtime
     except OSError:
@@ -72,15 +82,34 @@ def load_item_meta() -> dict[int, tuple[int, str]]:
         with _POOL_JSON.open("r", encoding="utf-8") as f:
             pool = json.load(f)
         _META_CACHE["meta"] = {
-            q["id"]: (int(q.get("tier", 1)), str(q.get("topic") or "Other")) for q in pool
+            q["id"]: (
+                int(q.get("tier", 1)),
+                str(q.get("topic") or "Other"),
+                str(q.get("set") or CORE_SET),
+            )
+            for q in pool
         }
         _META_CACHE["mtime"] = mtime
     return _META_CACHE["meta"]
 
 
+def item_set(question: dict[str, Any]) -> str:
+    """Study set of the item: "core" or "extended"."""
+    study_set = question.get("set")
+    if not study_set and "options" in question:
+        # A pool-style item that names no set (hand-built pools) counts as Core.
+        return CORE_SET
+    if not study_set:
+        # Database rows carry no set: look it up in the pool by id.
+        study_set = load_item_meta().get(question.get("id"), (1, "", CORE_SET))[2]
+    return str(study_set)
+
+
 def is_exam_eligible(question: dict[str, Any]) -> bool:
-    """Return True if the question may be drawn into a simulated exam."""
-    return (question.get("subtopic") or "") not in NON_EXAM_SUBTOPICS
+    """Return True if the question may be drawn into a simulated exam (Core items only)."""
+    if (question.get("subtopic") or "") in NON_EXAM_SUBTOPICS:
+        return False
+    return item_set(question) == CORE_SET
 
 
 def is_compact_item(question: dict[str, Any]) -> bool:
@@ -98,14 +127,14 @@ def item_source(question: dict[str, Any]) -> str:
 def item_tier(question: dict[str, Any]) -> int:
     tier = question.get("tier")
     if tier is None:
-        tier = load_item_meta().get(question.get("id"), (1, ""))[0]
+        tier = load_item_meta().get(question.get("id"), (1, "", CORE_SET))[0]
     return int(tier)
 
 
 def item_topic(question: dict[str, Any]) -> str:
     topic = question.get("topic")
     if not topic:
-        topic = load_item_meta().get(question.get("id"), (1, ""))[1]
+        topic = load_item_meta().get(question.get("id"), (1, "", CORE_SET))[1]
     return str(topic or question.get("subtopic") or "Other")
 
 
@@ -245,7 +274,7 @@ LEGAL_DISCLAIMER: str = (
     ">\n"
     "> **Field Validation & Exam Format Reality**: In an *n*=1 sample, the author passed the actual Georgia "
     "Psychology Jurisprudence Examination (GAMB) administered at PSI after studying solely from Version 1.0 of this "
-    "question pool and flashcard deck. The repository has since been expanded in Version 2.0 (11/06/2026) to be even more thorough. "
+    "question pool and flashcard deck. The repository has since been expanded in Version 2.0 and, in Version 3.0 (12/23/2026), re-checked item by item against the source text and split into a Core and an Extended set. "
     "**However, candidates must be aware that the format, details, narrative structure, complexity, and approach of "
     "the questions on the actual GAMB exam are NOT AT ALL like the direct, fact-checking practice questions in this package.** "
     "The actual examination heavily features applied clinical vignettes, practical decision-making, and indirect scenarios. "
@@ -266,7 +295,7 @@ LEGAL_DISCLAIMER_HTML: str = (
     "testing vendor, or regulatory authority</strong>.<br><br>"
     "<strong>Field Validation &amp; Exam Format Reality:</strong> In an <em>n</em>=1 sample, the author passed the actual "
     "Georgia Psychology Jurisprudence Examination (GAMB) administered at PSI after studying solely from Version 1.0 of this "
-    "question pool and flashcard deck. The repository has since been expanded in Version 2.0 (11/06/2026) to be even more thorough. "
+    "question pool and flashcard deck. The repository has since been expanded in Version 2.0 and, in Version 3.0 (12/23/2026), re-checked item by item against the source text and split into a Core and an Extended set. "
     "<strong>However, candidates must be aware that the format, details, narrative structure, complexity, and approach of "
     "the questions on the actual GAMB exam are NOT AT ALL like the direct, fact-checking practice questions in this package.</strong> "
     "The actual examination heavily features applied clinical vignettes, practical decision-making, and indirect scenarios. "
@@ -358,6 +387,10 @@ def generate_exam_questions(
             """
             cursor.execute(query, (domain, *excluded))
             candidates = [dict(row) for row in cursor.fetchall()]
+            core = [q for q in candidates if is_exam_eligible(q)]
+            # Core only; a reduced pool (tests, custom databases) that cannot fill
+            # the quota from Core falls back to every item of the domain.
+            candidates = core if len(core) >= quota else candidates
             picked = select_domain_items(
                 candidates, domain, quota, _rng, state, prioritize_unseen
             )

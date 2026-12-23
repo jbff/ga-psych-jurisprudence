@@ -3,9 +3,22 @@
 Each line names the review finding it closes (ids from the December 2026 full review:
 SRC = sources, ANS = answers, COV = coverage, CAT = categories, GEN = generators, MISC = other).
 
-## Unreleased
+## Unreleased (labelled Version 3.0)
 
-No version number, tag or release has been assigned yet.
+Not yet tagged or released. The files carry the label Version 3.0 dated 12/23/2026; set the date again on the day of release.
+
+### Item-by-item review, Core and Extended
+
+- Every one of the 835 questions and every one of the 835 flash cards was read on its own against the source it cites and given a written verdict: keep, rewrite, split or drop, with the reason and the supporting source line. Questions: 296 kept, 371 rewritten, 163 split, 5 dropped. Cards: 400 kept, 267 rewritten, 163 split, 5 dropped. The verdicts are in `data/item_review.json`.
+- No answer key was found wrong. Rewrites shorten long "matrix" options (shared words moved to the stem, options carry only what differs), replace "which statement is accurate" stems with direct questions, remove give-away wording, and restore source wording where an item had drifted from it. Card fronts no longer open with a citation and no card back runs past about 200 characters before its citation.
+- Splits: 163 over-loaded items became one item per point, each with its own card.
+- Removed four items on how the examinations themselves are run (who writes or owns the test, passing score, time and place, identification, accommodation request) and one repeat; the whole-set pass removed five more repeats. No item is about the test itself, and a test keeps such items from returning.
+- A second reader then answered all 1,060 resulting questions with the key hidden and agreed with every key, and checked each card against its question, source and facts. The 46 items that reader flagged (card wording, give-away option length, a fact attached to the wrong item) were corrected and read again.
+- Whole-set pass: repeats across sources removed, every fact confirmed to sit on an item that teaches it, answer letters balanced (A 262, B 267, C 262, D 264).
+- Pool: 1055 questions and cards in two sets. **Core** (542) is the default: simulated exams, practice forms and the first drill draw only from it. **Extended** (513) holds governance, procedure, penalty ranges, compact commission mechanics and other fine detail for an optional second pass. Words per question fell from 122 to about 59, the level of Version 1.0.
+- New: `"set"` field on every item; `gamb-exam study --set core|extended|all`; set buttons in the web quiz; `anki/gamb_deck_core.tsv` and `anki/gamb_deck_extended.tsv`; `python -m gamb_exam.review_ledger`, with a test that fails when a question or card is changed or added without being re-read.
+
+The notes below describe the earlier stages of this unreleased work; the counts in them (835 items) predate the item-by-item review.
 
 ### Sources
 

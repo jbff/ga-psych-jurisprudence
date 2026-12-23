@@ -59,18 +59,23 @@ def handle_study(args: argparse.Namespace) -> int:
     """Handle the 'study' subcommand to run an untimed drill with instant feedback."""
     ensure_db_initialized(args.db)
     tier = getattr(args, "tier", None)
+    study_set = getattr(args, "set", None) or "core"
     questions = get_study_questions(
         domain=args.domain,
-        limit=None if tier else args.count,
+        limit=None,
         prioritize_unseen=not args.no_unseen,
         db_path=args.db,
     )
+    from gamb_exam.generator import item_set, item_tier
+
+    if study_set != "all":
+        # Core is the default drill; Extended is the optional second pass.
+        questions = [q for q in questions if item_set(q) == study_set]
     if tier:
         # "details" drills the micro-detail items that simulated exams rarely draw.
         wanted = {"core": 1, "supporting": 2, "details": 3}[tier]
-        from gamb_exam.generator import item_tier
-
-        questions = [q for q in questions if item_tier(q) == wanted][: args.count]
+        questions = [q for q in questions if item_tier(q) == wanted]
+    questions = questions[: args.count]
 
     if not questions:
         console.print("[yellow]No questions found for study drill.[/yellow]")
@@ -333,7 +338,7 @@ def create_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--version",
         action="version",
-        version="gamb-exam 2.0.0",
+        version="gamb-exam 3.0.0",
         help="Show program's version number and exit",
     )
     subparsers = parser.add_subparsers(dest="subcommand", help="Available subcommands")
@@ -386,6 +391,15 @@ def create_parser() -> argparse.ArgumentParser:
         ],
         default=None,
         help="Filter study drill questions to a specific jurisprudence domain",
+    )
+    study_parser.add_argument(
+        "--set",
+        choices=["core", "extended", "all"],
+        default="core",
+        help=(
+            "Which study set to drill: core (default; the short questions a candidate most "
+            "needs), extended (the remaining detail from the sources), or all"
+        ),
     )
     study_parser.add_argument(
         "--tier",
