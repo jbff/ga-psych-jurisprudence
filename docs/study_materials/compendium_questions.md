@@ -1077,7 +1077,7 @@
 - **C)** United States citizenship
 - **D)** Good moral character
 
-### Q152. What is the minimum postdoctoral supervised work experience hours required?
+### Q152. How many hours is the postdoctoral supervised work experience (SWE), which follows the internship and the doctoral degree?
 
 - **A)** 1,500 hours
 - **B)** 1,750 hours
@@ -1091,14 +1091,14 @@
 - **C)** No less than 12 months and no more than 36 months
 - **D)** No less than 18 months and no more than 30 months
 
-### Q154. How many client/patient involvement hours must the SWE include?
+### Q154. How many client/patient involvement hours must the postdoctoral SWE include?
 
 - **A)** Minimum 1,000 hours
 - **B)** Minimum 1,500 hours
 - **C)** Minimum 500 hours
 - **D)** Minimum 750 hours
 
-### Q155. For licensure, what internship hours are required?
+### Q155. For licensure, how many hours must the predoctoral internship have?
 
 - **A)** At least 2,000 hours
 - **B)** At least 1,750 hours
@@ -1112,7 +1112,7 @@
 - **C)** 1,500 hours
 - **D)** 750 hours
 
-### Q157. What percentage of internship supervision must be by licensed psychologists?
+### Q157. For an internship that is not APA/CPA accredited or an APPIC member, what share of the internship supervision must be provided by licensed psychologists?
 
 - **A)** At least 50%
 - **B)** At least 65%
@@ -1520,17 +1520,17 @@
 
 ### Q215. When may a licensure candidate be scheduled to take the Georgia Jurisprudence Examination?
 
-- **A)** After passing EPPP Part 1, while completing the SWE
+- **A)** After passing EPPP Part 1, while completing the postdoctoral SWE
 - **B)** After passing both EPPP parts, while completing the internship
 - **C)** After passing EPPP Part 1, while completing the internship
-- **D)** After passing both EPPP parts, while completing the SWE
+- **D)** After passing both EPPP parts, while completing the postdoctoral SWE
 
 ### Q216. When may a licensure candidate be scheduled to take the Georgia Board oral examination?
 
-- **A)** After passing all of the examinations and when within 6 months of completing postdoctoral SWE
-- **B)** After passing EPPP Part 1 alone and when within 2 months of completing postdoctoral SWE
-- **C)** After passing all examinations and when within 2 months of completing postdoctoral SWE
-- **D)** After passing EPPP Part 1 alone and when within 6 months of completing postdoctoral SWE
+- **A)** After passing all of the examinations and when within 6 months of completing the postdoctoral SWE
+- **B)** After passing EPPP Part 1 alone and when within 2 months of completing the postdoctoral SWE
+- **C)** After passing all examinations and when within 2 months of completing the postdoctoral SWE
+- **D)** After passing EPPP Part 1 alone and when within 6 months of completing the postdoctoral SWE
 
 ### Q217. How recent must the work sample submitted for the Georgia Board oral examination be?
 
@@ -1875,7 +1875,7 @@
 - **C)** In person or via recorded video reviewed by the supervisor
 - **D)** In person or via real-time face-to-face video teleconferencing
 
-### Q266. Under Board Rule 510-2-.05, which licensure fellows are exempt from the standard 1-hour-per-30-hours SWE supervision ratio?
+### Q266. Under Board Rule 510-2-.05, which fellows are exempt from the standard 1-hour-per-30-hours postdoctoral SWE supervision ratio?
 
 - **A)** Industrial-Organizational (I/O) psychology fellows
 - **B)** Mental Retardation/Developmental Disability (MR/DD) fellows
@@ -1924,7 +1924,7 @@
 - **C)** No more than 20%
 - **D)** No more than 5%
 
-### Q273. Under Board Rule 510-2-.05, which licensed professions are authorized to serve as secondary supervisors for internship or SWE?
+### Q273. Under Board Rule 510-2-.05, which licensed professions are authorized to serve as secondary supervisors for an internship or postdoctoral SWE?
 
 - **A)** Licensed psychologists and licensed clinical social workers (with a master's degree or higher)
 - **B)** Licensed marriage and family therapists and professional counselors (five years of practice)
@@ -2743,7 +2743,7 @@
 - **C)** It may, in its discretion, deny licensure
 - **D)** It may, in its discretion, refer the application to the division director
 
-### Q390. In place of the postdoctoral SWE, an endorsement applicant licensed less than 10 years may show how many years of full-time supervised practice (30 hours a week, 50 weeks a year), or how many years of licensure elsewhere?
+### Q390. In place of the postdoctoral SWE, an endorsement applicant licensed less than 10 years may show how many years of full-time supervised practice (at least 30 hours a week, 50 weeks a year), or how many years of licensure elsewhere?
 
 - **A)** Two years of practice; three years of licensure
 - **B)** Three years of practice; five years of licensure
@@ -3628,14 +3628,14 @@
 ### Q516. Before whom does a licensure candidate first appear for the oral examination, and on what is the examination based?
 
 - **A)** The Full Board; a work sample provided by the candidate
-- **B)** A Board subcommittee; the SWE log provided by the supervisor
+- **B)** A Board subcommittee; the postdoctoral SWE log provided by the supervisor
 - **C)** A Board subcommittee; a work sample provided by the candidate
-- **D)** The Full Board; the SWE log provided by the supervisor
+- **D)** The Full Board; the postdoctoral SWE log provided by the supervisor
 
-### Q517. A candidate passes the subcommittee-administered oral examination. What else must be true before the licence is granted?
+### Q517. A candidate passes the subcommittee-administered oral examination. What else must be true before the license is granted?
 
-- **A)** The candidate is within two months of completing the SWE
-- **B)** The candidate has successfully completed the SWE
+- **A)** The candidate is within two months of completing the postdoctoral SWE
+- **B)** The candidate has successfully completed the postdoctoral SWE
 - **C)** The candidate has also passed a Full Board oral examination
 - **D)** The candidate has held a provisional license for 24 months
 
@@ -3650,7 +3650,7 @@
 
 - **A)** By filing a separate provisional application with ASPPB
 - **B)** By petitioning the Board after passing the written examinations
-- **C)** By having the SWE supervisor request it from the Board
+- **C)** By having the postdoctoral SWE supervisor request it from the Board
 - **D)** By choosing "Provisional License" on the same Application Initiation Form
 
 ### Q520. How is an applicant informed of the Board's decision to deny an application for licensure?
@@ -3782,16 +3782,16 @@
 ### Q538. Under Rule 510-2-.05(2), in what year of training is an Intern engaged, and what is a Fellow engaged in completing?
 
 - **A)** The predoctoral year; a postdoctoral SWE or a post-doctoral fellowship
-- **B)** The predoctoral year; a fellowship taken after the SWE is finished
+- **B)** The predoctoral year; a fellowship taken after the postdoctoral SWE is finished
 - **C)** The first postdoctoral year; a postdoctoral SWE or a post-doctoral fellowship
-- **D)** The first postdoctoral year; a fellowship taken after the SWE is finished
+- **D)** The first postdoctoral year; a fellowship taken after the postdoctoral SWE is finished
 
 ### Q539. Under Rule 510-2-.05, how many years of independent practice must a Senior I/O Psychologist have, and which experience requirements for licensure is that person deemed to have met?
 
 - **A)** Five years; the internship requirement only
-- **B)** Two years; both the internship and SWE requirements
+- **B)** Two years; both the internship and postdoctoral SWE requirements
 - **C)** Two years; the internship requirement only
-- **D)** Five years; both the internship and SWE requirements
+- **D)** Five years; both the internship and postdoctoral SWE requirements
 
 ### Q540. Under Rule 510-2-.05(2)(g), who attests to a Senior I/O Psychologist candidate's practice, and what must the candidate submit to document achievement and competence?
 
@@ -3816,8 +3816,8 @@
 
 ### Q543. Under Rule 510-2-.05(3), what governs supervisory relationships with interns and fellows, and what must the supervisor assure that claims to third-party payers show?
 
-- **A)** The internship or SWE agreement; who rendered the service
-- **B)** The internship or SWE agreement; the supervisor as rendering provider
+- **A)** The internship or postdoctoral SWE agreement; who rendered the service
+- **B)** The internship or postdoctoral SWE agreement; the supervisor as rendering provider
 - **C)** The Code of Ethics in Chapter 510-4; who rendered the service
 - **D)** The Code of Ethics in Chapter 510-4; the supervisor as rendering provider
 
@@ -4845,10 +4845,10 @@
 
 ### Q690. To which individuals does the Board reserve the right to re-administer the oral examination?
 
-- **A)** Those who took over 24 months to finish the SWE
+- **A)** Those who took over 24 months to finish the postdoctoral SWE
 - **B)** Those who passed before a subcommittee rather than the Full Board
 - **C)** Those who failed the Jurisprudence Examination once
-- **D)** Those who do not satisfactorily complete the SWE
+- **D)** Those who do not satisfactorily complete the postdoctoral SWE
 
 ### Q691. A candidate denied licensure after failing the second Full Board oral examination files a new application. It must meet the requirements in effect on what date?
 
@@ -5102,14 +5102,14 @@
 - **C)** The date the Board receives the signed contract
 - **D)** The date the doctoral degree is conferred
 
-### Q727. What is the effect of completing 1500 supervised hours in a formal APA accredited or APPIC member postdoctoral fellowship?
+### Q727. What is the effect of completing 1500 supervised hours, in 11 to 24 months, in a formal APA accredited or APPIC member postdoctoral fellowship?
 
 - **A)** SWE requirement deemed met; SWE log still required
 - **B)** Oral examination waived; no SWE log required
 - **C)** Half the SWE hours credited; SWE log still required
 - **D)** SWE requirement deemed met; no SWE log required
 
-### Q728. Which supervisors attest to the adequacy of the SWE and its supervision on Form G, and when?
+### Q728. Which supervisors attest to the adequacy of the postdoctoral SWE and its supervision on Form G, and when?
 
 - **A)** All supervisors; at the successful conclusion of the SWE
 - **B)** The primary supervisor only; at the successful conclusion of the SWE
@@ -7204,7 +7204,7 @@
 
 *Maintenance, retention, and disposition of psychological records (7-year retention rule for adults; 7 years post-majority for minors), fee arrangements, billing practices, and financial disclosures (Rule 510-4, APA 6.01, 6.03).*
 
-### Q1025. What must the SWE weekly log contain?
+### Q1025. What must the postdoctoral SWE weekly log contain?
 
 - **A)** Activities, total hours, group supervision hours, and the supervisor's weekly rating
 - **B)** Client initials, dates, client/patient involvement and individual supervision hours
@@ -7316,7 +7316,7 @@
 - **C)** First inform the person that such measures will be taken and provide an opportunity for prompt payment
 - **D)** First offer the person a reduced fee or payment plan and document the person's refusal in the record
 
-### Q1041. Under Board Rule 510-2-.05, what documents must an internship or SWE supervisor co-sign?
+### Q1041. Under Board Rule 510-2-.05, what documents must an internship or postdoctoral SWE supervisor co-sign?
 
 - **A)** All written reports of interns or unlicensed fellows, and their monthly file summaries
 - **B)** All written reports of interns or unlicensed fellows, and their insurance claims

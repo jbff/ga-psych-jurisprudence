@@ -69,7 +69,7 @@
 - **C)** Barred unless corrected before the results are published
 - **D)** Barred outright; psychologists do not fabricate data
 
-### Q6. What must the SWE weekly log contain?
+### Q6. What must the postdoctoral SWE weekly log contain?
 
 - **A)** Activities, total hours, client/patient involvement hours, and individual supervision hours
 - **B)** Client initials, dates, client/patient involvement and individual supervision hours
@@ -455,7 +455,7 @@ Record your responses below. Mark only one letter per item. After completing the
 | 3 | Professional Relationships | **A** | APA 7.05 |
 | 4 | Professional Relationships | **B** | APA 3.06 |
 | 5 | Professional Relationships | **D** | APA 8.10 |
-| 6 | Recordkeeping and Fees | **A** | Rule 510-2-.05 |
+| 6 | Recordkeeping and Fees | **A** | Rule 510-2-.05(5)(a)5 |
 | 7 | Licensure and Regulations | **C** | Rule 510-5-.06(3)(a)5 |
 | 8 | Assessment | **A** | APA 9.03(b) / Rule 510-4-.02 |
 | 9 | Professional Relationships | **B** | APA 7.04 / Rule 510-4-.02 |
@@ -536,7 +536,7 @@ Record your responses below. Mark only one letter per item. After completing the
 ### Q6 (Pool Item #24)
 - **Domain:** Recordkeeping and Fees
 - **Correct Option:** A
-- **Source Citation:** Rule 510-2-.05
+- **Source Citation:** Rule 510-2-.05(5)(a)5
 - **Explanation:** Rule 510-2-.05 requires trainees to maintain a weekly log documenting activities, total hours, client/patient involvement hours, and individual supervision hours.
 
 ### Q7 (Pool Item #163)

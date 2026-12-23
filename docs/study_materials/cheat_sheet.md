@@ -23,10 +23,10 @@
 | **Area II CE (Group Consultation)** | If used: **minimum 10, maximum 20 credits**; group of at least 3 psychologists and at most 8 licensed participants | Rule 510-8-.02(7)(b) |
 | **Area III CE (Approved Sponsors)** | **Maximum 40 credits** per biennium (all 40 may come from approved sponsors) | Rule 510-8-.02(7)(c) |
 | **CE Records** | Licensee keeps own CE records for **four years** | Rule 510-8-.03(1) |
-| **Internship** | At least **2,000 hours**; equivalent (non-accredited) internships in 11 to 24 months with at least **500 hours** direct client contact | Rule 510-2-.05(4)(a) |
+| **Predoctoral Internship** | At least **2,000 hours**, before the doctoral degree. Non-accredited internships: completed in 11 to 24 months, with at least **500 hours** in direct contact with clients/patients | Rule 510-2-.05(2)(a), (4)(a) |
 | **Doctoral Residency** | One year of full-time residency, or the equivalent: a minimum of **540 hours** of in-person course work | Rule 510-2-.04 |
-| **Post-Doctoral SWE** | **1,500 hours** in no less than 11 and no more than 24 months; minimum **500 hours** of client/patient involvement | Rule 510-2-.05(2)(e), (5)(a) |
-| **Supervision Ratios** | SWE: 1 hour individual supervision per 30 hours of SWE (**1:30**). Employment settings: 1 hour per 20 hours of face-to-face clinical contact (**1:20**) | Rule 510-2-.05(5)(b)2; Rule 510-5-.06(3)(a)5 |
+| **Postdoctoral SWE** | **1,500 hours** after the internship and the doctoral degree, in no less than 11 and no more than 24 months; minimum **500 hours** of client/patient involvement. In the rules, "SWE" always means this postdoctoral experience | Rule 510-2-.05(2)(e), (5)(a) |
+| **Supervision Ratios** | Postdoctoral SWE: 1 hour individual supervision per 30 hours of SWE (**1:30**). Clinical, counseling and school internships: 2 hours per week of individual, in person supervision. Unlicensed staff in employment (non-training) settings: 1 hour per 20 hours of face-to-face clinical contact (**1:20**) | Rule 510-2-.05(4)(c), (5)(b)2; Rule 510-5-.06(3)(a)5 |
 | **Max Supervisees** | No more than **3** interns/fellows (or supervisees) concurrently without Board approval | Rule 510-2-.05(3)(b); Rule 510-5-.06(3)(a)5 |
 | **Endorsement** | Senior psychologist: licensed **10 years**. Otherwise SWE or equivalent: **3 years** full-time practice (30 hrs/wk, 50 wks/yr) or licensure elsewhere for 5 years | Rule 510-3-.02(a)7, (b) |
 | **Jurisprudence Exam Retake** | Must wait **30 days** before registering to retake a failed jurisprudence exam | Rule 510-2-.01 |

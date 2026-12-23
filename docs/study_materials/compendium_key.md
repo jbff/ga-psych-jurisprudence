@@ -951,7 +951,7 @@
 ### Q157 (Pool Item #27)
 - **Domain:** Licensure and Regulations
 - **Correct Option:** C
-- **Source Citation:** Rule 510-2-.05
+- **Source Citation:** Rule 510-2-.05(4)(a)2(viii)
 - **Explanation:** Rule 510-2-.05 mandates that at least 80% of internship supervision must be provided by licensed psychologists.
 
 ### Q158 (Pool Item #28)
@@ -1971,7 +1971,7 @@
 ### Q327 (Pool Item #405)
 - **Domain:** Licensure and Regulations
 - **Correct Option:** D
-- **Source Citation:** Rule 510-9-.02(3); Rule 510-2-.01(4)
+- **Source Citation:** Rule 510-9-.02(3); Rule 510-2-.01(4)(b)3
 - **Explanation:** Rule 510-9-.02(3) provides that a provisional license is subject to revocation if the Board determines that the requirements of the supervised work experience are not being satisfactorily met.
 
 ### Q328 (Pool Item #414)
@@ -6159,7 +6159,7 @@
 ### Q1025 (Pool Item #24)
 - **Domain:** Recordkeeping and Fees
 - **Correct Option:** D
-- **Source Citation:** Rule 510-2-.05
+- **Source Citation:** Rule 510-2-.05(5)(a)5
 - **Explanation:** Rule 510-2-.05 requires trainees to maintain a weekly log documenting activities, total hours, client/patient involvement hours, and individual supervision hours.
 
 ### Q1026 (Pool Item #120)

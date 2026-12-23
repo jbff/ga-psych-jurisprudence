@@ -363,7 +363,7 @@
 - **C)** Do not present another's published work or data as one's own; unpublished material may be used if cited occasionally
 - **D)** Do not present most of another's work or data as one's own; brief portions may be used if the source is cited occasionally
 
-### Q48. For licensure, what internship hours are required?
+### Q48. For licensure, how many hours must the predoctoral internship have?
 
 - **A)** At least 2,500 hours
 - **B)** At least 1,500 hours

@@ -12771,5 +12771,47 @@
    "1057": 919,
    "1056": 966
   }
+ },
+ "supervised_experience_pass": {
+  "date": "2026-12-23",
+  "note": "Internship versus postdoctoral SWE. Rule 510-2-.05 compared letter for letter with the official text at rules.sos.ga.gov and found identical. Items that used a bare \"SWE\" now say \"postdoctoral SWE\"; items 21 and 25 state the contrast (1,500 postdoctoral, 2,000 internship). A second reader answered the 35 reworded items with the key hidden, agreed with every key, and its wording corrections were applied. Item 27 was then scoped to non-accredited internships, as the rule states it.",
+  "changed_ids": [
+   21,
+   23,
+   24,
+   25,
+   27,
+   186,
+   187,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   299,
+   300,
+   302,
+   390,
+   391,
+   405,
+   508,
+   512,
+   691,
+   692,
+   694,
+   697,
+   713,
+   714,
+   718,
+   732,
+   963,
+   964,
+   1000,
+   1001,
+   1002,
+   1003
+  ]
  }
 }
