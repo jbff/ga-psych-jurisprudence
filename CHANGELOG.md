@@ -3,9 +3,9 @@
 Each line names the review finding it closes (ids from the December 2026 full review:
 SRC = sources, ANS = answers, COV = coverage, CAT = categories, GEN = generators, MISC = other).
 
-## Unreleased (labelled Version 3.0)
+## Version 3.0 (12/23/2026)
 
-Not yet tagged or released. The files carry the label Version 3.0 dated 12/23/2026; set the date again on the day of release.
+Released as tag `v3.0`. Version 2.0 (11/06/2026) stays available unchanged under tag `v2.0`.
 
 ### Item-by-item review, Core and Extended
 
@@ -20,7 +20,7 @@ Not yet tagged or released. The files carry the label Version 3.0 dated 12/23/20
 - Cheat sheets: every figure on both sheets was checked again against the rule and Code text and all agree. The numbers sheet gains rows for Core figures it lacked (oral exam timing and retake, application valid one year, two years of statutory experience, three academic years of graduate study, five years of licensure for endorsement, the 80% and 20% supervision shares, CE for the newly licensed, three-month suspension on a first controlled substance conviction, and the ages 16, 18 and 65). Dropped the passing-score row (about the test itself) and the 120-day emergency-rule row (an editor's note in the rules compilation, not a rule, and no question rests on it).
 - Internship versus postdoctoral experience: Rule 510-2-.05 was compared letter for letter with the official text at rules.sos.ga.gov and is identical. In the rule "SWE" means only the 1,500-hour postdoctoral experience; the predoctoral internship is a separate 2,000 hours. Thirty-six questions and cards that used a bare "SWE", or left the scope open, now name which experience they mean, and the two headline cards state the contrast. The cheat sheets label the rows "Predoctoral Internship" and "Postdoctoral SWE", separate the three supervision figures (two hours a week for clinical, counseling and school internships; one hour per 30 hours of postdoctoral SWE; one hour per 20 hours for supervisees in employment settings), and say what each 500-hour figure counts. A second reader answered the reworded items with the key hidden and agreed with every key.
 
-The notes below describe the earlier stages of this unreleased work; the counts in them (835 items) predate the item-by-item review.
+The notes below describe the earlier stages of the Version 3.0 work; the counts in them (835 items) predate the item-by-item review.
 
 ### Sources
 

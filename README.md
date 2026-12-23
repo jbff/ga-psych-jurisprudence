@@ -21,9 +21,9 @@ A structured, independently developed jurisprudence examination study kit, print
 
 ## 📦 Study Products & Downloads (No Installation Required)
 
-The study aids provided in this repository are packaged in ready-to-use, zero-dependency consumer formats to support candidate preparation. You do **not** need programming knowledge, Python, or command-line tools to start studying immediately. All study products are compiled from **Question Pool Version 3.0 (Release Date: 12/23/2026)** and structured around our **1,423-fact inventory** (`data/fact_inventory.json`).
+The study aids provided in this repository are packaged in ready-to-use, zero-dependency consumer formats to support candidate preparation. You do **not** need programming knowledge, Python, or command-line tools to start studying immediately. All study products are compiled from **Question Pool Version 3.0 (Release Date: 12/23/2026)** and structured around our **1,416-fact inventory** (`data/fact_inventory.json`).
 
-> 💡 **Pre-Packaged Downloads Available**: You can download individual PDFs, the offline web quizzer, Anki flashcards, or the all-in-one ZIP archive (`GAMB_Study_Package_v2.0_All_Files.zip`) directly from the **[GitHub v2.0 Release](https://github.com/jbff/ga-psych-jurisprudence/releases/tag/v2.0)**.
+> 💡 **Pre-Packaged Downloads Available**: You can download individual PDFs, the offline web quizzer, Anki flashcards, or the all-in-one ZIP archive (`GAMB_Study_Package_v3.0_All_Files.zip`) directly from the **[GitHub v3.0 Release](https://github.com/jbff/ga-psych-jurisprudence/releases/tag/v3.0)**.
 
 ### 📚 Downloadable Study Packets & Flashcards
 
