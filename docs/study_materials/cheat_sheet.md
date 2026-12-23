@@ -46,6 +46,7 @@
 | **Child Abuse Penalty** | Knowing and willful failure to report is a **misdemeanor** | O.C.G.A. § 19-7-5(h) |
 | **Child Abuse Immunity** | Good-faith reporters are immune from civil and criminal liability | O.C.G.A. § 19-7-5(f) |
 | **Elder / Disabled Adult Abuse** | Report abuse, neglect, or exploitation to an adult protection agency and to law enforcement or the prosecuting attorney. A law enforcement agency that receives a report forwards it within **24 hours** | O.C.G.A. § 30-5-4(b) |
+| **Ages Covered** | Child: any person **under 18**. Disabled adult: **18 or older**. Elder person: **65 or older** | O.C.G.A. § 19-7-5(b)(4); § 30-5-3(5), (6) |
 | **Emergency Examination Certificate** | A psychologist may do what the section assigns to a physician: certificate based on personal examination within the preceding **48 hours**; the certificate expires **7 days** after it is executed | O.C.G.A. § 37-3-41(a), (d) |
 | **Peace Officer Custody** | Within **72 hours** after receiving the certificate, the officer makes diligent efforts to take the person into custody and deliver them to an emergency receiving facility | O.C.G.A. § 37-3-41(a) |
 | **Court Order** | Based on an unexpired certificate or affidavits of at least two persons who saw the person within the preceding **48 hours**; the order expires **7 days** after it is executed | O.C.G.A. § 37-3-41(b) |

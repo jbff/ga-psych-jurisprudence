@@ -87,7 +87,8 @@ def test_generate_numbers_cheat_sheet(tmp_path: Path):
     assert "30 Days" in content
     assert "31 Days" in content
     assert "60 Days" in content
-    assert "120 Days" in content
+    assert "120 Days" not in content
+    assert "2,000 hours" in content
     assert "11 to 24 Months" in content
     assert "540 hours" in content
     assert "1,500 hours" in content
@@ -105,7 +106,8 @@ def test_generate_numbers_cheat_sheet(tmp_path: Path):
     assert "30 Days" in html_content
     assert "31 Days" in html_content
     assert "60 Days" in html_content
-    assert "120 Days" in html_content
+    assert "120 Days" not in html_content
+    assert "2,000 hours" in html_content
     assert "11 to 24 Months" in html_content
     assert "540 hours" in html_content
     assert "1,500 hours" in html_content
