@@ -69,7 +69,7 @@ def test_cli_version(capsys: pytest.CaptureFixture[str]):
     ret = main(["--version"])
     assert ret == 0
     captured = capsys.readouterr()
-    assert "gamb-exam 2.0.0" in captured.out
+    assert "gamb-exam 3.0.0" in captured.out
 
 
 def test_cli_no_args_prints_help(capsys: pytest.CaptureFixture[str]):
@@ -125,7 +125,8 @@ def test_cli_study_command_unseen_handling(tmp_db_path: Path):
         assert ret == 0
         mock_study_qs.assert_called_once_with(
             domain="licensure",
-            limit=20,
+            limit=None,  # the Core filter is applied before the count
+
             prioritize_unseen=True,
             db_path=tmp_db_path,
         )
@@ -136,7 +137,7 @@ def test_cli_study_command_unseen_handling(tmp_db_path: Path):
         assert ret == 0
         mock_study_qs.assert_called_once_with(
             domain=None,
-            limit=50,
+            limit=None,
             prioritize_unseen=False,
             db_path=tmp_db_path,
         )
@@ -433,7 +434,7 @@ def test_cli_progress_command_empty(tmp_db_path: Path, capsys: pytest.CaptureFix
     ret = main(["progress", "--db", str(tmp_db_path)])
     assert ret == 0
     out = capsys.readouterr().out
-    assert "Items studied: 0 / 835 (0.0%)" in out
+    assert "Items studied: 0 / 1055 (0.0%)" in out
     assert "Clean: 0 (0.0%)" in out
     assert "Ever wrong: 0 (0.0%)" in out
     assert "Competence" in out

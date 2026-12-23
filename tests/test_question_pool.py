@@ -37,10 +37,10 @@ def test_question_pool_file_exists_and_valid_json(question_pool_path: Path):
 
 
 def test_total_pool_count(question_pool: list[dict]):
-    """Verify question pool contains exactly 835 questions."""
-    if len(question_pool) < 835:
-        pytest.xfail(f"Partial audit in progress: {len(question_pool)}/835 questions present")
-    assert len(question_pool) == 835
+    """Verify question pool contains exactly 1055 questions."""
+    if len(question_pool) < 1055:
+        pytest.xfail(f"Partial audit in progress: {len(question_pool)}/1055 questions present")
+    assert len(question_pool) == 1055
 
 
 def test_question_object_structure(question_pool: list[dict]):
@@ -216,11 +216,11 @@ def test_fallback_to_tsv_when_json_missing(monkeypatch, tmp_path: Path):
 
     monkeypatch.setattr(seed_mod, "QUESTION_POOL_JSON", fake_path)
     records = seed_mod.build_question_records()
-    assert len(records) == 835, f"Expected 835 fallback records, got {len(records)}"
+    assert len(records) == 1055, f"Expected 1055 fallback records, got {len(records)}"
 
 
 def test_question_pool_metadata():
-    """Verify question_pool_metadata.json exists, parses cleanly, and defines version 2.0 with 11/06/2026."""
+    """Verify question_pool_metadata.json exists, parses cleanly, and defines version 3.0 with 12/23/2026."""
     from gamb_exam.seed import (
         QUESTION_POOL_DATE,
         QUESTION_POOL_METADATA_JSON,
@@ -232,14 +232,14 @@ def test_question_pool_metadata():
     with open(QUESTION_POOL_METADATA_JSON, "r", encoding="utf-8") as f:
         meta = json.load(f)
 
-    assert meta["version"] == "2.0"
-    assert meta["date"] == "11/06/2026"
-    assert meta["total_questions"] == 835
-    assert QUESTION_POOL_VERSION == "2.0"
-    assert QUESTION_POOL_DATE == "11/06/2026"
+    assert meta["version"] == "3.0"
+    assert meta["date"] == "12/23/2026"
+    assert meta["total_questions"] == 1055
+    assert QUESTION_POOL_VERSION == "3.0"
+    assert QUESTION_POOL_DATE == "12/23/2026"
 
     helper_meta = get_pool_metadata()
-    assert helper_meta["version"] == "2.0"
-    assert helper_meta["date"] == "11/06/2026"
+    assert helper_meta["version"] == "3.0"
+    assert helper_meta["date"] == "12/23/2026"
 
 

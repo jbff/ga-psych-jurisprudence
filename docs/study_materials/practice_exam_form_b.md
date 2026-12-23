@@ -1,14 +1,14 @@
 # Georgia Psychology Jurisprudence Examination (GAMB)
 ## Practice Examination Booklet — Form B
 ### 50-Question Stratified Jurisprudence Simulation (Seed 202)
-> **Question Pool Version:** 2.0 (Release Date: 11/06/2026)
+> **Question Pool Version:** 3.0 (Release Date: 12/23/2026)
 > **Author & Copyright:** © 2026 John B. Fleming, PhD • [http://johnbflemingphd.com](http://johnbflemingphd.com)
 
 > [!WARNING]
 > **LEGAL & REGULATORY DISCLAIMER & EXAM REALITY NOTICE**:
 > The study materials, question pools, flashcards, reference sheets, and practice exams contained in this repository are **independently authored study aids** and are **NOT official examination materials** from the Georgia State Board of Examiners of Psychologists, PSI Services LLC, or the Association of State and Provincial Psychology Boards (ASPPB). While based on public statutory and regulatory texts (O.C.G.A. and Georgia Board Rules Chapter 510), these materials **have not been verified, reviewed, or approved by any licensing board, testing vendor, or regulatory authority**.
 >
-> **Field Validation & Exam Format Reality**: In an *n*=1 sample, the author passed the actual Georgia Psychology Jurisprudence Examination (GAMB) administered at PSI after studying solely from Version 1.0 of this question pool and flashcard deck. The repository has since been expanded in Version 2.0 (11/06/2026) to be even more thorough. **However, candidates must be aware that the format, details, narrative structure, complexity, and approach of the questions on the actual GAMB exam are NOT AT ALL like the direct, fact-checking practice questions in this package.** The actual examination heavily features applied clinical vignettes, practical decision-making, and indirect scenarios. While it has been our deliberate **aim to cover all testable legal and regulatory facts** so that candidates have the raw statutory knowledge necessary to reason through complex questions on the real exam, **we make no claim, representation, or guarantee that all testable facts are covered**, or that studying this material will result in a passing score. Laws and regulations change, and these materials may contain errors or omissions. Use of these materials is entirely at your own risk. The author and contributors disclaim all liability for any claims, damages, direct or consequential losses, examination outcomes, or reliance upon these materials.
+> **Field Validation & Exam Format Reality**: In an *n*=1 sample, the author passed the actual Georgia Psychology Jurisprudence Examination (GAMB) administered at PSI after studying solely from Version 1.0 of this question pool and flashcard deck. The repository has since been expanded in Version 2.0 and, in Version 3.0 (12/23/2026), re-checked item by item against the source text and split into a Core and an Extended set. **However, candidates must be aware that the format, details, narrative structure, complexity, and approach of the questions on the actual GAMB exam are NOT AT ALL like the direct, fact-checking practice questions in this package.** The actual examination heavily features applied clinical vignettes, practical decision-making, and indirect scenarios. While it has been our deliberate **aim to cover all testable legal and regulatory facts** so that candidates have the raw statutory knowledge necessary to reason through complex questions on the real exam, **we make no claim, representation, or guarantee that all testable facts are covered**, or that studying this material will result in a passing score. Laws and regulations change, and these materials may contain errors or omissions. Use of these materials is entirely at your own risk. The author and contributors disclaim all liability for any claims, damages, direct or consequential losses, examination outcomes, or reliance upon these materials.
 
 ---
 
@@ -34,47 +34,47 @@
 
 ## Section 1: Examination Questions
 
-### Q1. Under Board Rule 510-2-.05(4)(b)2 and 5, what file must the internship supervisor require an I/O intern to maintain, and to whom must all fees for services be paid?
+### Q1. Under APA Standard 6.03, which requested records under their control may psychologists not withhold solely because payment has not been received?
 
-- **A)** A weekly log of his/her hours worked; all fees are paid directly to the internship agency or directly to the intern
-- **B)** A weekly log of his/her hours worked; all fees are paid directly to the internship agency or directly to the supervisor
-- **C)** A file of his/her work progress; all fees are paid directly to the internship agency or directly to the intern
-- **D)** A file of his/her work progress; all fees are paid directly to the internship agency or directly to the supervisor
+- **A)** Records sought by an insurer or other third-party payer
+- **B)** Records needed for a client's/patient's emergency treatment
+- **C)** Records sought by a subsequent treating provider with a release
+- **D)** Records sought for a pending legal or licensing proceeding
 
-### Q2. Under O.C.G.A. § 43-1-19(d), which statement about the actions a professional licensing board may take when it finds that a person should be disciplined is accurate?
+### Q2. What is the status of a psychology license that the Board has revoked?
 
-- **A)** It may take any one of the listed actions, may suspend a license for a definite period or, by consent, for an indefinite period in connection with any condition attached to its restoration, and may limit or restrict a license as it deems necessary for the protection of the public
-- **B)** It may take any one or more of the listed actions, may suspend a license for a definite period or for an indefinite period in connection with any condition attached to its restoration, and may limit or restrict a license as it deems necessary for the protection of the public
-- **C)** It may take any one of the listed actions, may suspend a license for a definite period or for an indefinite period in connection with any condition attached to its restoration, and may limit or restrict a license as the licensee agrees for the protection of the public
-- **D)** It may take any one or more of the listed actions, may suspend a license for a definite period or, by consent, for an indefinite period in connection with any condition attached to its restoration, and may limit or restrict a license as the licensee agrees for the protection of the public
+- **A)** It is subject to reinstatement at the Board's discretion
+- **B)** It can never be reinstated
+- **C)** It is reinstated only by order of the superior court
+- **D)** It is reinstated on application after 12 months
 
-### Q3. Under O.C.G.A. § 16-6-3(a), what are the essential legal elements of the offense of statutory rape in Georgia?
+### Q3. Under APA Standard 7.05, when individual or group therapy is a program or course requirement, what option must students be allowed?
 
-- **A)** Engaging in any sexual contact with any person under age 16, whether or not the actor's spouse
-- **B)** Engaging in sexual intercourse with any person under the age of 16 who is not the spouse of the actor
-- **C)** Engaging in sexual intercourse with any person under age 18 who is not the spouse of the actor
-- **D)** Engaging in any sexual contact with any person under age 18, whether or not the actor's spouse
+- **A)** Selecting therapy from practitioners unaffiliated with the program
+- **B)** Substituting an additional course or practicum for the therapy
+- **C)** Selecting therapy from faculty who do not teach their courses
+- **D)** Deferring the therapy until after the degree is conferred
 
-### Q4. Under APA Ethics Code Standard 3.06 (Rule 510-4-.02), what must psychologists do when a conflict of interest arises in a professional role?
+### Q4. Under APA Standard 3.06 (Conflict of Interest), psychologists refrain from taking on a professional role when their personal, financial, or other interests could reasonably be expected to do what?
 
-- **A)** Refrain from taking on the role if a colleague free of personal, financial, or other interests is available
-- **B)** Refrain from taking on the role if personal, financial, or other interests could impair objectivity or risk harm
-- **C)** Refrain from taking on the role if personal, financial, or other interests remain undisclosed to the person or organization served
-- **D)** Refrain from taking on the role if the person served objects after the personal, financial, or other interests are disclosed
+- **A)** Lead a reasonable colleague to question the psychologist's motives
+- **B)** Impair their objectivity, or expose the person served to harm or exploitation
+- **C)** Remain undisclosed to the person or organization served
+- **D)** Draw an objection from the person served once they are disclosed
 
-### Q5. Under APA Ethics Code Standard 8.10 (Rule 510-4-.02), which bars fabricating data, what do psychologists do if they discover significant errors in their published data?
+### Q5. Under APA Standard 8.10, what is the rule on fabricating research data?
 
-- **A)** Take reasonable steps to report them to the editor, institution, funder, or other appropriate oversight body
-- **B)** Take reasonable steps to explain them to colleagues who request the data for reanalysis or other appropriate verification
-- **C)** Take reasonable steps to correct them in a correction, retraction, erratum, or other appropriate publication means
-- **D)** Take reasonable steps to document them in the research record, data archive, or other appropriate retained study file
+- **A)** Allowed for missing values if disclosed in the report
+- **B)** Barred only for data submitted for publication
+- **C)** Barred unless corrected before the results are published
+- **D)** Barred outright; psychologists do not fabricate data
 
-### Q6. How long must adult psychological records be maintained?
+### Q6. What must the postdoctoral SWE weekly log contain?
 
-- **A)** Ten years after the last date of service
-- **B)** Five years after the last date of service
-- **C)** Three years after the last date of service
-- **D)** Seven years after the last date of service
+- **A)** Activities, total hours, client/patient involvement hours, and individual supervision hours
+- **B)** Client initials, dates, client/patient involvement and individual supervision hours
+- **C)** Activities, total hours, group supervision hours, and the supervisor's weekly rating
+- **D)** Client initials, session dates, group supervision hours, and supervisor's weekly rating
 
 ### Q7. In employment (non-training) settings under Rule 510-5-.06, how much supervision must the psychologist provide per 20 hours of a supervisee's face-to-face clinical contact?
 
@@ -83,12 +83,12 @@
 - **C)** Minimum one hour
 - **D)** Minimum four hours
 
-### Q8. What must assessment instruments have for the population tested?
+### Q8. What do psychologists tell persons with questionable capacity to consent, or for whom testing is legally mandated, and in language understandable to whom?
 
-- **A)** Board approval for that population; if not, obtain written consent instead
-- **B)** Published norms and a current test manual; if not, describe limitations
-- **C)** Established validity and reliability; if not, describe limitations
-- **D)** Established validity and reliability; if not, they may not be used at all
+- **A)** The nature and purpose of the assessment; the person being assessed
+- **B)** The nature and purpose of the assessment; the person's guardian
+- **C)** The fees and third parties involved; the person's guardian
+- **D)** The fees and third parties involved; the person being assessed
 
 ### Q9. Under APA Ethics Code Standard 7.04 (adopted by Rule 510-4-.02), besides sexual history, about which personal information may psychologists not require students or supervisees to disclose in course- or program-related activities, unless an exception applies?
 
@@ -97,40 +97,40 @@
 - **C)** Medical history and physical disability, use of alcohol and other drugs, and current prescriptions and medications
 - **D)** Family income and personal finances, immigration status, and criminal history of the student and of family members
 
-### Q10. Under APA Ethics Code Standard 3.05(b) (adopted by Rule 510-4-.02), what does a psychologist do on finding that, due to unforeseen factors, a potentially harmful multiple relationship has arisen?
+### Q10. Under APA Standard 3.05(b), a psychologist finds that unforeseen factors have produced a potentially harmful multiple relationship. The psychologist takes reasonable steps to do what?
 
-- **A)** Takes reasonable steps to consult the Board about it with due regard for the confidentiality of the affected person and compliance with its direction
-- **B)** Takes reasonable steps to end the professional relationship with due regard for continuity of care and an appropriate referral of the affected person
-- **C)** Takes reasonable steps to obtain the informed consent of the affected person to both relationships and documents that consent in the record
-- **D)** Takes reasonable steps to resolve it with due regard for the best interests of the affected person and maximal compliance with the Ethics Code
+- **A)** Resolve it with due regard for the affected person's best interests and the Ethics Code
+- **B)** End the professional relationship and refer the affected person elsewhere
+- **C)** Report it to the Board and follow the Board's direction
+- **D)** Obtain the affected person's informed consent to both relationships and document it
 
-### Q11. Under APA Ethics Code Standard 4.03 (Rule 510-4-.02), what is required before recording the voices or images of clients receiving psychological services?
+### Q11. Under APA Standard 4.03 (Rule 510-4-.02), from whom must psychologists obtain permission before recording the voices or images of individuals they serve?
 
-- **A)** Obtaining permission from all clients or their legal representatives prior to recording
-- **B)** Obtaining approval from a supervisor or an institutional review board prior to recording
-- **C)** Providing notice to all clients or their legal representatives prior to recording
-- **D)** Obtaining permission from the primary client or the referring professional prior to recording
+- **A)** All such persons or their legal representatives
+- **B)** A majority of the persons to be recorded
+- **C)** The primary client or the referring professional
+- **D)** A supervisor or an institutional review board
 
-### Q12. What must psychologists tell clients when obtaining informed consent to therapy?
+### Q12. When obtaining informed consent to therapy, what must psychologists inform clients about, and what must they also provide?
 
-- **A)** The diagnosis, the expected outcome of therapy, fees, and the psychologist's theoretical orientation, with sufficient opportunity to ask questions and receive answers
-- **B)** The nature and anticipated course of therapy, fees, involvement of third parties, and limits of confidentiality, with a signed acknowledgment of these matters obtained before the first session
-- **C)** The nature and anticipated course of therapy, fees, involvement of third parties, and limits of confidentiality, with sufficient opportunity to ask questions and receive answers
-- **D)** The diagnosis, the expected outcome of therapy, fees, and the psychologist's theoretical orientation, with a signed acknowledgment of these matters obtained before the first session
+- **A)** Diagnosis, expected outcome, fees, theoretical orientation; opportunity to ask questions and receive answers
+- **B)** Nature and course of therapy, fees, third parties, confidentiality limits; a signed acknowledgment before the first session
+- **C)** Nature and course of therapy, fees, third parties, confidentiality limits; opportunity to ask questions and receive answers
+- **D)** Diagnosis, expected outcome, fees, theoretical orientation; a signed acknowledgment before the first session
 
-### Q13. Under Board Rule 510-5-.07, what professional standard applies to psychological services delivered via telecommunications technology in Georgia?
+### Q13. How does a psychologist report the number of CE credits completed each biennium?
 
-- **A)** Telepsychology must adhere to the same legal standards as in-person practice, with reduced record-keeping standards for remote sessions
-- **B)** Telepsychology must adhere to standards adopted by PSYPACT, which replace Georgia's legal and ethical standards for remote practice
-- **C)** Telepsychology must adhere to the exact same legal, ethical, and clinical standards as in-person psychological practice
-- **D)** Telepsychology must adhere to a separate standard of care, adjusted for the limits of the technology used
+- **A)** On the renewal application, without an oath
+- **B)** On a separate CE report form, under oath
+- **C)** By sending certificates with the renewal application
+- **D)** On the renewal application, under oath
 
-### Q14. Under APA Ethics Code Standard 9.03(b) (adopted by Rule 510-4-.02), what do psychologists tell persons with questionable capacity to consent, or persons for whom testing is mandated by law or governmental regulations?
+### Q14. Under the telepsychology rule, which test norms do psychologists use for tests administered via telepsychology?
 
-- **A)** The fees for and third parties involved in the proposed assessment services, using language that is reasonably understandable to the person's guardian
-- **B)** The nature and purpose of the proposed assessment services, using language that is reasonably understandable to the person's guardian
-- **C)** The nature and purpose of the proposed assessment services, using language that is reasonably understandable to the person being assessed
-- **D)** The fees for and third parties involved in the proposed assessment services, using language that is reasonably understandable to the person being assessed
+- **A)** In-person norms, adjusted by the psychologist for the technology
+- **B)** Norms from telecommunication administration, if such are available
+- **C)** Whichever norms the examinee's referral source requests
+- **D)** In-person norms, where both sets of norms are available
 
 ### Q15. Under APA Ethics Code Standard 4.07 (Rule 510-4-.02), when may psychologists disclose confidential, personally identifiable client information in writings, lectures, or other public media?
 
@@ -153,61 +153,61 @@
 - **C)** Those in their department, agency, or training center, or with whom they have or are likely to have a research collaboration
 - **D)** Those in their department, agency, or training center, or over whom they have or are likely to have evaluative authority
 
-### Q18. Under O.C.G.A. § 43-1-19(a)(3), which statement about a conviction of a felony or of a crime involving moral turpitude as a ground for board action is accurate?
+### Q18. Under O.C.G.A. § 43-1-19(a)(3), a felony conviction is a ground for board action. Which courts' convictions count, and does a guilty plea or verdict count while an appeal is pending?
 
-- **A)** It may be in the courts of this state or any other state, territory, or country or of the United States, but 'conviction' excludes a finding or verdict of guilty or a plea of guilty while an appeal is pending
-- **B)** It may be in the courts of this state or any other state, territory, or country or of the United States, and 'conviction' includes a finding or verdict of guilty or a plea of guilty, regardless of whether an appeal has been sought
-- **C)** It must be in the courts of this state or in the courts of the United States, but 'conviction' excludes a finding or verdict of guilty or a plea of guilty for as long as an appeal of the conviction is pending
-- **D)** It must be in the courts of this state or in the courts of the United States, and 'conviction' includes a finding or verdict of guilty or a plea of guilty, regardless of whether an appeal has been sought
+- **A)** Courts of any state, territory, or country, or federal courts; it counts despite an appeal
+- **B)** Courts of any state, territory, or country, or federal courts; not while an appeal is pending
+- **C)** Georgia or federal courts only; not while an appeal is pending
+- **D)** Georgia or federal courts only; it counts despite an appeal
 
-### Q19. Under O.C.G.A. § 19-9-3(a)(7), a judge is authorized to order a psychological custody evaluation of the family. What protection does that paragraph give a court appointed custody evaluator, in addition to the privilege afforded a witness?
+### Q19. May psychologists base assessment or intervention decisions or recommendations on outdated test results or obsolete tests?
 
-- **A)** Not subject to civil liability for an act or failure to act in performing his or her duties, unless it was in bad faith
-- **B)** Not subject to civil liability for an act or failure to act in performing his or her duties, unless it was negligent
-- **C)** Not subject to civil or criminal liability for an act or failure to act in performing his or her duties, unless it was in bad faith
-- **D)** Not subject to civil or criminal liability for an act or failure to act in performing his or her duties, unless it was negligent
+- **A)** Yes, if the limitations are described in the report
+- **B)** Yes, if no more recent results can be obtained
+- **C)** No, not when results predate the current episode of care or a later edition exists
+- **D)** No, not when outdated, or obsolete and not useful, for the current purpose
 
-### Q20. Under APA Ethics Code Standard 1.06 and Board Rule 510-5-.10, is failure to cooperate with an ethics or Board investigation itself a violation?
+### Q20. What must a psychologist do when impaired and in a professional relationship?
 
-- **A)** Yes; failure to cooperate with a lawful Board investigation constitutes an independent disciplinary violation
-- **B)** Yes; failure to cooperate is a violation where the underlying complaint against the psychologist is later sustained
-- **C)** No; failure to cooperate with a Board investigation is weighed as an aggravating factor, not a separate violation
-- **D)** No; failure to cooperate violates the APA Ethics Code but is not a ground for Board discipline
+- **A)** Terminate appropriately, notify the Board in writing, and transfer the records
+- **B)** Terminate appropriately, notify client in writing, and assist with referral
+- **C)** Suspend appropriately, notify client in writing, and resume when fit
+- **D)** Continue under appropriate supervision, notify the Board in writing, and seek treatment
 
-### Q21. Under Board Rule 510-9-.03, what documentation must an out-of-state doctoral-level psychologist submit before practicing temporarily in Georgia?
+### Q21. An out-of-state psychologist using the permission for limited practice must notify the Board of the dates, address and nature of the practice how far ahead, and submit what?
 
-- **A)** Notice to the Board at least 5 days before, with dates, address, and nature of intended practice, plus a verification form from the jurisdiction of licensure indicating no history of disciplinary action
-- **B)** Notice to the Board at least 5 days before, with the dates, address, and nature of the intended practice, plus an application for a temporary license and the fee that is listed for it in the Board's Fee Schedule
-- **C)** Notice to the Board at least 30 days before, with the dates, address, and nature of the intended practice, plus a verification form from the jurisdiction of licensure indicating no history of disciplinary action
-- **D)** Notice to the Board at least 30 days before, with the dates, address, and nature of the intended practice, plus a letter of sponsorship from a psychologist who holds a current license issued in the State of Georgia
+- **A)** At least 5 days; a verification form indicating no disciplinary history
+- **B)** At least 5 days; a temporary license application and fee
+- **C)** At least 30 days; a verification form indicating no disciplinary history
+- **D)** At least 30 days; a temporary license application and fee
 
-### Q22. Under Board Rule 510-5-.01(2), when do the Code of Ethics and Supplemental Code of Conduct govern a psychologist, and what does a violation of them constitute?
+### Q22. Under Rule 510-5-.01, when do the Georgia codes govern a psychologist, and for what may a violation be sufficient grounds?
 
-- **A)** Whenever they provide psychological services in any context; a violation constitutes unprofessional conduct and may constitute sufficient grounds for disciplinary action, but not for the denial of licensure
-- **B)** Whenever they provide psychological services in any context; a violation constitutes unprofessional conduct and may constitute sufficient grounds for disciplinary action, or for denial of licensure
-- **C)** Whenever they provide psychological services in exchange for a fee; a violation constitutes unprofessional conduct and may constitute sufficient grounds for disciplinary action, but not for the denial of licensure
-- **D)** Whenever they provide psychological services in exchange for a fee; a violation constitutes unprofessional conduct and may constitute sufficient grounds for disciplinary action, or for the denial of licensure
+- **A)** Whenever providing services in any context; disciplinary action or denial of licensure
+- **B)** Whenever providing services for a fee; disciplinary action or denial of licensure
+- **C)** Whenever providing services in any context; disciplinary action only
+- **D)** Whenever providing services for a fee; disciplinary action only
 
-### Q23. Under Board Rule 510-5-.07(5)(a)3, what must a psychologist providing telepsychology do regarding emergency resources?
+### Q23. Under the telepsychology rule, for what do psychologists carefully assess the remote environment in which services will be provided?
 
-- **A)** Identify and learn how to access emergency resources in the client/patient's local area
-- **B)** Identify and give the client/patient a list of emergency resources in the local area
-- **C)** Identify and learn how to access emergency resources in the client/patient's state of legal residence
-- **D)** Identify and give the client/patient a written list of emergency resources in his or her state of legal residence
+- **A)** Its impact on efficacy, privacy, or safety
+- **B)** Its distance from the psychologist's own office
+- **C)** Its impact on billing, coding, or reimbursement
+- **D)** Its bandwidth, hardware, and software versions
 
-### Q24. Under APA Ethics Code Standard 9.06 (adopted by Rule 510-4-.02), besides taking into account the factors that might affect their judgments or reduce the accuracy of their interpretations, what do psychologists indicate when interpreting assessment results?
+### Q24. Under APA Ethics Code Standard 9.07 (Rule 510-4-.02), may psychologists promote the use of psychological assessment techniques by unqualified persons?
 
-- **A)** Any significant limitations of their interpretations
-- **B)** Any alternative interpretations that they had considered
-- **C)** The date on which they completed their interpretations
-- **D)** The statistical confidence level of their interpretations
+- **A)** Yes; provided it is conducted for research purposes with institutional review board approval
+- **B)** No; unless conducted for research purposes with appropriate institutional review board approval
+- **C)** Yes; provided it is conducted for screening purposes under appropriate supervision
+- **D)** No; unless conducted for training purposes under appropriate professional supervision
 
-### Q25. Under Rule 510-9-.04, who is eligible to obtain a license for volunteer service?
+### Q25. A license for volunteer service permits only uncompensated practice for which agencies and patients?
 
-- **A)** Retired or inactive licensees who maintained full licensure in good standing and are not currently practicing
-- **B)** Retired or inactive licensees who maintained full licensure in good standing and are practicing part time
-- **C)** Provisional or temporary licensees completing supervised work experience and not otherwise practicing
-- **D)** Active licensees who maintain full licensure in good standing and are practicing in an underserved area
+- **A)** Public or nonprofit agencies serving indigent patients in underserved or critical-need areas
+- **B)** Public or nonprofit agencies serving uninsured patients throughout the state
+- **C)** State hospitals and clinics serving uninsured patients throughout the state
+- **D)** State hospitals and clinics serving indigent patients in underserved or critical-need areas
 
 ### Q26. Under Board Rule 510-9-.01, what is the maximum duration for which a temporary license remains in effect?
 
@@ -216,26 +216,26 @@
 - **C)** A maximum of 12 months
 - **D)** A maximum of 3 months
 
-### Q27. Under O.C.G.A. § 43-39-20, what protection does a licensed psychologist have who, in good faith and without fraud or malice, testifies in a proceeding relating to a licensee's fitness to practice psychology or makes a report to the board in the nature of peer review?
+### Q27. Under O.C.G.A. § 43-1-19(i), when is a person immune from civil and criminal liability for reporting the acts or omissions of a licensee that violate the licensing law?
 
-- **A)** Indemnification by the board against civil and criminal liability for such actions
-- **B)** Immunity from civil liability, but not criminal liability, for such actions
-- **C)** Immunity from both civil liability and criminal liability for such actions
-- **D)** Immunity from board discipline and from civil liability for such actions
+- **A)** When the report is made under oath and in writing to the licensing board
+- **B)** When the report is made with probable cause, without negligence
+- **C)** When the report is made in good faith, without fraud or malice
+- **D)** When the report is substantially true and made without recklessness
 
-### Q28. What happens if an impaired licensee refuses evaluation/rehabilitation?
+### Q28. Under Rule 510-5-.05(2)(a), in what form is a possibly impaired licensee reported to the Board, and must the reporter have proof of the impairment?
 
-- **A)** May constitute basis for disciplinary sanctions
-- **B)** Tolls the investigation until the licensee complies
-- **C)** Shall result in suspension of the license
-- **D)** May be referred to superior court for an order to comply
+- **A)** Oral or written report; proof of the impairment must be supplied
+- **B)** Written statement; proof of the impairment must be supplied
+- **C)** Oral or written report; no proof, but the facts behind the belief must be stated
+- **D)** Written statement; no proof, but the facts behind the belief must be stated
 
-### Q29. Under O.C.G.A. § 43-39-7(7), under what statutory conditions may psychology students, trainees, or assistants engage in psychology activities without a license?
+### Q29. Students, trainees, or assistants may engage in the practice of psychology without a license if they are under the direct supervision and responsibility of whom, and on what further condition?
 
-- **A)** When acting under the direct supervision and responsibility of an accredited doctoral program, without holding themselves out as psychologists
-- **B)** When acting under the direct supervision and responsibility of a licensed psychologist, without exceeding 30 days of practice per year
-- **C)** When acting under the direct supervision and responsibility of an accredited doctoral program, without exceeding 30 days of practice per year
-- **D)** When acting under the direct supervision and responsibility of a licensed psychologist, without holding themselves out as psychologists
+- **A)** A licensed psychologist; they do not represent themselves as psychologists
+- **B)** A licensed psychologist; they practice no more than 30 days per year
+- **C)** An accredited doctoral program; they do not represent themselves as psychologists
+- **D)** An accredited doctoral program; they practice no more than 30 days per year
 
 ### Q30. Under OCGA 30-5-4, what type of suspected conduct triggers mandatory reporting for disabled adults or elder persons?
 
@@ -251,68 +251,68 @@
 - **C)** When research consists of naturalistic observations in public places without personal identification/harm, or recordings destroyed once coded
 - **D)** When research consists of normal educational practices in educational settings without personal identification/harm, or deception with debriefing consent
 
-### Q32. Under O.C.G.A. § 30-5-4(d), which statement about a clergy member's duty to report abuse, neglect, or exploitation of a disabled adult or elder person is accurate?
+### Q32. Under APA Standard 4.02(a), besides the limits of confidentiality, what do psychologists discuss, and which persons are expressly included to the extent feasible?
 
-- **A)** A clergy member who receives the information from any other source may comply with the reporting requirements in his or her discretion, where he or she has also heard of it in the confession of the perpetrator
-- **B)** A clergy member who has received a report of it from the confession of the perpetrator shall not be required to report it, where he or she later receives the same information from any other source
-- **C)** A clergy member who receives the information solely within the context of confession shall comply with the reporting requirements, where the elder person remains at risk of further abuse or neglect
-- **D)** A clergy member who receives the information from any other source shall comply with the reporting requirements, even though he or she may also have received a report of it from the confession of the perpetrator
+- **A)** Foreseeable uses of the information; persons legally incapable of giving informed consent
+- **B)** How long the information is retained; persons court-ordered to receive services
+- **C)** Foreseeable uses of the information; persons court-ordered to receive services
+- **D)** How long the information is retained; persons legally incapable of giving informed consent
 
-### Q33. Under Rule 510-5-.09, what must a psychologist do when uncertain whether a situation or course of action violates the ethics codes?
+### Q33. In emerging areas where generally recognized standards for preparatory training do not yet exist, what must psychologists do?
 
-- **A)** Document the reasoning in the record, obtain the client's informed consent, or decline the proposed action
-- **B)** Consult knowledgeable colleagues, state or national ethics committees, or appropriate authorities
-- **C)** Consult the Board's staff, the professional liability carrier, or an attorney of the psychologist's choosing
-- **D)** Notify the Board in writing, request an advisory opinion, or suspend the course of action in the meantime
+- **A)** Take reasonable steps to ensure competence and to protect others from harm
+- **B)** Follow the training standards of the most closely related established area
+- **C)** Refrain from practising in the area until standards are recognized
+- **D)** Obtain the Board's approval before offering services in the area
 
-### Q34. Under APA Ethics Code Standard 5.01 (Rule 510-4-.02), what academic degrees may psychologists claim as credentials for their health services?
+### Q34. APA Standard 5.01(b) bars false or deceptive statements about a psychologist's training, degrees, credentials, affiliations, services, and fees. Which other matter does it expressly list?
 
-- **A)** Only doctoral degrees in psychology, whether or not earned from an institution holding regional accreditation
-- **B)** Only degrees earned from regionally accredited institutions that are also listed on the psychologist's current license
-- **C)** Only degrees earned from programs accredited by the APA or that the Board has approved in writing as credentials
-- **D)** Only degrees earned from regionally accredited institutions or that served as the basis for psychology licensure
+- **A)** Their disciplinary history before a licensing board
+- **B)** Their professional liability insurance coverage
+- **C)** The credentials of their supervisors and consultants
+- **D)** The scientific or clinical basis for, or degree of success of, their services
 
-### Q35. Who is the client when a corporation is the contracting party?
+### Q35. Under Rule 510-5-.02, when is an organization, rather than the individuals served, the psychologist's client?
 
-- **A)** The organization, when it is the organization that pays the fees for the psychological services rather than the individuals served, unless the contract specifies otherwise
-- **B)** The individual served, when the contract is to provide services of benefit primarily to the organization rather than to individuals, unless the individual consents otherwise
-- **C)** The organization and the individual served jointly, when the organization pays the fees for the services rather than the individuals served, unless the individual consents otherwise
-- **D)** The organization, when the contract is to provide services of benefit primarily to the organization rather than to individuals, unless the contract specifies otherwise
+- **A)** When the contract is for services primarily benefiting the organization, unless the contract specifies otherwise
+- **B)** When the organization referred the individuals served, unless those individuals object
+- **C)** When each individual served has consented in writing to that arrangement
+- **D)** When the organization pays the fees for the services, unless the contract specifies otherwise
 
-### Q36. Under APA Ethics Code Standard 7.01, Design of Education and Training Programs (adopted by Rule 510-4-.02), what must psychologists responsible for such programs take reasonable steps to ensure?
+### Q36. Under Board Rule 510-5-.07(5)(c), what must a psychologist providing telepsychology services document regarding informed consent?
 
-- **A)** That the programs are designed to prepare students for the national licensing examination, and to meet the requirements for licensure, certification, or other goals for which claims are made by the program
-- **B)** That the programs are designed to prepare students for the national licensing examination, and to meet the requirements for licensure or certification in each state in which the program's graduates may reasonably be expected to practice
-- **C)** That the programs are designed to provide the appropriate knowledge and proper experiences, and to meet the requirements for licensure, certification, or other goals for which claims are made by the program
-- **D)** That the programs are designed to provide the appropriate knowledge and proper experiences, and to meet the requirements for licensure or certification in each state in which the program's graduates may reasonably be expected to practice
+- **A)** Informed consent from clients/patients, oral or written, that specifically addresses the unique concerns relevant to the services
+- **B)** Written informed consent from clients/patients in the same general form used for in-person services
+- **C)** Written informed consent from clients/patients that specifically addresses the unique concerns relevant to the services
+- **D)** Oral informed consent from clients/patients, noted in the record, in the same general form used for in-person services
 
-### Q37. Under OCGA 43-39-10, does licensure by reciprocity require that the other state's standards not be lower than Georgia's?
+### Q37. How many years of licensure qualifies an applicant as a Senior Psychologist for endorsement?
 
-- **A)** Yes; the out-of-state board's standards must not be lower than Georgia's, and no additional exams may be required
-- **B)** No; the out-of-state board's standards may be lower than Georgia's if the applicant passes additional exams
-- **C)** Yes; the out-of-state board's standards must not be lower than Georgia's, and additional exams may be required
-- **D)** No; the out-of-state board's standards are not considered, but the applicant must pass the Georgia examinations
+- **A)** 10 years
+- **B)** 5 years
+- **C)** 20 years
+- **D)** 15 years
 
-### Q38. Under APA Ethics Code Standard 3.04, Avoiding Harm (adopted by Rule 510-4-.02), what must psychologists do?
+### Q38. Under APA Standard 3.04 (Avoiding Harm), what do psychologists take reasonable steps to do for those they work with, and what do they do where harm is foreseeable and unavoidable?
 
-- **A)** Take reasonable steps to disclose risks of harm to those with whom they work, and to minimize harm where it is foreseeable and unavoidable
-- **B)** Take reasonable steps to avoid harming those with whom they work, and to minimize harm where it is foreseeable and unavoidable
-- **C)** Take reasonable steps to disclose risks of harm to those with whom they work, and to refer where harm is foreseeable and unavoidable
-- **D)** Take reasonable steps to avoid harming those with whom they work, and to refer where harm is foreseeable and unavoidable
+- **A)** Disclose the risks of harm; refer the person elsewhere
+- **B)** Avoid harming them; refer the person elsewhere
+- **C)** Avoid harming them; minimize the harm
+- **D)** Disclose the risks of harm; minimize the harm
 
-### Q39. Under Georgia evidence law (O.C.G.A. § 24-5-501(a)), which family communication is excluded from evidence on grounds of public policy?
+### Q39. Under O.C.G.A. § 24-5-501(a)(8), are communications among mental health professionals about a shared patient's privileged communications themselves excluded from evidence?
 
-- **A)** Communications between siblings (sibling privilege)
-- **B)** Communications between guardian and ward (guardian privilege)
-- **C)** Communications between parent and minor child (parental privilege)
-- **D)** Communications between husband and wife (spousal privilege)
+- **A)** Yes; but only while they are currently rendering psychotherapy to that patient
+- **B)** No; they are admissible if the court finds them relevant to the patient's condition
+- **C)** Yes; if they are rendering or have rendered psychotherapy to that patient
+- **D)** No; the privilege ends once the communications are shared with another professional
 
-### Q40. Which organizations and institutions does Board Rule 510-8-.02(7)(c) name among those that may be approved sponsors of Area III continuing education?
+### Q40. On what must the finding stated in an emergency certificate under O.C.G.A. § 37-3-41 be based?
 
-- **A)** State Psychological Associations, the APA and its approved sponsors, the Association for Psychological Science, the Association of State and Provincial Psychology Boards, and accredited internships or fellowships offering training in psychology or related fields
-- **B)** State Psychological Associations, the APA and its approved sponsors, the Association for Psychological Science, the National Association of School Psychologists, and regionally accredited institutions offering graduate training in psychology or related fields
-- **C)** State Psychological Associations, the APA and its approved sponsors, the Association for Psychological Science, the National Association of School Psychologists, and accredited internships or fellowships offering training in psychology or related fields
-- **D)** State Psychological Associations, the APA and its approved sponsors, the Association for Psychological Science, the Association of State and Provincial Psychology Boards, and regionally accredited institutions offering graduate training in psychology or related fields
+- **A)** Observations set forth in the certificate, from a personal examination
+- **B)** The affidavits of two persons who saw the person
+- **C)** The person's treatment records and psychiatric history
+- **D)** The written report of the peace officer
 
 ### Q41. Under APA Ethics Code Standard 3.11(a) (adopted by Rule 510-4-.02), when and to whom do psychologists delivering services to or through organizations provide information about the results and conclusions of those services?
 
@@ -321,12 +321,12 @@
 - **C)** When reasonably requested, to intended recipients
 - **D)** As soon as feasible, to the intended recipients
 
-### Q42. Under O.C.G.A. § 43-39-22, Art. V(B)(3) and (B)(6), what license and credential must a psychologist possess to exercise the Temporary Authorization to Practice?
+### Q42. Under PSYPACT, what may a Receiving State do about a psychologist's telepsychology authority in that state, and whom must it then promptly notify?
 
-- **A)** A current, full, and unrestricted license to practice psychology in a Home State which is a Compact State; a current, active E.Passport
-- **B)** A current license to practice psychology, full or provisional, in a Home State which is a Compact State; a current, active IPC
-- **C)** A current license to practice psychology, full or provisional, in a Home State which is a Compact State; a current, active E.Passport
-- **D)** A current, full, and unrestricted license to practice psychology in a Home State which is a Compact State; a current, active IPC
+- **A)** Suspend the Home State license; the Home State and the Commission
+- **B)** Suspend the Home State license; the Commission only
+- **C)** Limit or revoke it; the Home State only
+- **D)** Limit or revoke it; the Home State and the Commission
 
 ### Q43. Under APA Ethics Code Standard 6.04 (Rule 510-4-.02), when must fee arrangements and financial limitations of services be discussed with clients?
 
@@ -335,19 +335,19 @@
 - **C)** As soon as is reasonable once limitations arise in the professional relationship
 - **D)** As early as is feasible once the client's initial assessment has been completed
 
-### Q44. Under Board Rule 510-1-.03, which administrative official administers the Georgia State Board of Examiners of Psychologists?
+### Q44. Under O.C.G.A. § 43-1-19(c), how may the Board obtain medical and mental health records relating to a licensee's or applicant's condition?
 
-- **A)** The President of the Board acting through the Executive Director appointed under the Office of the Governor
-- **B)** The Commissioner of the Department of Behavioral Health and Developmental Disabilities or the Commissioner's designee
-- **C)** The Executive Director of the Professional Licensing Boards Division under the Department of Community Health
-- **D)** The Division Director of the Professional Licensing Boards Division under the Office of the Secretary of State
+- **A)** Through a written release signed by the licensee or applicant, but such records are inadmissible in Board hearings
+- **B)** Through an order of the superior court issued upon a showing of probable cause, and such records are admissible in Board hearings
+- **C)** Through a subpoena issued by the Division Director upon reasonable grounds, and such records are admissible in Board hearings
+- **D)** Through a subpoena issued by the Division Director upon reasonable grounds, but such records are inadmissible in Board hearings
 
-### Q45. Under O.C.G.A. § 43-39-1(7), does the statutory definition of the practice of psychology permit psychologists to prescribe medications or practice medicine?
+### Q45. Under Board Rule 510-5-.09, how is a psychologist's lack of awareness or misunderstanding of a standard treated when the psychologist is charged with unprofessional conduct?
 
-- **A)** Yes; the statute permits the prescription of drugs under a collaborative agreement and so overlaps the practice of medicine
-- **B)** Yes; the statute permits the administration of drugs on a physician's order and so overlaps the practice of medicine
-- **C)** No; nothing in the statute permits the administration or prescription of drugs or infringes upon the practice of medicine
-- **D)** No; nothing in the statute permits the prescription of drugs, while their administration is permitted in neuropsychology
+- **A)** It is a defense to a first charge only
+- **B)** It bars discipline but not a letter of concern
+- **C)** It is a defense if the psychologist consulted beforehand
+- **D)** It is not itself a defense
 
 ### Q46. What is 'sexual contact' under OCGA 16-6-5.1?
 
@@ -356,33 +356,33 @@
 - **C)** Contact or communication of a sexual nature, whatever its purpose may be
 - **D)** Contact involving intimate parts of either person for sexual gratification
 
-### Q47. Under APA Ethics Code Standards 9.04 and 9.11 (Rule 510-4-.02), what is the key ethical distinction between 'test data' and 'test materials'?
+### Q47. When may a psychologist refrain from releasing test data despite a client release?
 
-- **A)** Test data includes scaled scores and interpretive reports, whereas test materials refers to raw scores, client responses, and test questions (which must be secured)
-- **B)** Test data includes raw/scaled scores and test questions, whereas test materials refers to manuals, instruments, and client responses (which must be secured)
-- **C)** Test data includes raw/scaled scores and client responses, whereas test materials refers to manuals, instruments, and test questions (which must be secured)
-- **D)** Test data includes raw/scaled scores and client responses, whereas test materials refers to psychologists' notes, recordings, and test questions (which must be secured)
+- **A)** Whenever the psychologist judges that release would not serve the client's best interest
+- **B)** To protect against substantial harm, or misuse or misrepresentation of the data or test
+- **C)** Never; a valid client release must always be honoured in full and promptly
+- **D)** Only when a court order or statute expressly forbids release of the data
 
-### Q48. Under APA Ethics Code Standard 3.09 (Rule 510-4-.02), what is a psychologist's ethical responsibility when cooperation with other professionals is indicated?
+### Q48. Under APA Standard 3.09, when indicated and professionally appropriate, psychologists cooperate with other professionals in order to do what?
 
-- **A)** Cooperate with other professionals in order to serve their clients/patients effectively and appropriately
-- **B)** Cooperate with other professionals in order to reach a single treatment plan directed by one provider
-- **C)** Cooperate with other professionals in order to satisfy referral sources and third-party payers
-- **D)** Cooperate with other professionals in order to share their clients'/patients' records fully and promptly
+- **A)** Reach a single treatment plan directed by one provider
+- **B)** Share their clients'/patients' records fully and promptly
+- **C)** Satisfy referral sources and third-party payers
+- **D)** Serve their clients/patients effectively and appropriately
 
-### Q49. Which statement about APA Ethics Code Standard 10.05 (adopted by Board Rule 510-4-.02), on sexual intimacies with current therapy clients/patients, is accurate?
+### Q49. Under APA Ethics Code Standard 10.07 (Rule 510-4-.02), may psychologists accept as therapy clients persons with whom they have engaged in sexual intimacies?
 
-- **A)** It states the prohibition without any exception or condition; the two-year interval belongs to the standard on former therapy clients/patients
-- **B)** It states the prohibition without any exception or condition; the two-year interval belongs to the standard on relatives of current clients/patients
-- **C)** It sets a burden of showing no exploitation; the two-year interval belongs to the standard on former therapy clients/patients
-- **D)** It sets a burden of showing no exploitation; the two-year interval belongs to the standard on relatives of current clients/patients
+- **A)** Yes; psychologists may accept them if the prior relationship is disclosed and documented at intake
+- **B)** Yes; psychologists may accept such persons as therapy clients two years after the intimacies have ended
+- **C)** No; psychologists do not accept as therapy clients persons with whom they have engaged in sexual intimacies
+- **D)** No; psychologists do not accept them for individual therapy, but may for group or couples therapy
 
-### Q50. Under Board Rule 510-10-.03(1), what is neuropsychological testing used for, and under which definition is sensory-motor functioning listed?
+### Q50. When is a psychologist excused from ensuring that assessment results are explained to the person assessed?
 
-- **A)** To assess brain functioning and to screen for brain pathology pending a diagnosis by a physician; sensory-motor functioning is listed under mental abilities
-- **B)** To assess brain functioning and to diagnose brain pathology, organic brain disorders, and brain damage; sensory-motor functioning is listed under mental abilities
-- **C)** To assess brain functioning and to screen for brain pathology pending a diagnosis by a physician; sensory-motor functioning is listed under neuropsychological functioning
-- **D)** To assess brain functioning and to diagnose brain pathology, organic brain disorders, and brain damage; sensory-motor functioning is listed under neuropsychological functioning
+- **A)** When the nature of the relationship precludes it and this was clearly explained in advance
+- **B)** When an outside service did the scoring and interpretation
+- **C)** When the referral source asks that the results be withheld
+- **D)** When the psychologist judges that the results would distress the person
 
 ---
 
@@ -450,76 +450,76 @@ Record your responses below. Mark only one letter per item. After completing the
 
 | Q# | Domain | Correct Option | Legal Citation |
 |:--:|:-------|:--------------:|:---------------|
-| 1 | Recordkeeping and Fees | **D** | Rule 510-2-.05(4)(b) |
-| 2 | Licensure and Regulations | **B** | O.C.G.A. § 43-1-19(d) |
-| 3 | Professional Relationships | **B** | O.C.G.A. § 16-6-3(a) |
+| 1 | Recordkeeping and Fees | **B** | APA 6.03 / Rule 510-4-.02 |
+| 2 | Licensure and Regulations | **A** | O.C.G.A. § 43-39-13(a) |
+| 3 | Professional Relationships | **A** | APA 7.05 |
 | 4 | Professional Relationships | **B** | APA 3.06 |
-| 5 | Professional Relationships | **C** | APA 8.10 |
-| 6 | Recordkeeping and Fees | **D** | Rule 510-5-.04 |
+| 5 | Professional Relationships | **D** | APA 8.10 |
+| 6 | Recordkeeping and Fees | **A** | Rule 510-2-.05(5)(a)5 |
 | 7 | Licensure and Regulations | **C** | Rule 510-5-.06(3)(a)5 |
-| 8 | Assessment | **C** | APA 9.02 / Rule 510-4-.02 |
+| 8 | Assessment | **A** | APA 9.03(b) / Rule 510-4-.02 |
 | 9 | Professional Relationships | **B** | APA 7.04 / Rule 510-4-.02 |
-| 10 | Professional Relationships | **D** | APA 3.05(b) / Rule 510-4-.02 |
+| 10 | Professional Relationships | **A** | APA 3.05(b) / Rule 510-4-.02 |
 | 11 | Privacy and Confidentiality | **A** | Rule 510-4-.02 Standard 4.03 |
 | 12 | Professional Relationships | **C** | APA 10.01(a) / Rule 510-4-.02 |
-| 13 | Competence | **C** | Rule 510-5-.07 |
-| 14 | Assessment | **C** | APA 9.03(b) / Rule 510-4-.02 |
+| 13 | Competence | **D** | Rule 510-8-.01(1) |
+| 14 | Assessment | **B** | Rule 510-5-.07(5)(g)5 |
 | 15 | Privacy and Confidentiality | **B** | APA 4.07 |
 | 16 | Privacy and Confidentiality | **B** | APA 4.04 |
 | 17 | Professional Relationships | **D** | APA 7.07 / Rule 510-4-.02 |
-| 18 | Licensure and Regulations | **B** | O.C.G.A. § 43-1-19(a)(3), (q)(1)(G) |
-| 19 | Assessment | **A** | O.C.G.A. § 19-9-3(a)(7) |
-| 20 | Competence | **A** | APA 1.06 / Rule 510-4-.02; Rule 510-5-.10(2) |
+| 18 | Licensure and Regulations | **A** | O.C.G.A. § 43-1-19(a)(3) |
+| 19 | Assessment | **D** | APA 9.08 / Rule 510-4-.02 |
+| 20 | Competence | **B** | Rule 510-5-.05 |
 | 21 | Licensure and Regulations | **A** | Rule 510-9-.03(1)(a) |
-| 22 | Competence | **B** | Rule 510-5-.01(2) |
-| 23 | Competence | **A** | Rule 510-5-.07(5)(a)3 |
-| 24 | Assessment | **A** | APA 9.06 / Rule 510-4-.02 |
+| 22 | Competence | **A** | Rule 510-5-.01(2) |
+| 23 | Competence | **A** | Rule 510-5-.07(5)(b)5 |
+| 24 | Assessment | **D** | APA 9.07 / Rule 510-4-.02 |
 | 25 | Licensure and Regulations | **A** | Rule 510-9-.04 |
 | 26 | Licensure and Regulations | **C** | Rule 510-9-.01 |
-| 27 | Licensure and Regulations | **C** | O.C.G.A. § 43-39-20 |
-| 28 | Competence | **A** | Rule 510-5-.05(2)(d) |
-| 29 | Licensure and Regulations | **D** | OCGA 43-39-7(7) |
+| 27 | Licensure and Regulations | **C** | O.C.G.A. § 43-1-19(i) |
+| 28 | Competence | **D** | Rule 510-5-.05(2)(a) |
+| 29 | Licensure and Regulations | **A** | OCGA 43-39-7(7) |
 | 30 | Licensure and Regulations | **D** | OCGA 30-5-4 |
 | 31 | Professional Relationships | **B** | APA 8.03 |
-| 32 | Privacy and Confidentiality | **D** | O.C.G.A. § 30-5-4(d) |
-| 33 | Competence | **B** | Rule 510-5-.09 |
-| 34 | Licensure and Regulations | **D** | APA 5.01(c) / Rule 510-4-.02 |
-| 35 | Professional Relationships | **D** | Rule 510-5-.02(1)(b) |
-| 36 | Competence | **C** | APA 7.01 / Rule 510-4-.02 |
-| 37 | Licensure and Regulations | **C** | OCGA 43-39-10 |
-| 38 | Professional Relationships | **B** | APA 3.04 / Rule 510-4-.02 |
-| 39 | Privacy and Confidentiality | **D** | O.C.G.A. § 24-5-501(a)(1) |
-| 40 | Competence | **B** | Rule 510-8-.02(7)(c) |
+| 32 | Privacy and Confidentiality | **A** | APA 4.02(a) / Rule 510-4-.02 |
+| 33 | Competence | **A** | APA 2.01(e) / Rule 510-4-.02 |
+| 34 | Licensure and Regulations | **D** | APA 5.01(b) / Rule 510-4-.02 |
+| 35 | Professional Relationships | **A** | Rule 510-5-.02(1)(b) |
+| 36 | Competence | **C** | Rule 510-5-.07(5)(c)2 |
+| 37 | Licensure and Regulations | **A** | Rule 510-3-.02(b) |
+| 38 | Professional Relationships | **C** | APA 3.04 / Rule 510-4-.02 |
+| 39 | Privacy and Confidentiality | **C** | O.C.G.A. § 24-5-501(a)(8) |
+| 40 | Competence | **A** | O.C.G.A. § 37-3-41(a) |
 | 41 | Professional Relationships | **A** | APA 3.11(a) / Rule 510-4-.02 |
-| 42 | Licensure and Regulations | **D** | O.C.G.A. § 43-39-22, Art. V(B)(3), (B)(6) |
+| 42 | Licensure and Regulations | **D** | O.C.G.A. § 43-39-22, Art. IV(D) |
 | 43 | Recordkeeping and Fees | **B** | APA 6.04 |
-| 44 | Licensure and Regulations | **D** | Rule 510-1-.03 |
-| 45 | Competence | **C** | OCGA 43-39-1(7) |
+| 44 | Licensure and Regulations | **C** | OCGA 43-1-19(c) |
+| 45 | Competence | **D** | Rule 510-5-.09(1)(a) |
 | 46 | Professional Relationships | **D** | OCGA 16-6-5.1 |
-| 47 | Assessment | **C** | Rule 510-4-.02 Standard 9.04, 9.11 |
-| 48 | Professional Relationships | **A** | APA 3.09 |
-| 49 | Professional Relationships | **A** | APA 10.05 / Rule 510-4-.02 |
-| 50 | Assessment | **D** | Rule 510-10-.03(1)(d) |
+| 47 | Assessment | **B** | APA 9.04(a) / Rule 510-4-.02 |
+| 48 | Professional Relationships | **D** | APA 3.09 |
+| 49 | Professional Relationships | **C** | APA 10.07 / Rule 510-4-.02 |
+| 50 | Assessment | **A** | APA 9.10 / Rule 510-4-.02 |
 
 ### Detailed Item-by-Item Review
 
-### Q1 (Pool Item #722)
+### Q1 (Pool Item #120)
 - **Domain:** Recordkeeping and Fees
-- **Correct Option:** D
-- **Source Citation:** Rule 510-2-.05(4)(b)
-- **Explanation:** Rule 510-2-.05(4)(b)2: the internship supervisor must require the intern to maintain a file on each client, or of his/her work progress in the case of I/O interns. (4)(b)5: all fees for services shall be paid directly to the internship agency or directly to the supervisor.
+- **Correct Option:** B
+- **Source Citation:** APA 6.03 / Rule 510-4-.02
+- **Explanation:** APA Ethics Code Standard 6.03 (Rule 510-4-.02) provides that psychologists may not withhold records under their control that are requested and needed for a client's/patient's emergency treatment solely because payment has not been received.
 
-### Q2 (Pool Item #621)
+### Q2 (Pool Item #880)
 - **Domain:** Licensure and Regulations
-- **Correct Option:** B
-- **Source Citation:** O.C.G.A. § 43-1-19(d)
-- **Explanation:** (d): the board may take any one or more of the listed actions. (d)(3): it may suspend any license for a definite period or for an indefinite period in connection with any condition which may be attached to the restoration of the license. (d)(4): it may limit or restrict any license as the board deems necessary for the protection of the public.
+- **Correct Option:** A
+- **Source Citation:** O.C.G.A. § 43-39-13(a)
+- **Explanation:** O.C.G.A. § 43-39-13(a): any license revoked by the board shall be subject to reinstatement at the discretion of the board.
 
-### Q3 (Pool Item #444)
+### Q3 (Pool Item #277)
 - **Domain:** Professional Relationships
-- **Correct Option:** B
-- **Source Citation:** O.C.G.A. § 16-6-3(a)
-- **Explanation:** O.C.G.A. § 16-6-3(a) defines statutory rape as sexual intercourse with any person under the age of 16 who is not the spouse of the actor.
+- **Correct Option:** A
+- **Source Citation:** APA 7.05
+- **Explanation:** APA Standard 7.05(a) requires that when individual or group therapy is a program or course requirement, psychologists allow students the option of selecting such therapy from practitioners unaffiliated with the program.
 
 ### Q4 (Pool Item #318)
 - **Domain:** Professional Relationships
@@ -529,15 +529,15 @@ Record your responses below. Mark only one letter per item. After completing the
 
 ### Q5 (Pool Item #283)
 - **Domain:** Professional Relationships
-- **Correct Option:** C
-- **Source Citation:** APA 8.10
-- **Explanation:** APA Standard 8.10(a) states that psychologists do not fabricate data. Standard 8.10(b) adds that if psychologists discover significant errors in their published data, they take reasonable steps to correct such errors in a correction, retraction, erratum, or other appropriate publication means.
-
-### Q6 (Pool Item #159)
-- **Domain:** Recordkeeping and Fees
 - **Correct Option:** D
-- **Source Citation:** Rule 510-5-.04
-- **Explanation:** Rule 510-5-.04(2) provides that, in the absence of superseding federal, state or local laws and regulations, psychologists maintain complete records for seven years after the last date of service delivery for adults.
+- **Source Citation:** APA 8.10
+- **Explanation:** Standard 8.10(a) states without qualification that psychologists do not fabricate data. Under 8.10(b), psychologists who discover significant errors in their published data take reasonable steps to correct them in a correction, retraction, erratum, or other appropriate publication means.
+
+### Q6 (Pool Item #24)
+- **Domain:** Recordkeeping and Fees
+- **Correct Option:** A
+- **Source Citation:** Rule 510-2-.05(5)(a)5
+- **Explanation:** Rule 510-2-.05 requires trainees to maintain a weekly log documenting activities, total hours, client/patient involvement hours, and individual supervision hours.
 
 ### Q7 (Pool Item #163)
 - **Domain:** Licensure and Regulations
@@ -545,11 +545,11 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Source Citation:** Rule 510-5-.06(3)(a)5
 - **Explanation:** Rule 510-5-.06(3)(a)5 requires the psychologist to provide a minimum of one hour of supervision for every 20 hours of face-to-face clinical contact.
 
-### Q8 (Pool Item #135)
+### Q8 (Pool Item #47)
 - **Domain:** Assessment
-- **Correct Option:** C
-- **Source Citation:** APA 9.02 / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 9.02 (Rule 510-4-.02) requires assessment instruments to have established validity and reliability for the population tested; when validity/reliability is not established, psychologists describe strengths and limitations of test results.
+- **Correct Option:** A
+- **Source Citation:** APA 9.03(b) / Rule 510-4-.02
+- **Explanation:** APA Standard 9.03(b) (Rule 510-4-.02): psychologists inform persons with questionable capacity to consent, or for whom testing is mandated by law or governmental regulations, about the nature and purpose of the proposed assessment services, using language reasonably understandable to the person being assessed.
 
 ### Q9 (Pool Item #760)
 - **Domain:** Professional Relationships
@@ -559,7 +559,7 @@ Record your responses below. Mark only one letter per item. After completing the
 
 ### Q10 (Pool Item #743)
 - **Domain:** Professional Relationships
-- **Correct Option:** D
+- **Correct Option:** A
 - **Source Citation:** APA 3.05(b) / Rule 510-4-.02
 - **Explanation:** Standard 3.05(b) provides that if a psychologist finds that, due to unforeseen factors, a potentially harmful multiple relationship has arisen, the psychologist takes reasonable steps to resolve it with due regard for the best interests of the affected person and maximal compliance with the Ethics Code.
 
@@ -573,19 +573,19 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Domain:** Professional Relationships
 - **Correct Option:** C
 - **Source Citation:** APA 10.01(a) / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 10.01(a) (adopted by Rule 510-4-.02) requires psychologists, when obtaining informed consent to therapy as required in Standard 3.10, to inform clients/patients as early as is feasible about the nature and anticipated course of therapy, fees, involvement of third parties, and limits of confidentiality, and to provide sufficient opportunity for the client/patient to ask questions and receive answers.
+- **Explanation:** APA Standard 10.01(a) (Rule 510-4-.02) requires informing clients as early as is feasible about the nature and anticipated course of therapy, fees, involvement of third parties, and limits of confidentiality, and giving sufficient opportunity to ask questions and receive answers.
 
-### Q13 (Pool Item #435)
+### Q13 (Pool Item #867)
 - **Domain:** Competence
-- **Correct Option:** C
-- **Source Citation:** Rule 510-5-.07
-- **Explanation:** Rule 510-5-.07 provides that the practice of telepsychology is subject to the same standard of care and professional, legal, and ethical responsibilities as in-person psychological practice.
+- **Correct Option:** D
+- **Source Citation:** Rule 510-8-.01(1)
+- **Explanation:** Rule 510-8-.01(1) requires each psychologist to report biennially on the renewal application, under oath, the number of CE credits completed.
 
-### Q14 (Pool Item #47)
+### Q14 (Pool Item #216)
 - **Domain:** Assessment
-- **Correct Option:** C
-- **Source Citation:** APA 9.03(b) / Rule 510-4-.02
-- **Explanation:** Standard 9.03(b) provides that psychologists inform persons with questionable capacity to consent or for whom testing is mandated by law or governmental regulations about the nature and purpose of the proposed assessment services, using language that is reasonably understandable to the person being assessed.
+- **Correct Option:** B
+- **Source Citation:** Rule 510-5-.07(5)(g)5
+- **Explanation:** Rule 510-5-.07(5)(g)5: psychologists use test norms derived from telecommunication technologies administration if such are available.
 
 ### Q15 (Pool Item #266)
 - **Domain:** Privacy and Confidentiality
@@ -607,21 +607,21 @@ Record your responses below. Mark only one letter per item. After completing the
 
 ### Q18 (Pool Item #616)
 - **Domain:** Licensure and Regulations
-- **Correct Option:** B
-- **Source Citation:** O.C.G.A. § 43-1-19(a)(3), (q)(1)(G)
-- **Explanation:** (a)(3): it is a ground that the licensee or applicant has been convicted of any felony or of any crime involving moral turpitude in the courts of this state or any other state, territory, or country or in the courts of the United States; as used in that paragraph and subsection (q), the term 'conviction' shall include a finding or verdict of guilty or a plea of guilty, regardless of whether an appeal of the conviction has been sought. (q)(1)(G): the protection in subsection (q) also lists being under supervision by a community supervision officer for a conviction of any felony or any crime involving moral turpitude, so long as such individual was not convicted of a felony violation of Chapter 5 of Title 16 nor convicted of a crime requiring registration on the state sexual offender registry.
+- **Correct Option:** A
+- **Source Citation:** O.C.G.A. § 43-1-19(a)(3)
+- **Explanation:** O.C.G.A. § 43-1-19(a)(3) reaches a conviction of any felony or crime involving moral turpitude in the courts of this state or any other state, territory, or country or of the United States. 'Conviction' includes a finding or verdict of guilty or a plea of guilty, regardless of whether an appeal has been sought.
 
-### Q19 (Pool Item #472)
+### Q19 (Pool Item #136)
 - **Domain:** Assessment
-- **Correct Option:** A
-- **Source Citation:** O.C.G.A. § 19-9-3(a)(7)
-- **Explanation:** O.C.G.A. § 19-9-3(a)(7) authorizes the judge to order a psychological custody evaluation of the family or an independent medical evaluation, and provides that neither a court appointed custody evaluator nor a court appointed guardian ad litem shall be subject to civil liability resulting from any act or failure to act in the performance of his or her duties unless such act or failure to act was in bad faith. Board Rule 510-5-.08(6) refers to this Code section.
+- **Correct Option:** D
+- **Source Citation:** APA 9.08 / Rule 510-4-.02
+- **Explanation:** APA Standard 9.08 (Rule 510-4-.02): psychologists do not base assessment or intervention decisions or recommendations on (a) data or test results that are outdated for the current purpose, or (b) tests and measures that are obsolete and not useful for the current purpose. The test is fitness for the current purpose, not age or edition alone.
 
-### Q20 (Pool Item #102)
+### Q20 (Pool Item #156)
 - **Domain:** Competence
-- **Correct Option:** A
-- **Source Citation:** APA 1.06 / Rule 510-4-.02; Rule 510-5-.10(2)
-- **Explanation:** APA Ethics Code Standard 1.06 and Rule 510-5-.10 provide that failure to cooperate with an ethics investigation or Board inquiry is itself an independent ethical and regulatory violation.
+- **Correct Option:** B
+- **Source Citation:** Rule 510-5-.05
+- **Explanation:** Rule 510-5-.05 requires an impaired psychologist who is in an active professional relationship to terminate appropriately, notify the client in writing, and assist the client in finding alternative professional services.
 
 ### Q21 (Pool Item #393)
 - **Domain:** Licensure and Regulations
@@ -631,27 +631,27 @@ Record your responses below. Mark only one letter per item. After completing the
 
 ### Q22 (Pool Item #121)
 - **Domain:** Competence
-- **Correct Option:** B
+- **Correct Option:** A
 - **Source Citation:** Rule 510-5-.01(2)
-- **Explanation:** Rule 510-5-.01(2) provides that psychologists shall be governed by the rules delineated in the Code of Ethics and Supplemental Code of Conduct whenever they provide psychological services in any context. It also provides that a violation of the Code of Ethics and Supplemental Code of Conduct constitutes unprofessional conduct and may constitute sufficient grounds for disciplinary action, or for denial of licensure.
+- **Explanation:** Rule 510-5-.01(2): psychologists are governed by the codes whenever they provide psychological services in any context. A violation is unprofessional conduct and may be sufficient grounds for disciplinary action or for denial of licensure.
 
-### Q23 (Pool Item #239)
+### Q23 (Pool Item #862)
 - **Domain:** Competence
 - **Correct Option:** A
-- **Source Citation:** Rule 510-5-.07(5)(a)3
-- **Explanation:** Rule 510-5-.07(5)(a)3 provides that psychologists identify and learn how to access relevant and appropriate emergency resources in the client/patients' local area, such as emergency response contacts.
+- **Source Citation:** Rule 510-5-.07(5)(b)5
+- **Explanation:** Rule 510-5-.07(5)(b)5: psychologists assess carefully the remote environment in which services will be provided to determine what impact there might be on efficacy, privacy, or safety of the proposed intervention.
 
-### Q24 (Pool Item #58)
+### Q24 (Pool Item #139)
 - **Domain:** Assessment
-- **Correct Option:** A
-- **Source Citation:** APA 9.06 / Rule 510-4-.02
-- **Explanation:** Standard 9.06 provides that psychologists indicate any significant limitations of their interpretations.
+- **Correct Option:** D
+- **Source Citation:** APA 9.07 / Rule 510-4-.02
+- **Explanation:** APA Ethics Code Standard 9.07 (Rule 510-4-.02) prohibits psychologists from promoting the use of psychological assessment techniques by unqualified persons, except when conducted for training purposes with appropriate supervision.
 
-### Q25 (Pool Item #256)
+### Q25 (Pool Item #257)
 - **Domain:** Licensure and Regulations
 - **Correct Option:** A
 - **Source Citation:** Rule 510-9-.04
-- **Explanation:** Rule 510-9-.04(a) provides that a license by consent order for volunteer service may be granted to persons who are retired from practice or hold an inactive license, are not currently practicing, and maintained full licensure in good standing prior to retirement or inactive status.
+- **Explanation:** Rule 510-9-.04(b) restricts volunteer practice strictly to the non-compensated employ of public or nonprofit agencies providing services to indigent patients in underserved or critical need areas, where neither psychologist nor agency receives compensation.
 
 ### Q26 (Pool Item #389)
 - **Domain:** Licensure and Regulations
@@ -659,21 +659,21 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Source Citation:** Rule 510-9-.01
 - **Explanation:** Rule 510-9-.01(c) states that the Temporary License will be in effect for a maximum of 12 months, after which the holder must have obtained full endorsement licensure.
 
-### Q27 (Pool Item #71)
+### Q27 (Pool Item #487)
 - **Domain:** Licensure and Regulations
 - **Correct Option:** C
-- **Source Citation:** O.C.G.A. § 43-39-20
-- **Explanation:** O.C.G.A. § 43-39-20 provides that any psychologist licensed under the article who testifies in good faith without fraud or malice in any proceeding relating to a licensee's or applicant's fitness to practice psychology, or who in good faith and without fraud or malice makes a report or recommendation to the board in the nature of peer review, shall be immune from civil and criminal liability for such actions.
+- **Source Citation:** O.C.G.A. § 43-1-19(i)
+- **Explanation:** O.C.G.A. § 43-1-19(i) provides that a person, firm, corporation, association, authority, or other entity shall be immune from civil and criminal liability for reporting or investigating the acts or omissions of a licensee or applicant, or for initiating or conducting proceedings, if such report is made or action is taken in good faith, without fraud or malice.
 
-### Q28 (Pool Item #158)
+### Q28 (Pool Item #167)
 - **Domain:** Competence
-- **Correct Option:** A
-- **Source Citation:** Rule 510-5-.05(2)(d)
-- **Explanation:** Rule 510-5-.05(2)(d) provides that if, at any point during the process of evaluation or rehabilitation, the licensee or applicant refuses or fails to comply with the procedure, such conduct may constitute the basis for the imposition of disciplinary sanctions.
+- **Correct Option:** D
+- **Source Citation:** Rule 510-5-.05(2)(a)
+- **Explanation:** Rule 510-5-.05(2)(a) requires a written statement to be submitted to the Board, which should include a description of the incidents that led to the belief that the licensee or applicant may be impaired. The person reporting does not need to have proof of the impairment, but must state the facts which form the basis for the belief.
 
 ### Q29 (Pool Item #418)
 - **Domain:** Licensure and Regulations
-- **Correct Option:** D
+- **Correct Option:** A
 - **Source Citation:** OCGA 43-39-7(7)
 - **Explanation:** O.C.G.A. § 43-39-7(7) provides that nothing in the article prevents students, trainees, or assistants from engaging in activities defined as the practice of psychology, provided they are under the direct supervision and responsibility of a licensed psychologist and do not represent themselves to be psychologists. The Board establishes rules for the supervision of persons exempted under this paragraph.
 
@@ -689,59 +689,59 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Source Citation:** APA 8.03
 - **Explanation:** APA Standard 8.03 permits recording without prior consent only when research consists solely of naturalistic public observations not anticipated to cause identification or harm, or when the design involves deception and consent is obtained during debriefing.
 
-### Q32 (Pool Item #676)
+### Q32 (Pool Item #749)
 - **Domain:** Privacy and Confidentiality
-- **Correct Option:** D
-- **Source Citation:** O.C.G.A. § 30-5-4(d)
-- **Explanation:** O.C.G.A. § 30-5-4(d) provides that when a clergy member receives information about abuse, neglect, exploitation, or the need for protective services from any other source, the clergy member shall comply with the reporting requirements of the Code section, even though the clergy member may have also received a report of such matters from the confession of the perpetrator.
+- **Correct Option:** A
+- **Source Citation:** APA 4.02(a) / Rule 510-4-.02
+- **Explanation:** APA Standard 4.02(a) (Rule 510-4-.02) has psychologists discuss the relevant limits of confidentiality and the foreseeable uses of the information generated, including, to the extent feasible, with persons legally incapable of giving informed consent and their legal representatives.
 
-### Q33 (Pool Item #248)
+### Q33 (Pool Item #1006)
 - **Domain:** Competence
-- **Correct Option:** B
-- **Source Citation:** Rule 510-5-.09
-- **Explanation:** Rule 510-5-.09(1)(b) mandates that when a psychologist is uncertain whether an action violates the codes, they must consult with colleagues knowledgeable about ethics, state or national psychology ethics committees, or appropriate authorities.
+- **Correct Option:** A
+- **Source Citation:** APA 2.01(e) / Rule 510-4-.02
+- **Explanation:** APA Standard 2.01(e) (Rule 510-4-.02): in emerging areas without generally recognized training standards, psychologists nevertheless take reasonable steps to ensure the competence of their work and to protect clients/patients, students, supervisees, research participants, organizational clients, and others from harm.
 
-### Q34 (Pool Item #267)
+### Q34 (Pool Item #752)
 - **Domain:** Licensure and Regulations
 - **Correct Option:** D
-- **Source Citation:** APA 5.01(c) / Rule 510-4-.02
-- **Explanation:** APA Standard 5.01(c) specifies that psychologists claim degrees as credentials for their health services only if those degrees (1) were earned from a regionally accredited educational institution or (2) were the basis for psychology licensure by the state in which they practice.
+- **Source Citation:** APA 5.01(b) / Rule 510-4-.02
+- **Explanation:** Standard 5.01(b) provides that psychologists do not make false, deceptive, or fraudulent statements concerning (1) their training, experience, or competence; (2) their academic degrees; (3) their credentials; (4) their institutional or association affiliations; (5) their services; (6) the scientific or clinical basis for, or results or degree of success of, their services; (7) their fees; or (8) their publications or research findings.
 
 ### Q35 (Pool Item #150)
 - **Domain:** Professional Relationships
-- **Correct Option:** D
+- **Correct Option:** A
 - **Source Citation:** Rule 510-5-.02(1)(b)
 - **Explanation:** Rule 510-5-.02(1)(b) provides that the client is a corporate entity or other organization when the professional contract is to provide services of benefit primarily to the organization rather than to individuals, unless the contract specifies otherwise.
 
-### Q36 (Pool Item #522)
+### Q36 (Pool Item #238)
 - **Domain:** Competence
 - **Correct Option:** C
-- **Source Citation:** APA 7.01 / Rule 510-4-.02
-- **Explanation:** Standard 7.01 provides that psychologists responsible for education and training programs take reasonable steps to ensure that the programs are designed to provide the appropriate knowledge and proper experiences, and to meet the requirements for licensure, certification, or other goals for which claims are made by the program.
+- **Source Citation:** Rule 510-5-.07(5)(c)2
+- **Explanation:** Rule 510-5-.07(5)(c)2 provides that psychologists document written informed consent from their clients/patients that specifically addresses the unique concerns relevant to services. Under this telepsychology rule the consent is written and specific to the services, not oral and not the general in-person form.
 
-### Q37 (Pool Item #206)
+### Q37 (Pool Item #74)
 - **Domain:** Licensure and Regulations
-- **Correct Option:** C
-- **Source Citation:** OCGA 43-39-10
-- **Explanation:** O.C.G.A. § 43-39-10 provides that the Board may grant a license by reciprocity to a psychologist licensed in another state whose standards are not lower than Georgia's, and the Board may require written or oral examinations.
+- **Correct Option:** A
+- **Source Citation:** Rule 510-3-.02(b)
+- **Explanation:** Rule 510-3-.02(b) describes a Senior Psychologist as a person who has been licensed for 10 or more years; the applicant must have been licensed for 10 years in a jurisdiction of the United States or Canada.
 
 ### Q38 (Pool Item #520)
 - **Domain:** Professional Relationships
-- **Correct Option:** B
+- **Correct Option:** C
 - **Source Citation:** APA 3.04 / Rule 510-4-.02
 - **Explanation:** Standard 3.04 provides that psychologists take reasonable steps to avoid harming their clients/patients, students, supervisees, research participants, organizational clients, and others with whom they work, and to minimize harm where it is foreseeable and unavoidable.
 
-### Q39 (Pool Item #355)
+### Q39 (Pool Item #460)
 - **Domain:** Privacy and Confidentiality
-- **Correct Option:** D
-- **Source Citation:** O.C.G.A. § 24-5-501(a)(1)
-- **Explanation:** O.C.G.A. § 24-5-501(a)(1) lists communications between husband and wife among the admissions and communications excluded from evidence on grounds of public policy.
+- **Correct Option:** C
+- **Source Citation:** O.C.G.A. § 24-5-501(a)(8)
+- **Explanation:** O.C.G.A. § 24-5-501(a)(8) excludes communications between or among the listed mental health professionals who are rendering or have rendered psychotherapy to a patient, regarding that patient's communications otherwise privileged by paragraph (5), (6), or (7).
 
-### Q40 (Pool Item #467)
+### Q40 (Pool Item #927)
 - **Domain:** Competence
-- **Correct Option:** B
-- **Source Citation:** Rule 510-8-.02(7)(c)
-- **Explanation:** Rule 510-8-.02(7)(c) says approved sponsors may include State Psychological Associations, the APA or its approved sponsors, the Canadian Psychological Association approval of sponsors, the Academies of the Specialty Boards of ABPP, the Association for Psychological Science, and the National Association of School Psychologists. It also names regionally accredited educational institutions that offer graduate training in psychology or related fields.
+- **Correct Option:** A
+- **Source Citation:** O.C.G.A. § 37-3-41(a)
+- **Explanation:** O.C.G.A. § 37-3-41(a): the certificate states that the signer personally examined the person within the preceding 48 hours and found, based upon observations set forth in the certificate, that the person appears to be a mentally ill person requiring involuntary treatment.
 
 ### Q41 (Pool Item #746)
 - **Domain:** Professional Relationships
@@ -749,11 +749,11 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Source Citation:** APA 3.11(a) / Rule 510-4-.02
 - **Explanation:** Standard 3.11(a) provides that, as soon as feasible, psychologists delivering services to or through organizations provide information about the results and conclusions of such services to appropriate persons.
 
-### Q42 (Pool Item #582)
+### Q42 (Pool Item #579)
 - **Domain:** Licensure and Regulations
 - **Correct Option:** D
-- **Source Citation:** O.C.G.A. § 43-39-22, Art. V(B)(3), (B)(6)
-- **Explanation:** Art. V(B)(3): to exercise the Temporary Authorization to Practice a psychologist must possess a current, full, and unrestricted license to practice psychology in a Home State which is a Compact State. Art. V(B)(6): the psychologist must possess a current, active IPC.
+- **Source Citation:** O.C.G.A. § 43-39-22, Art. IV(D)
+- **Explanation:** Art. IV(D): a Receiving State may, in accordance with its due process law, limit or revoke the psychologist's Authority to Practice Interjurisdictional Telepsychology in the Receiving State, and if it takes action it shall promptly notify the Home State and the Commission. Art. IV(C): the Home State keeps authority over the license.
 
 ### Q43 (Pool Item #274)
 - **Domain:** Recordkeeping and Fees
@@ -761,17 +761,17 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Source Citation:** APA 6.04
 - **Explanation:** APA Standard 6.04(a),(d) specifies that as early as is feasible in a professional or scientific relationship, psychologists reach an agreement specifying compensation and billing arrangements, and discuss anticipated limitations to services due to financing.
 
-### Q44 (Pool Item #399)
+### Q44 (Pool Item #426)
 - **Domain:** Licensure and Regulations
-- **Correct Option:** D
-- **Source Citation:** Rule 510-1-.03
-- **Explanation:** Rule 510-1-.03 provides that the Board shall be administered by the Division Director, Professional Licensing Boards Division of the Office of the Secretary of State.
-
-### Q45 (Pool Item #420)
-- **Domain:** Competence
 - **Correct Option:** C
-- **Source Citation:** OCGA 43-39-1(7)
-- **Explanation:** O.C.G.A. § 43-39-1(7) explicitly provides that nothing in this paragraph shall be construed as permitting the administration or prescription of drugs or in any way infringing upon or restricting the practice of medicine.
+- **Source Citation:** OCGA 43-1-19(c)
+- **Explanation:** O.C.G.A. § 43-1-19(c) allows the Board to obtain through subpoena by the division director, upon reasonable grounds, records relating to mental or physical condition, which shall be admissible in Board hearings.
+
+### Q45 (Pool Item #247)
+- **Domain:** Competence
+- **Correct Option:** D
+- **Source Citation:** Rule 510-5-.09(1)(a)
+- **Explanation:** Rule 510-5-.09(1)(a): psychologists have an obligation to be familiar with these codes and their application to their work; lack of awareness or misunderstanding of a standard is not itself a defense to a charge of unprofessional conduct.
 
 ### Q46 (Pool Item #82)
 - **Domain:** Professional Relationships
@@ -779,26 +779,26 @@ Record your responses below. Mark only one letter per item. After completing the
 - **Source Citation:** OCGA 16-6-5.1
 - **Explanation:** O.C.G.A. § 16-6-5.1 defines 'sexual contact' as any contact involving the intimate parts of either person for the purpose of sexual gratification.
 
-### Q47 (Pool Item #434)
+### Q47 (Pool Item #842)
 - **Domain:** Assessment
-- **Correct Option:** C
-- **Source Citation:** Rule 510-4-.02 Standard 9.04, 9.11
-- **Explanation:** APA Standards 9.04 and 9.11 distinguish between test data (raw and scaled scores, client responses, and notes) and test materials (manuals, instruments, protocols, and test questions, which psychologists must maintain secure).
+- **Correct Option:** B
+- **Source Citation:** APA 9.04(a) / Rule 510-4-.02
+- **Explanation:** APA Standard 9.04(a) (Rule 510-4-.02): psychologists may refrain from releasing test data to protect a client/patient or others from substantial harm or misuse or misrepresentation of the data or the test, recognizing that release in these circumstances is often regulated by law.
 
 ### Q48 (Pool Item #319)
 - **Domain:** Professional Relationships
-- **Correct Option:** A
+- **Correct Option:** D
 - **Source Citation:** APA 3.09
 - **Explanation:** APA Standard 3.09 provides that when indicated and professionally appropriate, psychologists cooperate with other professionals in order to serve their clients/patients effectively and appropriately.
 
-### Q49 (Pool Item #142)
+### Q49 (Pool Item #144)
 - **Domain:** Professional Relationships
-- **Correct Option:** A
-- **Source Citation:** APA 10.05 / Rule 510-4-.02
-- **Explanation:** APA Ethics Code Standard 10.05, adopted by Rule 510-4-.02, provides that psychologists do not engage in sexual intimacies with current therapy clients/patients. The standard states no exception or condition; the two-year interval, the 'most unusual circumstances' exception and the burden of demonstrating no exploitation belong to Standard 10.08 on former therapy clients/patients. Standard 10.06, on close relatives, guardians, or significant others of current clients/patients, states no interval.
+- **Correct Option:** C
+- **Source Citation:** APA 10.07 / Rule 510-4-.02
+- **Explanation:** APA Ethics Code Standard 10.07 (Rule 510-4-.02) states that psychologists do not accept as therapy clients/patients persons with whom they have engaged in sexual intimacies.
 
-### Q50 (Pool Item #828)
+### Q50 (Pool Item #848)
 - **Domain:** Assessment
-- **Correct Option:** D
-- **Source Citation:** Rule 510-10-.03(1)(d)
-- **Explanation:** Rule 510-10-.03(1)(d) defines neuropsychological testing as the use of psychological tests and assessment techniques to assess brain functioning and to diagnose brain pathology, organic brain disorders, and brain damage. The same paragraph lists sensory-motor functioning among the things neuropsychological functioning includes.
+- **Correct Option:** A
+- **Source Citation:** APA 9.10 / Rule 510-4-.02
+- **Explanation:** APA Standard 9.10 (Rule 510-4-.02): an explanation is not required when the nature of the relationship precludes it (such as some organizational consulting, preemployment or security screenings, and forensic evaluations) and this fact has been clearly explained to the person being assessed in advance.

@@ -37,8 +37,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_TSV_PATH = PROJECT_ROOT / "anki" / "gamb_deck.tsv"
 QUESTION_POOL_JSON = Path(__file__).parent / "question_pool.json"
 QUESTION_POOL_METADATA_JSON = Path(__file__).parent / "question_pool_metadata.json"
-QUESTION_POOL_VERSION = "2.0"
-QUESTION_POOL_DATE = "11/06/2026"
+QUESTION_POOL_VERSION = "3.0"
+QUESTION_POOL_DATE = "12/23/2026"
 
 
 def current_pool_fingerprint() -> str | None:
@@ -56,7 +56,7 @@ def get_pool_metadata() -> dict[str, Any]:
     return {
         "version": QUESTION_POOL_VERSION,
         "date": QUESTION_POOL_DATE,
-        "total_questions": 835,
+        "total_questions": 1055,
         "description": "Georgia Psychology Jurisprudence Examination curated question bank",
     }
 

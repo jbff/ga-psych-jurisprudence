@@ -3,9 +3,24 @@
 Each line names the review finding it closes (ids from the December 2026 full review:
 SRC = sources, ANS = answers, COV = coverage, CAT = categories, GEN = generators, MISC = other).
 
-## Unreleased
+## Version 3.0 (12/23/2026)
 
-No version number, tag or release has been assigned yet.
+Released as tag `v3.0`. Version 2.0 (11/06/2026) stays available unchanged under tag `v2.0`.
+
+### Item-by-item review, Core and Extended
+
+- Every one of the 835 questions and every one of the 835 flash cards was read on its own against the source it cites and given a written verdict: keep, rewrite, split or drop, with the reason and the supporting source line. Questions: 296 kept, 371 rewritten, 163 split, 5 dropped. Cards: 400 kept, 267 rewritten, 163 split, 5 dropped. The verdicts are in `data/item_review.json`.
+- No answer key was found wrong. Rewrites shorten long "matrix" options (shared words moved to the stem, options carry only what differs), replace "which statement is accurate" stems with direct questions, remove give-away wording, and restore source wording where an item had drifted from it. Card fronts no longer open with a citation and no card back runs past about 200 characters before its citation.
+- Splits: 163 over-loaded items became one item per point, each with its own card.
+- Removed four items on how the examinations themselves are run (who writes or owns the test, passing score, time and place, identification, accommodation request) and one repeat; the whole-set pass removed five more repeats. No item is about the test itself, and a test keeps such items from returning.
+- A second reader then answered all 1,060 resulting questions with the key hidden and agreed with every key, and checked each card against its question, source and facts. The 46 items that reader flagged (card wording, give-away option length, a fact attached to the wrong item) were corrected and read again.
+- Whole-set pass: repeats across sources removed, every fact confirmed to sit on an item that teaches it, answer letters balanced (A 262, B 267, C 262, D 264).
+- Pool: 1055 questions and cards in two sets. **Core** (542) is the default: simulated exams, practice forms and the first drill draw only from it. **Extended** (513) holds governance, procedure, penalty ranges, compact commission mechanics and other fine detail for an optional second pass. Words per question fell from 122 to about 59, the level of Version 1.0.
+- New: `"set"` field on every item; `gamb-exam study --set core|extended|all`; set buttons in the web quiz; `anki/gamb_deck_core.tsv` and `anki/gamb_deck_extended.tsv`; `python -m gamb_exam.review_ledger`, with a test that fails when a question or card is changed or added without being re-read.
+- Cheat sheets: every figure on both sheets was checked again against the rule and Code text and all agree. The numbers sheet gains rows for Core figures it lacked (oral exam timing and retake, application valid one year, two years of statutory experience, three academic years of graduate study, five years of licensure for endorsement, the 80% and 20% supervision shares, CE for the newly licensed, three-month suspension on a first controlled substance conviction, and the ages 16, 18 and 65). Dropped the passing-score row (about the test itself) and the 120-day emergency-rule row (an editor's note in the rules compilation, not a rule, and no question rests on it).
+- Internship versus postdoctoral experience: Rule 510-2-.05 was compared letter for letter with the official text at rules.sos.ga.gov and is identical. In the rule "SWE" means only the 1,500-hour postdoctoral experience; the predoctoral internship is a separate 2,000 hours. Thirty-six questions and cards that used a bare "SWE", or left the scope open, now name which experience they mean, and the two headline cards state the contrast. The cheat sheets label the rows "Predoctoral Internship" and "Postdoctoral SWE", separate the three supervision figures (two hours a week for clinical, counseling and school internships; one hour per 30 hours of postdoctoral SWE; one hour per 20 hours for supervisees in employment settings), and say what each 500-hour figure counts. A second reader answered the reworded items with the key hidden and agreed with every key.
+
+The notes below describe the earlier stages of the Version 3.0 work; the counts in them (835 items) predate the item-by-item review.
 
 ### Sources
 

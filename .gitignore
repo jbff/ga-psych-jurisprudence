@@ -15,6 +15,8 @@ release_assets/
 .idea/
 *.swp
 data/*
+!data/item_review.json
+!data/item_review_stamps.json
 !data/fact_inventory.json
 !data/consolidation_id_map.json
 *.db

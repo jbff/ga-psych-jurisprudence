@@ -284,7 +284,8 @@ def test_exam_sampling_caps_and_tier_weights(tmp_path: Path):
         assert max(sources.values()) <= MAX_PER_SOURCE
     eligible = [q for q in by_id.values() if is_exam_eligible(q)]
     pool_share_t1 = sum(q["tier"] == 1 for q in eligible) / len(eligible)
-    pool_share_t3 = sum(q["tier"] == 3 for q in eligible) / len(eligible)
+    # Micro-detail items sit in the Extended set, which exams do not draw from.
+    pool_share_t3 = sum(q["tier"] == 3 for q in by_id.values()) / len(by_id)
     drawn = runs * 50
     assert tier_counts[1] / drawn >= 0.5 > pool_share_t1
     assert tier_counts[3] / drawn <= 0.10 < pool_share_t3
